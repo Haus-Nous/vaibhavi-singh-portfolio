@@ -1,0 +1,2664 @@
+{
+  "brain": {
+    "regions": [
+      {
+        "id": "roles",
+        "label": "Roles",
+        "side": "left",
+        "letter": "R"
+      },
+      {
+        "id": "rag",
+        "label": "RAG & Retrieval",
+        "side": "left",
+        "letter": "G"
+      },
+      {
+        "id": "agents",
+        "label": "Agent Reliability",
+        "side": "left",
+        "letter": "A"
+      },
+      {
+        "id": "slm",
+        "label": "Local SLM Inference",
+        "side": "left",
+        "letter": "L"
+      },
+      {
+        "id": "stack",
+        "label": "Core Stack",
+        "side": "left",
+        "letter": "S"
+      },
+      {
+        "id": "builds",
+        "label": "Flagship Builds",
+        "side": "left",
+        "letter": "B"
+      },
+      {
+        "id": "systems",
+        "label": "Distributed Systems",
+        "side": "left",
+        "letter": "Y"
+      },
+      {
+        "id": "data",
+        "label": "Databases & Vector",
+        "side": "left",
+        "letter": "D"
+      },
+      {
+        "id": "vision",
+        "label": "Computer Vision & DIP",
+        "side": "right",
+        "letter": "V"
+      },
+      {
+        "id": "signals",
+        "label": "Signal Processing & EMG",
+        "side": "right",
+        "letter": "P"
+      },
+      {
+        "id": "eval",
+        "label": "LLMOps & Evaluation",
+        "side": "right",
+        "letter": "E"
+      },
+      {
+        "id": "fullstack",
+        "label": "Full-Stack & Reactive",
+        "side": "right",
+        "letter": "F"
+      },
+      {
+        "id": "curiosities",
+        "label": "Curiosities & Inquiry",
+        "side": "right",
+        "letter": "C"
+      },
+      {
+        "id": "research",
+        "label": "Applied Research",
+        "side": "right",
+        "letter": "N"
+      },
+      {
+        "id": "leadership",
+        "label": "Leadership & Impact",
+        "side": "right",
+        "letter": "J"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "r1",
+        "region": "roles",
+        "code": "DEV",
+        "label": "Founding AI/ML Engineer @ DevSora",
+        "line": "Leading production AI systems, hybrid RAG pipelines, and deterministic agent orchestration.",
+        "href": ""
+      },
+      {
+        "id": "r2",
+        "region": "roles",
+        "code": "ENA",
+        "label": "Project Director @ Enactus MUJ",
+        "line": "Directing social impact technology projects and managing cross-functional technical teams.",
+        "href": ""
+      },
+      {
+        "id": "r3",
+        "region": "roles",
+        "code": "180",
+        "label": "Technical Joint Head @ 180DC",
+        "line": "Headed technical strategy and data analytics engagements for non-profit partners.",
+        "href": ""
+      },
+      {
+        "id": "r4",
+        "region": "roles",
+        "code": "MUJ",
+        "label": "B.Tech Computer Science @ MUJ",
+        "line": "Dean List student at Manipal University Jaipur focusing on AI systems and computer engineering.",
+        "href": ""
+      },
+      {
+        "id": "g1",
+        "region": "rag",
+        "code": "BM25",
+        "label": "BM25 Lexical Ranking",
+        "line": "Sparse lexical retrieval score based on exact keyword match and inverted indexes.",
+        "href": ""
+      },
+      {
+        "id": "g2",
+        "region": "rag",
+        "code": "VEC",
+        "label": "ChromaDB & pgvector",
+        "line": "Dense semantic vector embeddings for cross-lingual and contextual concept search.",
+        "href": ""
+      },
+      {
+        "id": "g3",
+        "region": "rag",
+        "code": "RER",
+        "label": "Cross-Encoder Re-Ranking",
+        "line": "ms-marco-MiniLM-L-6-v2 late-interaction scoring rejecting false positive retrievals.",
+        "href": ""
+      },
+      {
+        "id": "g4",
+        "region": "rag",
+        "code": "CIT",
+        "label": "Source Citation Gating",
+        "line": "Strict cryptographic and line-level citation enforcement to eliminate hallucination.",
+        "href": ""
+      },
+      {
+        "id": "a1",
+        "region": "agents",
+        "code": "FAAF",
+        "label": "Failure-Aware Agent Framework",
+        "line": "Deterministic invariant: AI proposes, Policy authorizes, Infrastructure executes.",
+        "href": ""
+      },
+      {
+        "id": "a2",
+        "region": "agents",
+        "code": "GRAPH",
+        "label": "LangGraph State Machines",
+        "line": "Bounded cyclic execution graphs with checkpointing, rollback, and loop termination.",
+        "href": ""
+      },
+      {
+        "id": "a3",
+        "region": "agents",
+        "code": "SAFE",
+        "label": "Policy Authorization Gate",
+        "line": "Intercepting non-deterministic LLM tool calls with strict policy enforcement.",
+        "href": ""
+      },
+      {
+        "id": "l1",
+        "region": "slm",
+        "code": "OLL",
+        "label": "Ollama Local Engine",
+        "line": "Running private 3B–7B parameter models (Llama 3.2, Phi-3, Qwen) completely offline.",
+        "href": ""
+      },
+      {
+        "id": "l2",
+        "region": "slm",
+        "code": "PYD",
+        "label": "Pydantic v2 Schema Correction",
+        "line": "Zero-failure structured JSON output generation with automated self-healing validation.",
+        "href": ""
+      },
+      {
+        "id": "l3",
+        "region": "slm",
+        "code": "BENCH",
+        "label": "Hardware Telemetry Profiler",
+        "line": "Benchmarking Time-To-First-Token (TTFT), tokens/sec, and GPU/RAM memory pressure.",
+        "href": ""
+      },
+      {
+        "id": "s1",
+        "region": "stack",
+        "code": "PY",
+        "label": "Python 3.11+",
+        "line": "Primary systems engineering language for AI backends, signal pipelines, and ML harnesses.",
+        "href": ""
+      },
+      {
+        "id": "s2",
+        "region": "stack",
+        "code": "TS",
+        "label": "TypeScript",
+        "line": "Strict type-safe programming across modern frontend interfaces and scalable node services.",
+        "href": ""
+      },
+      {
+        "id": "s3",
+        "region": "stack",
+        "code": "NXT",
+        "label": "Next.js 15 App Router",
+        "line": "Server components, reactive streaming, server actions, and edge rendering.",
+        "href": ""
+      },
+      {
+        "id": "s4",
+        "region": "stack",
+        "code": "FAS",
+        "label": "FastAPI & Uvicorn",
+        "line": "Asynchronous microservices with OpenAPI documentation and high-concurrency event loops.",
+        "href": ""
+      },
+      {
+        "id": "b1",
+        "region": "builds",
+        "code": "MOM",
+        "label": "Momentum OS",
+        "line": "Personal Productivity Operating System with SVG Life Score and 365-day heatmaps.",
+        "href": "https://momentum-os-olive.vercel.app/"
+      },
+      {
+        "id": "b2",
+        "region": "builds",
+        "code": "KNIGHT",
+        "label": "The White Knight",
+        "line": "Autonomous Job Application Command Center with algorithmic ATS keyword scoring.",
+        "href": "https://the-white-knight-theta.vercel.app/"
+      },
+      {
+        "id": "b3",
+        "region": "builds",
+        "code": "RAG",
+        "label": "Enterprise RAG Architecture",
+        "line": "Production-grade hybrid search pairing BM25 with ChromaDB and cross-encoder re-ranking.",
+        "href": ""
+      },
+      {
+        "id": "b4",
+        "region": "builds",
+        "code": "SLM",
+        "label": "LocalLLM Lab",
+        "line": "Offline SLM inference, hardware benchmarking, and Pydantic v2 schema harness.",
+        "href": ""
+      },
+      {
+        "id": "b5",
+        "region": "builds",
+        "code": "OPS",
+        "label": "RAGOps Observability",
+        "line": "CI/CD regression gating, p50/p95 latency profiling, and SQLite audit tracing.",
+        "href": ""
+      },
+      {
+        "id": "b6",
+        "region": "builds",
+        "code": "SETU",
+        "label": "Bhoomi-Setu",
+        "line": "Land Record Intelligence & Verification Assistant with multilingual audio query support.",
+        "href": "https://bhoomi-setu-xi.vercel.app/"
+      },
+      {
+        "id": "y1",
+        "region": "systems",
+        "code": "REST",
+        "label": "Event-Driven & REST APIs",
+        "line": "High-throughput asynchronous API endpoints designed for low latency and high availability.",
+        "href": ""
+      },
+      {
+        "id": "y2",
+        "region": "systems",
+        "code": "CON",
+        "label": "Concurrency & Worker Queues",
+        "line": "Asynchronous task orchestration, background worker threads, and rate-limiting.",
+        "href": ""
+      },
+      {
+        "id": "d1",
+        "region": "data",
+        "code": "PG",
+        "label": "PostgreSQL & pgvector",
+        "line": "ACID-compliant relational database management with HNSW and IVFFlat vector indexing.",
+        "href": ""
+      },
+      {
+        "id": "d2",
+        "region": "data",
+        "code": "SQL",
+        "label": "SQLite & Prisma ORM",
+        "line": "Lightweight embedded audit databases and type-safe relational schema migrations.",
+        "href": ""
+      },
+      {
+        "id": "v1",
+        "region": "vision",
+        "code": "DIP",
+        "label": "Digital Image Processing",
+        "line": "Fundamental 2D spatial convolution, Gaussian & bilateral smoothing filters.",
+        "href": ""
+      },
+      {
+        "id": "v2",
+        "region": "vision",
+        "code": "EDGE",
+        "label": "Sobel, Canny & Laplacian",
+        "line": "Edge and gradient boundary detection algorithms implemented from mathematical first principles.",
+        "href": ""
+      },
+      {
+        "id": "v3",
+        "region": "vision",
+        "code": "COL",
+        "label": "Color Space Analytics",
+        "line": "Multi-spectral color conversions across HSV, CIELAB, and YCrCb color models.",
+        "href": ""
+      },
+      {
+        "id": "p1",
+        "region": "signals",
+        "code": "EMG",
+        "label": "Time-Domain EMG Classification",
+        "line": "Electromyographic telemetry filtering with RMS, MAV, and variance feature extraction.",
+        "href": ""
+      },
+      {
+        "id": "p2",
+        "region": "signals",
+        "code": "VOSK",
+        "label": "Offline Voice Intent Engine",
+        "line": "Edge speech recognition and natural language intent parsing without cloud dependency.",
+        "href": ""
+      },
+      {
+        "id": "e1",
+        "region": "eval",
+        "code": "RAGAS",
+        "label": "Ragas Metric Harness",
+        "line": "Evaluating faithfulness, answer relevance, context precision, and recall quantitatively.",
+        "href": ""
+      },
+      {
+        "id": "e2",
+        "region": "eval",
+        "code": "GATE",
+        "label": "CI/CD Regression Gating",
+        "line": "Automated deployment gates rejecting builds that degrade model accuracy or increase latency.",
+        "href": ""
+      },
+      {
+        "id": "e3",
+        "region": "eval",
+        "code": "LAT",
+        "label": "Latency Profiling (p50/p95)",
+        "line": "Decorator-based telemetry tracking end-to-end inference and retrieval bottlenecks.",
+        "href": ""
+      },
+      {
+        "id": "f1",
+        "region": "fullstack",
+        "code": "RCT",
+        "label": "React 19 & Zustand",
+        "line": "Client-side state management, optimistic updates, and reactive component rendering.",
+        "href": ""
+      },
+      {
+        "id": "f2",
+        "region": "fullstack",
+        "code": "TAIL",
+        "label": "Tailwind CSS & UI Systems",
+        "line": "High-fidelity responsive layouts, editorial typography, and design tokens.",
+        "href": ""
+      },
+      {
+        "id": "f3",
+        "region": "fullstack",
+        "code": "PWA",
+        "label": "Progressive Web Apps",
+        "line": "Service worker caching, offline reliability, and mobile-native user experiences.",
+        "href": ""
+      },
+      {
+        "id": "c1",
+        "region": "curiosities",
+        "code": "C01",
+        "label": "Production RAG Systems",
+        "line": "Closing the gap between academic vector search and enterprise zero-hallucination standards.",
+        "href": ""
+      },
+      {
+        "id": "c2",
+        "region": "curiosities",
+        "code": "C02",
+        "label": "Deterministic Agent Invariants",
+        "line": "Why probabilistic LLM reasoning requires strict state machine policy control planes.",
+        "href": ""
+      },
+      {
+        "id": "c3",
+        "region": "curiosities",
+        "code": "C03",
+        "label": "Edge & Local SLM Inference",
+        "line": "Proving sub-7B parameter models outperform cloud APIs when properly specialized.",
+        "href": ""
+      },
+      {
+        "id": "c4",
+        "region": "curiosities",
+        "code": "C04",
+        "label": "Mathematical Signal Transforms",
+        "line": "Applying classical DSP and image processing to enhance modern neural network inputs.",
+        "href": ""
+      },
+      {
+        "id": "c5",
+        "region": "curiosities",
+        "code": "C05",
+        "label": "LLMOps & Empirical Verification",
+        "line": "Why automated regression tests are mandatory for non-deterministic AI systems.",
+        "href": ""
+      },
+      {
+        "id": "c6",
+        "region": "curiosities",
+        "code": "C06",
+        "label": "High-Performance Reactive Web",
+        "line": "Building interfaces that feel instantaneous, tactile, and deeply grounded.",
+        "href": ""
+      },
+      {
+        "id": "n1",
+        "region": "research",
+        "code": "FAAF",
+        "label": "Failure-Aware Agent Taxonomy",
+        "line": "Systematic categorization of LLM failure modes in multi-turn tool-calling environments.",
+        "href": ""
+      },
+      {
+        "id": "n2",
+        "region": "research",
+        "code": "WIR",
+        "label": "Wireless Channel Prediction",
+        "line": "Seq2Seq LSTM deep learning models forecasting SDR SNR and RSSI telemetry.",
+        "href": ""
+      },
+      {
+        "id": "j1",
+        "region": "leadership",
+        "code": "DIR",
+        "label": "Cross-Functional Leadership",
+        "line": "Directing 40+ student engineers across product design, backend architecture, and field operations.",
+        "href": ""
+      },
+      {
+        "id": "j2",
+        "region": "leadership",
+        "code": "IMP",
+        "label": "Social Impact Engineering",
+        "line": "Deploying technology solutions that create measurable real-world community impact.",
+        "href": ""
+      }
+    ],
+    "links": [
+      {
+        "a": "r1",
+        "b": "g1"
+      },
+      {
+        "a": "r1",
+        "b": "a1"
+      },
+      {
+        "a": "r1",
+        "b": "b3"
+      },
+      {
+        "a": "r1",
+        "b": "b5"
+      },
+      {
+        "a": "b1",
+        "b": "s3"
+      },
+      {
+        "a": "b1",
+        "b": "f1"
+      },
+      {
+        "a": "b1",
+        "b": "f2"
+      },
+      {
+        "a": "b2",
+        "b": "s3"
+      },
+      {
+        "a": "b2",
+        "b": "a1"
+      },
+      {
+        "a": "b2",
+        "b": "f1"
+      },
+      {
+        "a": "b3",
+        "b": "g1"
+      },
+      {
+        "a": "b3",
+        "b": "g2"
+      },
+      {
+        "a": "b3",
+        "b": "g3"
+      },
+      {
+        "a": "b3",
+        "b": "g4"
+      },
+      {
+        "a": "b4",
+        "b": "l1"
+      },
+      {
+        "a": "b4",
+        "b": "l2"
+      },
+      {
+        "a": "b4",
+        "b": "l3"
+      },
+      {
+        "a": "b5",
+        "b": "e1"
+      },
+      {
+        "a": "b5",
+        "b": "e2"
+      },
+      {
+        "a": "b5",
+        "b": "e3"
+      },
+      {
+        "a": "b6",
+        "b": "g2"
+      },
+      {
+        "a": "b6",
+        "b": "f3"
+      },
+      {
+        "a": "g2",
+        "b": "d1"
+      },
+      {
+        "a": "g4",
+        "b": "e1"
+      },
+      {
+        "a": "a1",
+        "b": "a2"
+      },
+      {
+        "a": "a1",
+        "b": "n1"
+      },
+      {
+        "a": "v1",
+        "b": "v2"
+      },
+      {
+        "a": "v2",
+        "b": "v3"
+      },
+      {
+        "a": "p1",
+        "b": "p2"
+      },
+      {
+        "a": "p1",
+        "b": "n2"
+      },
+      {
+        "a": "r2",
+        "b": "j1"
+      },
+      {
+        "a": "r2",
+        "b": "j2"
+      },
+      {
+        "a": "r3",
+        "b": "y1"
+      }
+    ]
+  },
+  "roles": [
+    {
+      "id": "manipal",
+      "co": "Manipal University Jaipur",
+      "role": "B.Tech Computer Science Student",
+      "period": "Aug 2023 – Present",
+      "loc": "Jaipur",
+      "summary": "Dean’s List student pursuing B.Tech Computer Science with deep focus on AI systems architecture, deterministic agent reliability, statistical signal processing, and high-performance full-stack web platforms.",
+      "memories": [],
+      "scenes": []
+    },
+    {
+      "id": "180dc",
+      "co": "180 Degrees Consulting",
+      "role": "Technical Joint Head",
+      "period": "Sep 2025 – Jul 2026",
+      "loc": "Jaipur",
+      "summary": "Led technical strategy and evidence-based consulting engagements, engineering data processing pipelines and digital decision platforms for non-profit organizations.",
+      "memories": [],
+      "scenes": []
+    },
+    {
+      "id": "enactus",
+      "co": "Enactus MUJ",
+      "role": "Project Director",
+      "period": "Jun 2026 – Present",
+      "loc": "Jaipur",
+      "summary": "Directing social impact technology initiatives, guiding cross-functional teams from problem formulation and field validation to production deployment.",
+      "memories": [],
+      "scenes": []
+    },
+    {
+      "id": "devsora",
+      "co": "DevSora",
+      "role": "Founding AI/ML Engineer",
+      "period": "Sep 2026 – Present",
+      "loc": "Jaipur",
+      "summary": "Leading AI systems architecture at DevSora: engineering production hybrid RAG with BM25 + dense re-ranking, bounded autonomous agent frameworks (FAAF), and offline SLM benchmarking harnesses.",
+      "memories": [],
+      "scenes": []
+    }
+  ],
+  "builds": [
+    {
+      "name": "Abacus",
+      "slug": "abacus",
+      "category": "Financial modeling",
+      "calm": "A financial model that argues with itself until the numbers make sense. You hand it your assumptions, it builds and compares every scenario, and the comparison that used to eat a weekend is done before the coffee is cold.",
+      "punchline": "Multi-scenario financial comparison at the speed of a conversation, not a weekend.",
+      "github": "https://github.com/Raunaq-nous/FInancial-Modelling",
+      "shots": [],
+      "videos": {},
+      "tour": {
+        "slug": "abacus",
+        "name": "ORACLE",
+        "repo": "Raunaq-nous/financial-modelling_version_1",
+        "tagline": "Builds a 3-statement financial model and DCF valuation from a company name, with LLM agents for research, comparables and assumption reasoning.",
+        "problem": "Building a first-pass financial model for a company means gathering comparables, choosing assumptions, and wiring an income statement, cash flow and DCF together by hand. This tool is aimed at analysts who want that scaffold generated quickly, with each calculation step visible and an Excel export that keeps live formulas.",
+        "how": [
+          "The user enters a company name in the ORACLE web UI served by the FastAPI backend.",
+          "The orchestrator builds the model progressively: an income statement, then a cash flow statement, then a DCF valuation, recording each calculation step.",
+          "Assumptions (starting revenue, growth rates, margins, opex ratios, tax, capex, beta, risk-free rate, terminal growth) drive deterministic calculation modules for revenue, COGS, opex, taxes, capex, working capital, debt and valuation.",
+          "In the LLM-backed flows, a questionnaire agent interviews the user, a comparables agent finds peer companies, a research agent gathers web data, and a reasoning agent explains and sanity-checks the assumptions.",
+          "Results are shown as statement tables, Chart.js charts and DCF headline figures, and can be exported to an Excel workbook with formulas."
+        ],
+        "features": [
+          "Five-step ORACLE flow: company input, research summary, editable assumptions, financial statements, charts and DCF valuation",
+          "Income statement with revenue, gross profit, EBITDA and net income over five years",
+          "Free cash flow projection and DCF valuation with enterprise value, WACC and terminal value",
+          "Agent activity panel that logs each step of the build",
+          "Client-side Excel export of the generated model",
+          "Alternative autonomous builder and interactive discovery questionnaire pages",
+          "React dashboard listing saved models stored in SQLite through a REST API",
+          "Settings page to switch between local Ollama models and OpenAI",
+          "Industry default benchmarks and Damodaran data loaders for assumptions"
+        ],
+        "ai": [
+          "QuestionnaireAgent generates interview questions from a company name and classifies the company from the answers.",
+          "ComparablesAgent finds and analyses comparable public companies and synthesises assumptions from them.",
+          "ResearchAgent performs web research, with Tavily as the optional search provider.",
+          "ReasoningAgent analyses a built model step by step and compares it against industry benchmarks.",
+          "Agents run on local Ollama models (llama3.1:8b, qwen2.5:7b, mistral:7b) by default or OpenAI (gpt-4o, gpt-4o-mini) when configured."
+        ],
+        "stack": {
+          "frontend": "Static HTML and JavaScript UI with Chart.js and SheetJS, plus a React 18, Vite and Tailwind dashboard",
+          "backend": "Python FastAPI with SQLAlchemy and Pydantic settings",
+          "data": "SQLite by default (PostgreSQL optional), Redis optional for a task queue, file-based research cache",
+          "ai": "Ollama local LLMs or OpenAI, Tavily web search",
+          "deploy": "Docker Compose with frontend, backend, Ollama and Redis services"
+        },
+        "screens": [
+          {
+            "src": "media/projects/abacus/s01-oracle-home.jpg",
+            "title": "Enter company",
+            "caption": "The ORACLE start screen. You type a company name and start the build, while the agent activity panel on the right waits for input."
+          },
+          {
+            "src": "media/projects/abacus/s02-research.jpg",
+            "title": "Research and comparables",
+            "caption": "After the build runs, the research summary card and the agent activity log appear, listing each stage of the workflow and the number of calculation steps produced."
+          },
+          {
+            "src": "media/projects/abacus/s03-assumptions.jpg",
+            "title": "Model assumptions",
+            "caption": "Revenue and cost assumptions used for the model, such as starting revenue, year 1 growth, gross margin and R&D share of revenue, shown as editable fields."
+          },
+          {
+            "src": "media/projects/abacus/s04-income-statement.jpg",
+            "title": "Income statement",
+            "caption": "Five-year projection of revenue, gross profit, EBITDA and net income computed by the backend model builder."
+          },
+          {
+            "src": "media/projects/abacus/s05-cash-flow.jpg",
+            "title": "Cash flow and revenue chart",
+            "caption": "The cash flow tab shows free cash flow per year, followed by the revenue growth chart."
+          },
+          {
+            "src": "media/projects/abacus/s06-valuation.jpg",
+            "title": "DCF valuation",
+            "caption": "Free cash flow bar chart and the DCF result: enterprise value, WACC and terminal value."
+          },
+          {
+            "src": "media/projects/abacus/s07-autonomous-builder.jpg",
+            "title": "Autonomous builder",
+            "caption": "An alternative single-input page where the AI classifies the company, finds comparables and builds the model. Its discovery call needs an LLM."
+          },
+          {
+            "src": "media/projects/abacus/s08-discovery.jpg",
+            "title": "Interactive discovery",
+            "caption": "A questionnaire-driven flow where you give a company name and description, and the questionnaire, comparables, research and reasoning agents report their status on the right."
+          },
+          {
+            "src": "media/projects/abacus/s09-dashboard.jpg",
+            "title": "Models dashboard",
+            "caption": "The React dashboard lists saved financial models from the database with their currency and period."
+          },
+          {
+            "src": "media/projects/abacus/s10-settings.jpg",
+            "title": "Model provider settings",
+            "caption": "Choose between local Ollama models and OpenAI, see which model each agent role uses, and check the current configuration."
+          }
+        ],
+        "demo": "media/projects/abacus/demo.mp4",
+        "poster": "media/projects/abacus/demo.jpg",
+        "live": null,
+        "run": "cd backend && pip install -r requirements.txt && cp ../.env.example .env && python main.py  (then open http://localhost:8000/static/index.html; React dashboard: cd frontend && npm install && npm run dev)",
+        "notes": "Ran the FastAPI backend (backend/main.py) with a local SQLite database and the React frontend locally. The ORACLE flow on static/index.html calls /api/orchestrator/quick-model, which builds the statements and DCF deterministically from the default assumptions in the route, so those numbers are real backend output and needed no LLM. The research summary text and the ResearchAgent and ComparablesAgent log lines on that page are fixed strings in the page script, not results of real web searches. The Balance Sheet tab is a placeholder in the code and was not shown. No Ollama, OpenAI or Tavily key was available, so the LLM-driven discovery and questionnaire flows (app.html, app_old.html) were captured only at their input screens. The three dashboard models are the sample models described in LIVE_DEMO.md, created through the real POST /api/models endpoint. Boot changes: Python 3.12 venv without faiss, sentence-transformers and psycopg2; a postcss.config.js was added locally so the existing Tailwind config is applied; the React pages hardcode localhost:8000, so the browser redirected those requests to the backend port; CDN scripts (Chart.js, SheetJS) and Google Fonts were served from local npm copies or fetched through the proxy because the CDN host was blocked."
+      }
+    },
+    {
+      "name": "Groundwork",
+      "slug": "groundwork",
+      "category": "Investment modeling",
+      "calm": "The money math for very big builds, live. Change one assumption and the whole picture moves, so you can answer the awkward \"but what if\" while you are still in the room.",
+      "punchline": "Makes cost estimation fast enough to use during a conversation, not just after one.",
+      "github": "https://github.com/Raunaq-nous/Solar-Cost-Modelling",
+      "shots": [],
+      "videos": {},
+      "tour": {
+        "slug": "groundwork",
+        "name": "Solar PV Cost Modeler",
+        "repo": "Raunaq-nous/solar-cost-modelling",
+        "tagline": "Builds a component-level cost model for a utility-scale solar PV (and optional storage) project from editable inputs.",
+        "problem": "Estimating what a solar plant should cost means stitching together module, inverter, storage, balance-of-system, labour, margin and O&M assumptions, usually in a fragile spreadsheet. This tool puts those inputs in one form, computes minimum sustainable price (MSP) and minimum market price (MMP) ranges per component, checks them against market benchmarks and explains each step. It is aimed at developers, analysts and students learning PV project economics.",
+        "how": [
+          "The form loads default values from the backend and groups inputs by component: system, modules, inverters, storage, structural BOS, electrical BOS, labour, other costs and O&M.",
+          "You edit any field, switch between PV only and PV plus storage, and press Run Analysis.",
+          "The FastAPI orchestrator validates the inputs and the calculator computes MSP and MMP ranges in $/kWdc for every component and the system total.",
+          "A research agent compares inputs and outputs to market ranges and attaches cited benchmark sources such as NREL and BNEF reports.",
+          "A lecture agent builds a step-by-step explanation of each calculation, and an exporter can write the model to Excel."
+        ],
+        "features": [
+          "Collapsible input sections for nine cost components with min and max ranges",
+          "PV only and PV plus storage system types",
+          "Module type, inverter type and battery chemistry selectors",
+          "MSP and MMP cost ranges per component with the formula used",
+          "Input validation against market ranges with warnings",
+          "Benchmark sources with excerpts and relevance scores per component",
+          "Step-by-step educational lecture sequence",
+          "Excel export of inputs, outputs and formulas",
+          "Session endpoints for saving and updating a model"
+        ],
+        "ai": [
+          "The backend is structured as agents (calculator, validation, web research, lecture, Excel export) coordinated by a MultiAgentOrchestrator.",
+          "In this repo the agents are deterministic Python: the research agent returns built-in market ranges and cited benchmark excerpts rather than live scraping, and no LLM is called at runtime.",
+          "A separate research orchestrator module sketches a RAG pipeline (query decomposition, hybrid BM25 and dense retrieval, reranking, evidence extraction, synthesis) but is not wired into the API.",
+          "LangChain, OpenAI and Anthropic SDKs are listed in requirements for planned use."
+        ],
+        "stack": {
+          "frontend": "React 18, TypeScript, Vite, Tailwind CSS, Zustand, Recharts, React Flow, Framer Motion",
+          "backend": "Python, FastAPI, Pydantic, Uvicorn",
+          "data": "In-memory sessions; openpyxl and xlsxwriter for Excel export",
+          "ai": "Rule-based agent classes; LangChain/OpenAI/Anthropic listed but not called",
+          "deploy": "Frontend on Vercel, API on Render (per vercel.json rewrite)"
+        },
+        "screens": [
+          {
+            "src": "media/projects/groundwork/s01-configure.jpg",
+            "title": "Configure solar system",
+            "caption": "The input screen with defaults loaded. A three-step guide shows the flow: configure, run analysis, view results."
+          },
+          {
+            "src": "media/projects/groundwork/s02-system-inverters.jpg",
+            "title": "System and inverters",
+            "caption": "A 100 MWdc PV plus storage system with irradiance and performance ratio, plus DC/AC ratio and inverter cost range."
+          },
+          {
+            "src": "media/projects/groundwork/s03-ess.jpg",
+            "title": "Energy storage",
+            "caption": "Storage duration, battery cost range and chemistry for the PV plus storage case."
+          },
+          {
+            "src": "media/projects/groundwork/s04-bos-labor.jpg",
+            "title": "Balance of system and labour",
+            "caption": "Racking, foundation, AC collection and substation cost ranges, and installation labour cost range in $/kWdc."
+          },
+          {
+            "src": "media/projects/groundwork/s05-other-om.jpg",
+            "title": "Margins and O&M",
+            "caption": "EPC margin, developer margin and contingency, then fixed O&M range, discount rate and analysis period."
+          },
+          {
+            "src": "media/projects/groundwork/s06-analysis-complete.jpg",
+            "title": "Analysis complete",
+            "caption": "After Run Analysis the backend returns the model, a completion toast appears and the Cost Results and System Diagram tabs unlock."
+          }
+        ],
+        "demo": "media/projects/groundwork/demo.mp4",
+        "poster": "media/projects/groundwork/demo.jpg",
+        "live": null,
+        "run": "cd backend && python -m venv venv && source venv/bin/activate && pip install -r requirements.txt && uvicorn main:app --reload\ncd frontend && npm install && npm run dev",
+        "notes": "Backend and frontend ran locally. The repo has no postcss.config.js and index.css uses colour tokens (nothing-*, grid-line, border) that tailwind.config.js no longer defines, so a scratch Vite config outside the repo enabled Tailwind and supplied those tokens using the hex values listed in docs/ARCHITECTURE.md and FRONTEND_SETUP.md. Several input fields come up blank because the frontend field names differ from the backend defaults, so the backend's own default values were typed into the form. Run Analysis succeeds and the API returns full MSP/MMP results, benchmark sources and a lecture sequence, but the frontend reads the response in a different shape: the Cost Results and System Diagram tabs throw a render error and the Educational Content and Market Research tabs stay disabled. Those result views could not be captured, and no app code was patched to work around it. No LLM keys were needed; the research data is built into the code."
+      }
+    },
+    {
+      "name": "Digital Twin in Action",
+      "slug": "digital-twin",
+      "category": "Capital project digital twin",
+      "calm": "Hands you a workable schedule for a huge project and untangles the dependency mess that breaks normal planning tools. Fast enough to use during the kickoff.",
+      "punchline": "Turns a week of schedule analysis into something that runs while you are in the kickoff meeting.",
+      "shots": [],
+      "videos": {},
+      "tour": {
+        "slug": "digital-twin",
+        "name": "Schedule3D",
+        "repo": "Raunaq-nous/schedule3d",
+        "tagline": "Turns a construction schedule (P6 XML, XER, XLSX, CSV) into an evidence-linked 3D and 4D model of the facility.",
+        "problem": "Project schedules hold thousands of activities but nobody can see the plant they describe. Schedule3D reads every activity and builds a schematic 3D model with a timeline, so planners, project controls and stakeholders can watch the build sequence and check what each element is based on. It is local-first, so sensitive schedules stay on the machine.",
+        "how": [
+          "Upload one or more schedules (XER, P6 XML, XLSX, CSV or TSV), optionally with project documents as evidence.",
+          "Unknown spreadsheet headings open a column mapping screen where you map source columns to activity ID, name, WBS and dates.",
+          "The backend parses each file separately and keeps every project with its own IDs and dates; multi-project sources open a project chooser or programme mode.",
+          "A deterministic classifier recognises the industry and activity types and places representative elements on a labelled schematic grid.",
+          "The 3D viewer plays the schedule as a 4D sequence, and every element links back to its supporting activities, dates and provenance.",
+          "Exports include screenshots, model JSON, structure CSV, an offline HTML viewer, a conceptual IFC4 package and an audit pack."
+        ],
+        "features": [
+          "Parses Primavera XER and P6 XML, XLSX, CSV and TSV schedules up to 4 GiB",
+          "Column mapping screen for unrecognised spreadsheet headings",
+          "Multi-file, multi-project programmes that never merge projects",
+          "Programme mode with project lanes, a paged activity film and cross-project logic",
+          "Combined 3D programme scene with one shared timeline",
+          "4D playback on planned, baseline, forecast or actual dates with lifecycle stage bars",
+          "Inspector with Activity, Coverage, Logic (P6 dependency register) and ALICE tabs",
+          "Element layers, work checklist, camera presets, engineering and realistic material styles",
+          "Library of 56 GLB element models across solar, wind, BESS, water, power, roads, rail and more",
+          "Conceptual IFC4 package export and a full audit pack with evidence and mappings",
+          "Built-in guided demo that runs the real pipeline on bundled synthetic samples"
+        ],
+        "ai": [
+          "No LLM or external model is used; the app runs fully offline.",
+          "A deterministic rule-based semantic classifier reads activity names and WBS paths to recognise industry, discipline and physical scope.",
+          "Industry layout rules choose representative element primitives and record the rule and confidence for each one in the inspector.",
+          "Uncertain decisions go into a review queue rather than being hidden (Autopilot or Review-gated modes)."
+        ],
+        "stack": {
+          "frontend": "React 19, TypeScript, Vite, three.js",
+          "backend": "Python 3.13, FastAPI, Uvicorn, Pydantic",
+          "data": "Local files and SQLite job/model cache; openpyxl, defusedxml, pypdf for ingest",
+          "ai": "None (deterministic rule-based classification)",
+          "deploy": "Local loopback app via scripts/task.py; Replit workflow on port 5000"
+        },
+        "screens": [
+          {
+            "src": "media/projects/digital-twin/s01-upload.jpg",
+            "title": "Upload",
+            "caption": "The start screen. Choose a schedule or a project package, add other schedules or documents, pick Autopilot or Review-gated, or run the guided demo."
+          },
+          {
+            "src": "media/projects/digital-twin/s02-column-mapping.jpg",
+            "title": "Column mapping",
+            "caption": "A CSV with non-standard headings opens this mapping screen. You map source columns to activity ID, name, WBS and planned dates before generation."
+          },
+          {
+            "src": "media/projects/digital-twin/s03-project-chooser.jpg",
+            "title": "Project chooser",
+            "caption": "Two sample files parsed into one programme of three separate projects. Open programme mode, the combined 3D programme, or a single project."
+          },
+          {
+            "src": "media/projects/digital-twin/s04-programme-mode.jpg",
+            "title": "Programme mode",
+            "caption": "Project lanes with activity counts and date windows, a programme timeline you can play, and the cross-project logic register."
+          },
+          {
+            "src": "media/projects/digital-twin/s05-combined-3d-playback.jpg",
+            "title": "Combined 3D programme",
+            "caption": "All projects in one 3D scene with one timeline, here mid-playback. Element layers, the work checklist and lifecycle bars update as the date moves."
+          },
+          {
+            "src": "media/projects/digital-twin/s06-project-model.jpg",
+            "title": "Project model",
+            "caption": "The Water Treatment Demonstrator sample with panels cleared. The basin and clarifier equipment are representative elements derived from the schedule."
+          },
+          {
+            "src": "media/projects/digital-twin/s07-inspector.jpg",
+            "title": "Component inspector",
+            "caption": "Clicking an element opens the inspector with its source asset, the layout rule that placed it and why it is not a surveyed position."
+          },
+          {
+            "src": "media/projects/digital-twin/s08-coverage.jpg",
+            "title": "Coverage",
+            "caption": "The Coverage tab lists how many activities each project contributes to onsite geometry and which stay on the timeline only."
+          },
+          {
+            "src": "media/projects/digital-twin/s09-4d-timeline.jpg",
+            "title": "4D timeline and logic",
+            "caption": "Timeline playback with lifecycle stages next to the P6 dependency register from the Logic tab."
+          }
+        ],
+        "demo": "media/projects/digital-twin/demo.mp4",
+        "poster": "media/projects/digital-twin/demo.jpg",
+        "live": null,
+        "run": "python scripts/task.py bootstrap\npython scripts/task.py start   # serves http://127.0.0.1:8765",
+        "notes": "Ran locally from the repo (FastAPI + built React frontend) on a local port. All screens use the repo's bundled synthetic samples (samples/sample-multi-project.csv, sample-p6.xml, sample-mapping.csv) and its built-in guided demo; nothing was mocked. The frontend lockfile points at an unreachable Replit-internal npm mirror, so dependencies were installed from package.json ranges against the public registry without changing the lockfile. The video is the real walkthrough played back at 1.4x speed. The repo is a sanitized development snapshot, and its renderer uses schematic defaults rather than engineering geometry."
+      }
+    },
+    {
+      "name": "Watchtower",
+      "slug": "watchtower",
+      "category": "Portfolio monitoring",
+      "calm": "Watches every project all the time, not just at review season. It spots the slip, the thing about to break, and where to move money before anyone has thought to ask.",
+      "punchline": "Portfolio intelligence that runs continuously, not on a quarterly review cycle.",
+      "github": "https://github.com/Raunaq-nous/Capital-Projects-Watcher",
+      "shots": [],
+      "videos": {},
+      "tour": {
+        "slug": "watchtower",
+        "name": "Capital Projects Watcher",
+        "repo": "Raunaq-nous/capital-projects-watcher",
+        "tagline": "ETL pipeline that turns construction and infrastructure news into scored capital project events, with a filterable dashboard.",
+        "problem": "News about large capital projects (tenders, awards, final investment decisions, groundbreakings, delays) is scattered across dozens of trade outlets in many languages. Analysts tracking capex across energy, transport, industrial, digital, social, mining and water sectors have to read and deduplicate it by hand. The watcher pulls those feeds, normalises each story into a structured project event, maps stakeholders and scores how confirmed and material it is.",
+        "how": [
+          "Fetch recent items from about 60 configured RSS feeds such as Construction Dive, ENR and Global Construction Review, and store them as raw news.",
+          "Preprocess each item: detect language, translate to English, extract entities and geocode places with Nominatim.",
+          "Stage A: an LLM filters out commentary, clusters near-duplicates in a 7 to 14 day window and normalises each event with sector, stage milestone, capex in USD, capacity and location.",
+          "Stage B: an LLM maps stakeholders such as owner, EPC, OEM, financier and regulator, with public tickers where evident.",
+          "Stage C: an LLM scores stage confidence and materiality, and impact is computed as 0.6 times confidence plus 0.4 times materiality.",
+          "Entity resolution links events to projects and drops duplicates, and the Streamlit dashboard shows metrics, a map and event cards with filters."
+        ],
+        "features": [
+          "CLI with init, etl (one-off or continuous every N hours) and ui commands.",
+          "Dashboard metrics for total events, total capex, average impact and project count.",
+          "Pydeck map of event locations.",
+          "Sidebar filters for days back, sector, subsector, country, stage, capex range in USD millions and minimum impact score.",
+          "Event cards with project, summary, impact score, stage confidence, capex, stakeholders and source links.",
+          "Fuzzy title matching (threshold 0.85) and 30 km geo proximity for deduplication.",
+          "SQLite by default, PostgreSQL optional; custom sources via a YAML template."
+        ],
+        "ai": [
+          "Eventization prompt turns multilingual news into distinct project events with strict JSON fields covering 13 stage milestones from RFP to cancellation.",
+          "Stakeholder prompt assigns roles and tickers with a rationale and a high, med or low confidence label.",
+          "Scoring prompt rates stage confidence from rumor (0.0) to confirmed (1.0) and materiality by capex bucket with strategic boosts.",
+          "Runs on OpenAI GPT-4 Turbo by default, with Anthropic Claude 3 Sonnet as an alternative provider, at temperature 0.1 with JSON validation and retries."
+        ],
+        "stack": {
+          "frontend": "Streamlit, Pydeck, Plotly",
+          "backend": "Python ETL pipeline, SQLAlchemy, feedparser, BeautifulSoup",
+          "data": "SQLite or PostgreSQL",
+          "ai": "OpenAI or Anthropic LLMs, langdetect, deep-translator, geopy",
+          "deploy": "Local scripts (setup and run for Windows, macOS and Linux)"
+        },
+        "screens": [
+          {
+            "src": "media/projects/watchtower/s01-dashboard.jpg",
+            "title": "Dashboard",
+            "caption": "The main view shows headline metrics, a geographic distribution map and recent events, with all filters in the sidebar. It is empty here because no events were processed."
+          },
+          {
+            "src": "media/projects/watchtower/s02-time-window.jpg",
+            "title": "Time window",
+            "caption": "The days back slider widens the window from the default 30 days up to 90."
+          },
+          {
+            "src": "media/projects/watchtower/s03-capex-impact-filters.jpg",
+            "title": "Capex and impact filters",
+            "caption": "Narrow events to a capex range in USD millions and a minimum impact score."
+          },
+          {
+            "src": "media/projects/watchtower/s04-sector-filter.jpg",
+            "title": "Sector filter",
+            "caption": "Sector, subsector, country and stage options are read from the database, so they fill in as projects are saved."
+          },
+          {
+            "src": "media/projects/watchtower/s05-full-width.jpg",
+            "title": "Full-width view",
+            "caption": "With the sidebar collapsed the metrics, map and event list use the full page."
+          }
+        ],
+        "demo": "media/projects/watchtower/demo.mp4",
+        "poster": "media/projects/watchtower/demo.jpg",
+        "live": null,
+        "run": "./setup.sh  # creates venv and installs requirements.txt\n# add OPENAI_API_KEY to .env\npython main.py init && python main.py etl --days 7 && python main.py ui",
+        "notes": "Ran locally with SQLite: python main.py init, then the Streamlit dashboard (src/ui/app.py). One boot fix: pinned pyarrow below 17 because the latest pyarrow needs NumPy 2 and the repo pins NumPy 1.26.2. A real ETL run (main.py etl --days 7) completed but fetched 0 items from the feeds through this environment's network, and the three LLM stages need an OpenAI or Anthropic key, which was not available. The repo has no sample data or mock mode, so the database holds no events and every screen shows the dashboard's empty state; the map, event cards and stakeholder lists are not shown. Only 5 screens were captured because the app is a single dashboard page and further views would need real event data."
+      }
+    },
+    {
+      "name": "Needle",
+      "slug": "needle",
+      "category": "Document intelligence",
+      "calm": "Finds the one line that matters in a mountain of documents. Ask a plain question about a contract, a regulation, a spec, and it answers with the exact passage it came from.",
+      "punchline": "Turns a document library into a knowledge base you can have a conversation with.",
+      "github": "https://github.com/Raunaq-nous/Universal-RAG",
+      "shots": [],
+      "videos": {},
+      "tour": {
+        "slug": "needle",
+        "name": "Universal RAG",
+        "repo": "Raunaq-nous/universal-rag",
+        "tagline": "Agentic RAG search over SharePoint and local Office documents, PDFs and emails, with cited answers.",
+        "problem": "Corporate knowledge sits in SharePoint folders full of PowerPoint decks, spreadsheets, Word files, PDFs and email archives, and finding a specific figure means opening files one by one. Universal RAG indexes those folders and answers plain-English questions with the file, page, slide or sheet each answer came from. It is built to run on a work laptop with Python only, without Docker.",
+        "how": [
+          "Point it at a SharePoint folder path or a local folder and give the collection a name.",
+          "Parsers extract text from PowerPoint (with OCR on slide images), Excel, Word, PDF and email files, keeping page, slide and sheet numbers.",
+          "Text is split into 800-character chunks with 200 overlap, embedded with OpenAI text-embedding-3-large and stored in ChromaDB; MD5 hashes skip files that have not changed.",
+          "When you ask a question, an LLM first analyses it for intent, folders, file types and the kind of answer needed.",
+          "The agent retrieves the top matching chunks, optionally filtered by folder or file type, and generates an answer from that evidence with a confidence level.",
+          "Results can be exported to a three-sheet Excel workbook (Summary, Sources, Evidence) or sent through Outlook."
+        ],
+        "features": [
+          "Next.js interface with Index Documents and Ask Questions tabs, plus a single-file HTML interface for zero-install use.",
+          "Folder and file-type filters (PowerPoint, Excel, Word, PDF, Email) on queries.",
+          "Separate named collections for different document sets.",
+          "Evidence display with file name, file path, SharePoint link, page or slide number and relevance score.",
+          "Per-collection conversation history.",
+          "Model presets endpoint: best accuracy, balanced and cost effective.",
+          "Support for Azure OpenAI as well as OpenAI."
+        ],
+        "ai": [
+          "An LLM (GPT-4 Turbo by default) analyses each query and returns intent, folder and file type hints, and a refined query as JSON.",
+          "OpenAI text-embedding-3-large embeds document chunks for semantic retrieval in ChromaDB.",
+          "The same LLM writes the final answer from the retrieved evidence and cites the sources it used.",
+          "Tesseract OCR extracts text from images inside PowerPoint slides before embedding."
+        ],
+        "stack": {
+          "frontend": "Next.js 14, React 18, Tailwind CSS, lucide-react; standalone HTML UI",
+          "backend": "Python, FastAPI, Uvicorn, LangChain",
+          "data": "ChromaDB vector store, FAISS, JSON index state",
+          "ai": "OpenAI or Azure OpenAI (GPT-4 Turbo, text-embedding-3-large), Tesseract OCR",
+          "deploy": "Local Python launcher and Windows batch file, Docker Compose"
+        },
+        "screens": [
+          {
+            "src": "media/projects/needle/s01-index-documents.jpg",
+            "title": "Index documents",
+            "caption": "The indexing tab takes a SharePoint folder path, a collection name and a recursive option before you start indexing."
+          },
+          {
+            "src": "media/projects/needle/s02-index-configured.jpg",
+            "title": "Indexing setup",
+            "caption": "Here a proposals folder is pointed at a collection called proposals, ready to be parsed, chunked and embedded."
+          },
+          {
+            "src": "media/projects/needle/s03-ask-questions.jpg",
+            "title": "Ask questions",
+            "caption": "The query tab lets you pick a collection and type a question in plain English."
+          },
+          {
+            "src": "media/projects/needle/s04-query-filters.jpg",
+            "title": "Query with filters",
+            "caption": "Optional filters narrow retrieval to one folder and one file type, here PowerPoint, before the agent answers."
+          },
+          {
+            "src": "media/projects/needle/s05-simple-ui.jpg",
+            "title": "Simple HTML interface",
+            "caption": "A single HTML file that talks to the same API, made for colleagues who cannot install Node. It shows the server connection status."
+          },
+          {
+            "src": "media/projects/needle/s06-simple-ui-question.jpg",
+            "title": "Simple UI query",
+            "caption": "Index a folder and ask a question in two steps, then export the result to Excel or email it."
+          },
+          {
+            "src": "media/projects/needle/s07-api-docs.jpg",
+            "title": "API reference",
+            "caption": "FastAPI docs list the health, SharePoint, indexing, query, collection, conversation and export endpoints."
+          },
+          {
+            "src": "media/projects/needle/s08-model-recommendations.jpg",
+            "title": "Model presets",
+            "caption": "A live call to the model recommendations endpoint returns the three presets with their model, embedding, temperature and cost level."
+          }
+        ],
+        "demo": "media/projects/needle/demo.mp4",
+        "poster": "media/projects/needle/demo.jpg",
+        "live": null,
+        "run": "python -m venv venv && source venv/bin/activate\npip install -r backend/requirements.txt\n# add OPENAI_API_KEY to .env\npython backend/main.py  # API on :8000, then open simple_ui.html\ncd frontend && npm install && npm run dev  # optional Next.js UI",
+        "notes": "Ran locally: FastAPI backend (uvicorn backend.main:app) and the Next.js frontend in dev mode, plus simple_ui.html served statically, all on capture ports. The backend imports win32com for Outlook at startup, which only exists on Windows, so a stub module was put on PYTHONPATH outside the repo; Outlook email does not work on Linux. pywin32 was left out of the install. No OpenAI key was available and the repo has no mock or offline mode, so no documents were indexed and no answers were generated; the screens show the real input forms, filters and API with no answer or evidence views. SharePoint is not configured, so the health check reports it as disconnected and no folder list appears. The model recommendations screen is real output from the running API."
+      }
+    },
+    {
+      "name": "Blueprint",
+      "slug": "blueprint",
+      "category": "Planning",
+      "calm": "Turns a one paragraph brief into a real plan with tasks, dependencies, and a timeline. Not a template, it actually thinks about your project.",
+      "punchline": "Gets you from blank page to structured workplan in the time it takes to write the brief.",
+      "shots": [],
+      "videos": {},
+      "tour": null
+    },
+    {
+      "name": "Haus Nous",
+      "slug": "haus-nous",
+      "category": "Strategy platform",
+      "calm": "A thinking partner that has read every strategy framework so you do not have to. Describe a business problem, get structured guidance back, fast.",
+      "punchline": "What consulting looks like when the analytical parts are automated and the judgment stays human.",
+      "github": "https://github.com/Raunaq-nous/Haus-Nous",
+      "shots": [],
+      "videos": {},
+      "tour": {
+        "slug": "haus-nous",
+        "name": "goku.ai",
+        "repo": "Raunaq-nous/haus-nous",
+        "tagline": "A strategy consulting front end that maps a business challenge to industry-specific AI tools and classic consulting frameworks.",
+        "problem": "Consulting teams and business leads need a quick way to go from a stated problem to the right analysis tools and frameworks. This app packages a tool catalog, a framework library and a console that recommends tools, aimed at running short, human-validated pilots.",
+        "how": [
+          "The landing page explains the model: describe the challenge, run a 2 to 4 week pilot with human validation gates, then scale the results.",
+          "The Tools page lists six custom tools (ARCHITECT, ORACLE, PULSE, SENTINEL, PRISM, APEX) that can be filtered by twelve industries, tool category and search.",
+          "The Frameworks page holds twelve consulting frameworks such as Porter's Five Forces, BCG Growth-Share Matrix and Business Model Canvas, filtered by category, difficulty and search.",
+          "In the Console you type a strategic challenge or pick an example query and the console replies with a recommended tool suite and an estimated pilot duration."
+        ],
+        "features": [
+          "Sidebar navigation across Index, Console, Tools and Frameworks",
+          "Tool catalog with industry tags, key capabilities and pilot duration per tool",
+          "Industry filter covering twelve sectors plus a tool category filter and text search",
+          "Framework repository with category and difficulty filters, applications and key components",
+          "Terminal-style console with example queries and recommended tool chips",
+          "Dark glassmorphism design with Framer Motion scroll animations"
+        ],
+        "ai": [
+          "The console response is simulated in the browser: after a short delay it returns a fixed analysis message with three recommended tools (Market Entry Analyzer, Competitive Intel Engine, Financial Model Builder).",
+          "No model is called yet; the README lists backend LLM integration as a roadmap item."
+        ],
+        "stack": {
+          "frontend": "Next.js 14 App Router, React 18, TypeScript, Tailwind CSS, Framer Motion, Lucide icons",
+          "backend": "None; all pages are static or client-rendered",
+          "data": "Tool, framework and industry data defined as TypeScript constants in the repo",
+          "ai": "Simulated console responses; no LLM integration yet",
+          "deploy": "Not stated in the repo"
+        },
+        "screens": [
+          {
+            "src": "media/projects/haus-nous/s01-home.jpg",
+            "title": "Home",
+            "caption": "Landing hero with the pitch for custom AI tools per industry, headline stats and a sample execution card."
+          },
+          {
+            "src": "media/projects/haus-nous/s02-process.jpg",
+            "title": "Process",
+            "caption": "The three-step model: describe the challenge, run a pilot with human validation, and scale results."
+          },
+          {
+            "src": "media/projects/haus-nous/s03-capabilities.jpg",
+            "title": "Capabilities",
+            "caption": "Four capability areas: strategy execution, process automation, data and analytics, and risk and governance."
+          },
+          {
+            "src": "media/projects/haus-nous/s04-tools.jpg",
+            "title": "Tools catalog",
+            "caption": "The tools marketplace with a custom tool request banner, search box and industry and category filters."
+          },
+          {
+            "src": "media/projects/haus-nous/s05-tools-filtered.jpg",
+            "title": "Tools filtered by industry",
+            "caption": "Tools narrowed to Financial Services, each card showing capabilities, industry tags and pilot length."
+          },
+          {
+            "src": "media/projects/haus-nous/s06-frameworks.jpg",
+            "title": "Framework repository",
+            "caption": "Library of consulting frameworks with search and category and difficulty filters."
+          },
+          {
+            "src": "media/projects/haus-nous/s07-frameworks-filtered.jpg",
+            "title": "Frameworks filtered",
+            "caption": "Strategy frameworks at Beginner level, such as Porter's Five Forces, BCG Growth-Share Matrix and SWOT, with applications and components."
+          },
+          {
+            "src": "media/projects/haus-nous/s08-console.jpg",
+            "title": "Console",
+            "caption": "The strategy execution terminal with example queries to start from."
+          },
+          {
+            "src": "media/projects/haus-nous/s09-console-input.jpg",
+            "title": "Describing a challenge",
+            "caption": "A challenge typed into the console input before executing."
+          },
+          {
+            "src": "media/projects/haus-nous/s10-console-recommendation.jpg",
+            "title": "Tool recommendation",
+            "caption": "The console reply with recommended tools and an estimated 2 to 3 week pilot."
+          }
+        ],
+        "demo": "media/projects/haus-nous/demo.mp4",
+        "poster": "media/projects/haus-nous/demo.jpg",
+        "live": null,
+        "run": "npm install && npm run dev",
+        "notes": "Ran locally as a production build (next build, next start) with no changes to the repo. The app has no backend or LLM calls; the console reply is a canned simulated response coded into the page, captured as the app produces it. The app brands itself goku.ai while the README calls it Haus Nos. Tool Deploy buttons link to /tools/<id> pages, which show Tool not found for the six catalog tools, and the older /chat and /tools/ai-strategy-advisor pages use an outdated light theme that renders poorly, so those were not captured."
+      }
+    },
+    {
+      "name": "Pulse",
+      "slug": "pulse",
+      "category": "Research automation",
+      "calm": "The whole survey, minus the weeks. Give it a question and it designs the survey, gathers responses, and writes up what it found.",
+      "punchline": "Compresses a multi-week survey research cycle into something that runs in hours.",
+      "github": "https://github.com/Raunaq-nous/Survey-Tool",
+      "shots": [],
+      "videos": {},
+      "tour": {
+        "slug": "pulse",
+        "name": "Agentic Research Platform",
+        "repo": "Raunaq-nous/Survey-Tool",
+        "tagline": "Agent pipeline that plans, authors, validates and publishes B2B and B2C surveys to Qualtrics.",
+        "problem": "Writing a research survey means turning a vague goal into sections, question types, scales and compliance checks, then rebuilding it by hand in Qualtrics. Research teams repeat this for every study and reuse their old question banks inconsistently. The platform takes a goal and audience and walks it through planning, authoring, validation and publishing using the team's own question banks as reference.",
+        "how": [
+          "Upload question banks, templates, policy documents and past surveys into a corpus, where they are chunked and embedded.",
+          "Describe the research goal, audience (B2C, B2B, minors or mixed), and topics that must be included.",
+          "The Planner agent turns that into a JSON survey spec with sections, scale policy, logic policy, length budget and language policy.",
+          "The Author agent writes questions per section, using a four-stage retrieval over the corpus (filter, semantic rerank, diversity, policy veto) for reference questions.",
+          "The Validator agent runs rule-based checks on scales, types, duplicates, leading words, compliance, length and required items, then an LLM pass that scores clarity and neutrality.",
+          "The Publisher agent maps questions to Qualtrics question types, builds blocks and flow, and activates the survey; the wizard also exports JSON, CSV or Markdown."
+        ],
+        "features": [
+          "Six-step wizard: Welcome, Knowledge Base, Plan, Review, Validate, Export.",
+          "Classic tabbed UI with Survey Planner, Question Author, Validator, Model Browser and Document Upload.",
+          "Model registry of 19 paid and open-source models with provider, supported tasks and quality score, filterable by type.",
+          "Rule-based checks for leading or prescriptive wording, duplicate questions (similarity threshold 0.90), scale and type mismatches, and survey length limits.",
+          "Support in the spec for MaxDiff, CBC, Gabor-Granger and Van Westendorp pricing methods.",
+          "Qualtrics publishing through the Qualtrics API.",
+          "SQLite mode with no Docker or PostgreSQL, plus a PostgreSQL and pgvector setup."
+        ],
+        "ai": [
+          "Planner agent prompts an LLM (GPT-4 Turbo by default) to produce a structured survey specification as JSON.",
+          "Author agent prompts an LLM to write question stems and options per section, grounded in retrieved chunks from the corpus.",
+          "Validator agent asks an LLM to score each question for clarity, neutrality, redundancy and coverage on a 1 to 5 scale.",
+          "OpenAI embeddings (text-embedding-3-small) index the uploaded corpus for retrieval.",
+          "A model manager routes tasks to OpenAI, Anthropic, Google or open-source models via Ollama or vLLM."
+        ],
+        "stack": {
+          "frontend": "Static HTML, CSS and vanilla JavaScript (wizard and classic UI)",
+          "backend": "Python, FastAPI, Uvicorn, SQLAlchemy",
+          "data": "SQLite or PostgreSQL with pgvector",
+          "ai": "OpenAI and Anthropic SDKs, OpenAI embeddings, optional Ollama or vLLM",
+          "deploy": "Docker Compose, Gitpod, Railway or Render guides"
+        },
+        "screens": [
+          {
+            "src": "media/projects/pulse/s01-welcome.jpg",
+            "title": "Welcome",
+            "caption": "The wizard landing page lays out the six-step journey from uploading knowledge to exporting a survey. The badge at the top shows the API health check."
+          },
+          {
+            "src": "media/projects/pulse/s02-knowledge-base.jpg",
+            "title": "Knowledge base",
+            "caption": "Pick a document type and audience and attach files, here the repo's sample B2C question bank, to add to the corpus the Author agent retrieves from."
+          },
+          {
+            "src": "media/projects/pulse/s03-plan-survey.jpg",
+            "title": "Plan survey",
+            "caption": "Enter the research goal, target audience, model tier and must-include topics. Submitting sends this to the Planner agent."
+          },
+          {
+            "src": "media/projects/pulse/s04-validate.jpg",
+            "title": "Validate",
+            "caption": "The validation step lists what gets checked: clarity, leading questions, length and respondent fatigue, GDPR and compliance, and question flow."
+          },
+          {
+            "src": "media/projects/pulse/s05-export.jpg",
+            "title": "Export",
+            "caption": "The final step downloads the validated survey as JSON, CSV or Markdown."
+          },
+          {
+            "src": "media/projects/pulse/s06-classic-planner.jpg",
+            "title": "Classic UI: Survey Planner",
+            "caption": "The tabbed classic interface exposes each agent separately. The planner form takes a goal, audience, required topics and model type."
+          },
+          {
+            "src": "media/projects/pulse/s07-question-author.jpg",
+            "title": "Question Author",
+            "caption": "Generate a set number of questions of a chosen type, such as Likert scale, for a single topic."
+          },
+          {
+            "src": "media/projects/pulse/s08-model-registry.jpg",
+            "title": "Model registry",
+            "caption": "Browse the models seeded into the registry, with provider, paid or open-source type and quality score."
+          },
+          {
+            "src": "media/projects/pulse/s09-models-open-source.jpg",
+            "title": "Open-source models",
+            "caption": "Filtering by type shows the open-source options, such as Llama 3.1 70B and Qwen 2.5 72B via Ollama."
+          },
+          {
+            "src": "media/projects/pulse/s10-upload-corpus.jpg",
+            "title": "Upload documents",
+            "caption": "The classic upload tab adds question banks and templates to the knowledge base and lists what has been uploaded."
+          },
+          {
+            "src": "media/projects/pulse/s11-api-docs.jpg",
+            "title": "API reference",
+            "caption": "The FastAPI Swagger page lists the corpus, survey, study, agent and model endpoints the UI calls."
+          }
+        ],
+        "demo": "media/projects/pulse/demo.mp4",
+        "poster": "media/projects/pulse/demo.jpg",
+        "live": null,
+        "run": "python setup_sqlite.py  # creates venv, installs packages, writes .env with DATABASE_URL=sqlite:///./survey_data.db, creates tables, seeds the model registry\nbash start_app.sh  # starts the FastAPI backend on :8000 and the frontend UI on :3000",
+        "notes": "Ran locally with SQLite: FastAPI backend from backend/ and the static frontend served with python -m http.server. Installed the minimal package list from setup_sqlite.py plus numpy and tenacity, created tables and seeded the model registry the same way the setup script does. Local-only changes: pointed the frontend API base URL at the capture port, and fixed the /health check to wrap SELECT 1 in sqlalchemy text() so it works on SQLAlchemy 2 (without it the status badge shows Error). No LLM API key was available and the repo has no mock mode, so the Planner, Author and LLM validation steps were not run and no generated survey is shown; corpus upload also needs OpenAI embeddings, so files were selected but not submitted. The Review, Validate and Export wizard steps are shown in their empty state, reached by calling the wizard's own goToStep function since the UI only advances after a plan is generated. The model browser and API docs show real data from the running backend. The task filter in the model browser returns nothing because it reads a field the registry does not return, and model cards show an 'undefined' task badge for the same reason."
+      }
+    },
+    {
+      "name": "Yardstick",
+      "slug": "yardstick",
+      "category": "Benchmarking",
+      "calm": "Shows exactly where value is leaking out of a project by holding it against its peers. How you actually compare, not how you would like to think you do.",
+      "punchline": "Tells you how your project actually compares and where the value is leaking.",
+      "github": "https://github.com/Raunaq-nous/Solar-Project-Benchmarking",
+      "shots": [],
+      "videos": {},
+      "tour": {
+        "slug": "yardstick",
+        "name": "Solar Project Benchmarking",
+        "repo": "Raunaq-nous/solar-project-benchmarking",
+        "tagline": "An on-premises platform for outside-in CapEx and schedule benchmarking of utility-scale solar PV projects.",
+        "problem": "Consultants benchmarking a solar project's cost and schedule have to find comparable projects, pull defensible numbers from scattered public sources and normalize them before any comparison is fair. This platform is built to plan that research, score source credibility, normalize costs for time, currency and location, and then model CapEx and schedule against the reference class. It targets management consultants working in restricted corporate environments.",
+        "how": [
+          "Create a project with its name, asset type, location and capacity in the web UI; it is stored through the FastAPI projects API.",
+          "The research planner turns the project into a query plan: search queries with capacity variants, target domains, must-include and exclude terms, and crawl heuristics.",
+          "The research service crawls allowed sources, extracts facts and scores each source's credibility.",
+          "The normalization service adjusts comparator costs to a base quarter and currency and flags conflicts between sources.",
+          "CapEx (parametric fit, variance waterfall, levers) and schedule (CPM, Monte Carlo, RCPSP) endpoints are defined as the modeling layer."
+        ],
+        "features": [
+          "Dashboard with project counts, database status and API health indicator",
+          "Create, list and soft-delete projects",
+          "Research query planner generating search queries and target domains per project",
+          "Credibility scoring and conflict detection services",
+          "Time, currency and location normalization service",
+          "Interactive Swagger and ReDoc API documentation",
+          "Database schema covering sources, extracts, comparators, CapEx models, schedules, Monte Carlo runs, exports and audit logs"
+        ],
+        "ai": [
+          "No LLM is used. Research planning, credibility scoring and normalization are rule-based Python services.",
+          "The CapEx modeling and schedule analytics endpoints currently return placeholder values in this repo."
+        ],
+        "stack": {
+          "frontend": "Single-file Vue 3 page with Tailwind CSS",
+          "backend": "Python, FastAPI, SQLAlchemy, Pydantic, structlog",
+          "data": "PostgreSQL (UUID/JSONB models); SQLite intended as default",
+          "ai": "None (rule-based research planning and scoring)",
+          "deploy": "Local uvicorn server; frontend opened as a static file"
+        },
+        "screens": [
+          {
+            "src": "media/projects/yardstick/s01-dashboard.jpg",
+            "title": "Dashboard",
+            "caption": "The home screen with total and active project counts, a live API connection badge and quick actions."
+          },
+          {
+            "src": "media/projects/yardstick/s02-create-project.jpg",
+            "title": "Create project",
+            "caption": "The new project form: name, asset type (solar PV, wind or storage), location and capacity in MW."
+          },
+          {
+            "src": "media/projects/yardstick/s03-projects-list.jpg",
+            "title": "Projects",
+            "caption": "Projects saved through the API, with asset type, location, status and view or delete actions."
+          },
+          {
+            "src": "media/projects/yardstick/s04-dashboard-with-projects.jpg",
+            "title": "Dashboard with projects",
+            "caption": "The dashboard after three projects were added, with counts read from the API."
+          },
+          {
+            "src": "media/projects/yardstick/s05-api-docs-tab.jpg",
+            "title": "API Docs tab",
+            "caption": "Links to Swagger and ReDoc and a list of the main endpoints for projects, research planning and normalization."
+          },
+          {
+            "src": "media/projects/yardstick/s06-swagger.jpg",
+            "title": "Swagger API",
+            "caption": "The FastAPI interactive docs listing the system, projects, research, normalization, CapEx, schedule and export endpoints."
+          },
+          {
+            "src": "media/projects/yardstick/s07-research-plan.jpg",
+            "title": "Research plan",
+            "caption": "A live call to the research planner for a 690 MW Nevada project, returning the generated search queries."
+          }
+        ],
+        "demo": "media/projects/yardstick/demo.mp4",
+        "poster": "media/projects/yardstick/demo.jpg",
+        "live": null,
+        "run": "python -m venv venv && source venv/bin/activate\npip install -r api/requirements.txt\ncd api && uvicorn main:app --reload --port 8000\n# then open frontend/index.html in a browser",
+        "notes": "Backend and frontend ran locally. The default SQLite mode fails at startup because the models use PostgreSQL UUID columns, and db/schema.sql no longer matches the models, so the API ran against a local PostgreSQL 16 with tables created by the app's own init code (DATABASE_URL env var). The frontend loads Vue and Tailwind from CDNs that are blocked in this environment and hardcodes the API on port 8000; during capture the browser was served the same Vue 3 build from npm, a Tailwind v3 build compiled from index.html, and Swagger UI assets from npm, and the port was redirected, with no change to the repo. The three projects were typed into the real form as example inputs. The dashboard's Database card always says SQLite and the Created column shows Invalid Date; both are as the app renders them. CapEx and schedule endpoints return placeholder values, so they are not shown as results. No LLM is involved."
+      }
+    },
+    {
+      "name": "First Draft",
+      "slug": "first-draft",
+      "category": "Document generation",
+      "calm": "A real first draft of a client proposal before the coffee kicks in. It adapts to the client and scope instead of making you fill in blanks.",
+      "punchline": "First draft of a client proposal in the time it takes to write the brief.",
+      "github": "https://github.com/Raunaq-nous/Proposal-Builder",
+      "shots": [],
+      "videos": {},
+      "tour": {
+        "slug": "first-draft",
+        "name": "Proposal Builder",
+        "repo": "Raunaq-nous/proposal-builder",
+        "tagline": "Turns an RFP PDF into a project approach deck, using past proposals as reference and an existing template's formatting.",
+        "problem": "Consultants answering an RFP rebuild the same project approach slides each time: workstreams, modules, dependencies, a timeline and a governance plan. The firm's past proposals already hold these patterns but are hard to reuse. Proposal Builder learns from a local repository of historical RFPs and proposals and drafts the approach for a new RFP, keeping all data on the user's machine.",
+        "how": [
+          "Index historical RFP PDFs and proposal PPTX files into a local ChromaDB store with OpenAI embeddings.",
+          "Upload a new RFP PDF or pick one from data/rfps, then pick a proposal template from data/proposals.",
+          "The RFP is parsed with pdfplumber to get its full text and project name.",
+          "Agents extract workstreams, map dependencies between them, build MECE modules per workstream and optimise the timeline, each using evidence retrieved from past proposals.",
+          "A governance calculator sets steering committee and weekly meeting schedules from the project duration and similar historical projects.",
+          "You review and edit the overview, workstream, module and governance content in tabs, then the slide cloner copies the template's approach slides and fills them with the edited content to produce a PowerPoint file."
+        ],
+        "features": [
+          "Streamlit app with three guided steps: select or upload RFP, select template, generate content.",
+          "Sidebar system status that checks for the API key and an indexed database.",
+          "Human-in-the-loop slide editor with tabs for project overview, workstreams, modules, and timeline and governance before the deck is built.",
+          "Slide cloning that keeps the template's formatting, shapes, colours and layouts while replacing text.",
+          "Gantt-style timeline visuals with workstream names inside bars, plus Excel, PowerPoint and PDF exports.",
+          "Jupyter notebooks for a quick RFP analyser and a detailed step-by-step workflow."
+        ],
+        "ai": [
+          "WorkstreamAgent uses GPT-4o-mini with retrieved proposal evidence to extract and enhance workstreams from the RFP text.",
+          "DependencyAgent identifies sequential and parallel dependencies at module level.",
+          "ModuleAgent builds non-overlapping modules for each workstream.",
+          "TimelineOptimizer adjusts workstream timing based on patterns found in the repository.",
+          "RAG retrieval over OpenAI text-embedding-3-large vectors supplies evidence and records reasoning logs for transparency."
+        ],
+        "stack": {
+          "frontend": "Streamlit",
+          "backend": "Python, LangChain",
+          "data": "ChromaDB (local), pdfplumber, python-pptx, openpyxl",
+          "ai": "OpenAI GPT-4o-mini, text-embedding-3-large",
+          "deploy": "Local desktop app via run_app.sh or run_app.bat"
+        },
+        "screens": [
+          {
+            "src": "media/projects/first-draft/s01-home.jpg",
+            "title": "Home",
+            "caption": "The app opens on Step 1 with an RFP uploader, and the sidebar lists requirements and system status for the API key and indexed database."
+          },
+          {
+            "src": "media/projects/first-draft/s02-rfp-uploaded.jpg",
+            "title": "RFP uploaded",
+            "caption": "An RFP PDF is uploaded and saved to data/rfps, and the template picker appears in Step 2."
+          },
+          {
+            "src": "media/projects/first-draft/s03-template-selected.jpg",
+            "title": "Template information",
+            "caption": "The chosen proposal template is confirmed, and its file and path are shown. Its formatting will be cloned for the output deck."
+          },
+          {
+            "src": "media/projects/first-draft/s04-ready-to-generate.jpg",
+            "title": "Ready to generate",
+            "caption": "With an RFP and template selected, Step 3 offers the Generate Content button that starts the agent pipeline."
+          },
+          {
+            "src": "media/projects/first-draft/s05-select-existing-rfp.jpg",
+            "title": "Select existing RFP",
+            "caption": "Instead of uploading, you can pick any RFP already in the data/rfps folder."
+          },
+          {
+            "src": "media/projects/first-draft/s06-generate-needs-key.jpg",
+            "title": "Generation start",
+            "caption": "Generation begins with a progress bar. In this local run it stops at initialisation because no OpenAI key is set."
+          }
+        ],
+        "demo": "media/projects/first-draft/demo.mp4",
+        "poster": "media/projects/first-draft/demo.jpg",
+        "live": null,
+        "run": "./setup.sh  # creates venv and installs requirements.txt\n# add OPENAI_API_KEY to .env, put RFP PDFs in data/rfps and proposal PPTX files in data/proposals\npython index_database.py\n./run_app.sh  # or: streamlit run app.py",
+        "notes": "Ran the real Streamlit app (streamlit run app.py) locally. The repo ships no data (data/ is gitignored), and the app stops at Step 2 without a template, so two placeholder input files were created for the capture: a short one-page sample RFP PDF and a seven-slide blank template PPTX, named after the examples in the README. No OpenAI key was available and the repo has no mock mode, so the database was not indexed and content generation stops at 'OpenAI API key not found'. The slide editor, generated workstreams, timeline charts and PowerPoint download were not reached and are not shown. Notebooks in the repo have no saved outputs to use instead."
+      }
+    },
+    {
+      "name": "Maate",
+      "slug": "maate",
+      "category": "Preventive health",
+      "calm": "One calm place to look after your parents' health before something goes wrong. It holds their history, medications, diet, and routine, and nudges them and you at the right moments. I built it because caring for aging parents from a distance is hard and there was no single calm place to do it.",
+      "punchline": "AI personal health & chronic care platform built on Next.js 15.5, React 19, NestJS, and pgvector semantic retrieval.",
+      "github": "https://github.com/Haus-Nous/Maate",
+      "shots": [
+        {
+          "src": "media/projects/maate/01-dashboard.jpg",
+          "alt": "Maate: dashboard screen"
+        },
+        {
+          "src": "media/projects/maate/02-family.jpg",
+          "alt": "Maate: family screen"
+        },
+        {
+          "src": "media/projects/maate/03-extraction-review.jpg",
+          "alt": "Maate: extraction review screen"
+        },
+        {
+          "src": "media/projects/maate/04-upload.jpg",
+          "alt": "Maate: upload screen"
+        },
+        {
+          "src": "media/projects/maate/05-permissions.jpg",
+          "alt": "Maate: permissions screen"
+        },
+        {
+          "src": "media/projects/maate/06-reminders.jpg",
+          "alt": "Maate: reminders screen"
+        }
+      ],
+      "videos": {},
+      "tour": {
+        "slug": "maate",
+        "name": "Maate",
+        "repo": "Raunaq-nous/Maate",
+        "tagline": "A personal health record app for patients and families that stores reports, tracks medications and reminders, and shares records with doctors through expiring links.",
+        "problem": "Medical reports, prescriptions and reminders for a household are usually scattered across paper, chat threads and different clinics, and sharing them with a new doctor is slow. Maate gives patients and caregivers one place to keep clinical records for themselves and their dependants, with consent controls and time-limited doctor access.",
+        "how": [
+          "A user registers with explicit, separate consents for data processing, AI summarisation and AI chat, then signs in to a Next.js web app backed by a NestJS API.",
+          "Medication, meal and water reminders are stored per user and shown as a daily schedule with adherence tracking.",
+          "Uploaded reports go to S3-compatible storage and a BullMQ job sends them to an OCR service (Tesseract) and an AI service that extracts medicines and writes a clinical summary.",
+          "The user reviews extracted medications before they are added to the reminder schedule.",
+          "Family profiles let one account manage parents, children and other dependants, and caregivers can be invited with access permissions.",
+          "A doctor share creates a signed, expiring link to a read-only clinician portal showing the patient's medications, reports and vitals."
+        ],
+        "features": [
+          "Email and password registration with DPDP and HIPAA style consent toggles, OTP verification and refresh token rotation",
+          "Health dashboard with medications due today, hydration, AI insights and quick actions",
+          "Daily schedule of medicine, meal and water reminders with adherence for the day",
+          "Family Health Vault to add and manage dependant profiles",
+          "Doctor share links with chosen access duration, view counts and revocation",
+          "Read-only clinician portal opened from the share link",
+          "Report upload with OCR and an extraction review step with per-medicine confidence",
+          "AI chat assistant over the user's records using retrieval over pgvector embeddings",
+          "Health timeline and records views with filters, plus data export and account erasure"
+        ],
+        "ai": [
+          "The AI service summarises OCR text from a report into a clinical summary and a plain-language summary using a Groq-hosted model (openai/gpt-oss-120b by default) or OpenAI.",
+          "Extracted medications carry confidence scores and low-confidence items are flagged for the user to verify before scheduling.",
+          "Document chunks are embedded with a bge-small sentence-transformer into pgvector, and the chat assistant retrieves relevant chunks to answer questions about the user's records.",
+          "When no LLM key is configured, the AI service returns summaries explicitly flagged as mock, and the database records that flag."
+        ],
+        "stack": {
+          "frontend": "Next.js 15 App Router, React 19, Tailwind CSS, TanStack Query, Zustand; Expo React Native mobile app",
+          "backend": "NestJS 10 REST API with Prisma, BullMQ and Redis; Python FastAPI AI and OCR services",
+          "data": "PostgreSQL with pgvector, Redis, S3-compatible object storage",
+          "ai": "Groq or OpenAI LLMs, sentence-transformers (bge-small) embeddings, Tesseract OCR",
+          "deploy": "Vercel for the web app, Docker Compose with Caddy for the staging stack"
+        },
+        "screens": [
+          {
+            "src": "media/projects/maate/s01-login.jpg",
+            "title": "Sign in",
+            "caption": "The login screen with email and password plus Google and Apple buttons."
+          },
+          {
+            "src": "media/projects/maate/s02-register.jpg",
+            "title": "Create account",
+            "caption": "Registration with live password rules and separate consent checkboxes for core data processing, AI document summarisation and the AI chat assistant."
+          },
+          {
+            "src": "media/projects/maate/s03-dashboard.jpg",
+            "title": "Health dashboard",
+            "caption": "The home screen after login: quick actions, health score, sleep, hydration, weekly adherence, daily medications and AI insights."
+          },
+          {
+            "src": "media/projects/maate/s04-reminders.jpg",
+            "title": "Your schedule",
+            "caption": "Medicine, water and meal reminders loaded from the API, with today's adherence and notification settings."
+          },
+          {
+            "src": "media/projects/maate/s05-add-family-member.jpg",
+            "title": "Add family member",
+            "caption": "The drawer for adding a dependant profile with name, relationship, gender and date of birth."
+          },
+          {
+            "src": "media/projects/maate/s06-family-vault.jpg",
+            "title": "Family Health Vault",
+            "caption": "Profiles the user manages for parents and children, each with a link to its caregivers."
+          },
+          {
+            "src": "media/projects/maate/s07-doctor-share.jpg",
+            "title": "Doctor share",
+            "caption": "Generate a consultation link for a named doctor and choose how long access lasts, from 24 hours to 30 days."
+          },
+          {
+            "src": "media/projects/maate/s08-permissions.jpg",
+            "title": "Caregiver and doctor permissions",
+            "caption": "Active doctor links with expiry, view count and a revoke button, plus caregiver invitations."
+          },
+          {
+            "src": "media/projects/maate/s09-doctor-portal.jpg",
+            "title": "Clinician portal",
+            "caption": "What the doctor sees from the share link: a read-only view of the patient's active medications, shared reports and vitals, with the access expiry shown."
+          },
+          {
+            "src": "media/projects/maate/s10-upload.jpg",
+            "title": "Add medical record",
+            "caption": "Drag and drop PDFs or photos of lab reports for OCR and extraction, with privacy notes and filing tips."
+          },
+          {
+            "src": "media/projects/maate/s11-review-extraction.jpg",
+            "title": "Review extraction",
+            "caption": "Medicines detected in a report with dosage, timing and confidence, where the user corrects or removes items before approving them into the schedule."
+          },
+          {
+            "src": "media/projects/maate/s12-ai-chat.jpg",
+            "title": "AI medical assistant",
+            "caption": "The chat assistant with suggested questions about reports, trends and medications, and past conversations on the left."
+          }
+        ],
+        "demo": "media/projects/maate/demo.mp4",
+        "poster": "media/projects/maate/demo.jpg",
+        "live": "https://maate-web.vercel.app/",
+        "run": "pnpm install && docker compose up -d && pnpm --filter @maate/database db:migrate && pnpm --filter @maate/database db:seed && pnpm --filter @maate/api dev && pnpm --filter @maate/web dev",
+        "notes": "Ran the NestJS API and the Next.js web app locally against a local PostgreSQL 16 with pgvector and a local Redis, with all Prisma migrations applied. The account Priya Sharma was registered through the real sign-up form and signed in through the real login form (no faked cookie this time), and the repo's seed script added her medicine, meal and water reminders. The three family profiles and the doctor share link were created through the UI, and the clinician portal shows the real API response for that link. Some dashboard widgets (health score, sleep, hydration, AI insights, the daily medications card) are static content in the dashboard components rather than API data. The Review Extraction screen and the report detail page render sample data built into the web app when no real document is loaded. The OCR and AI services, S3 storage and the Expo mobile app were not run: no LLM key, no S3 endpoint and no Tesseract were available, so no report was processed and the chat assistant was captured before sending a message. The OTP verification page is not reachable before login because the web middleware does not list it as public, so registration redirects straight to login. Dev-only overlays (TanStack Query devtools, Next.js dev indicator) were hidden with CSS in the browser. Older screenshots 01 to 06 are kept."
+      }
+    },
+    {
+      "name": "Hitman",
+      "slug": "hitman",
+      "category": "Sport and prediction",
+      "calm": "Cricket, scored on skill alone. No luck, no pay to win. You read the game ball by ball, and a scoring engine rewards you purely on how well you called it.",
+      "punchline": "Progressive Web App for live cricket commentary ingest, private leagues with invite codes, and PostgreSQL/Prisma persistence.",
+      "github": "https://github.com/Haus-Nous/Hitman",
+      "shots": [
+        {
+          "src": "media/projects/hitman/01-home.jpg",
+          "alt": "Hitman: home screen"
+        },
+        {
+          "src": "media/projects/hitman/02-schedule.jpg",
+          "alt": "Hitman: schedule screen"
+        },
+        {
+          "src": "media/projects/hitman/03-standings.jpg",
+          "alt": "Hitman: standings screen"
+        },
+        {
+          "src": "media/projects/hitman/04-squads.jpg",
+          "alt": "Hitman: squads screen"
+        },
+        {
+          "src": "media/projects/hitman/05-leagues.jpg",
+          "alt": "Hitman: leagues screen"
+        }
+      ],
+      "videos": {},
+      "tour": {
+        "slug": "hitman",
+        "name": "ALTER EGO",
+        "repo": "Raunaq-nous/Hitman",
+        "tagline": "A free-to-play IPL fantasy cricket app with private leagues, an 11-player team builder and live scores, now fronted by the ALTER EGO sports desk landing page.",
+        "problem": "Friends who follow the IPL want a private way to pick fantasy teams for each match and compare results without entry fees or payouts. HITMAN started as that app; the Phase 0 rework removed money flows, random scoring and mock data, and added an ALTER EGO landing page for a planned multi-sport sports desk and prediction game.",
+        "how": [
+          "The landing page explains the ALTER EGO concept and runs a Make the Call demo: pick a decision in a frozen match moment, lock it in and see how a toy model graded the call.",
+          "Visitors can browse the IPL 2026 schedule of 70 league matches, all ten squads with captains and coaches, and a points table snapshot.",
+          "After registering with email and password (NextAuth credentials), a user creates a private league with an invite code or joins one with a 6-digit code.",
+          "The league lobby lists live and upcoming matches; JOIN CONTEST opens the team builder for that fixture.",
+          "The builder enforces 11 players, a 100 credit cap and role limits (3 to 6 batters and bowlers, 1 to 4 all-rounders, 1 to 3 wicketkeepers), then asks for a captain (2x points) and vice-captain (1.5x points).",
+          "The server re-validates the team with the same shared rules, closes selection once a match leaves UPCOMING, and shows the locked-in XI."
+        ],
+        "features": [
+          "Private leagues with cryptographically random invite codes",
+          "Team builder with role filters, credits left and team progress bars",
+          "Captain and vice-captain multipliers from a versioned scoring config",
+          "Full IPL 2026 schedule and squads for all ten franchises",
+          "Points table and league leaderboard",
+          "Live score centre fed by CricketData.org, with a clear message when no API key is set",
+          "Admin-only seed, score and toss routes",
+          "ALTER EGO landing page with The Desk brief, Make the Call demo, roster and alter ego file"
+        ],
+        "ai": [
+          "There is no LLM in the running app; the Make the Call demo on the landing page uses illustrative data and a toy model, as the page itself states.",
+          "The multi-sport AI sports desk described on the landing page is a planned direction, not implemented yet."
+        ],
+        "stack": {
+          "frontend": "Next.js 16 App Router, React 19, Tailwind CSS v4, Lucide icons",
+          "backend": "Next.js route handlers, NextAuth credentials auth with bcryptjs",
+          "data": "PostgreSQL via Prisma ORM",
+          "ai": "None in the app; toy model on the landing demo",
+          "deploy": "Vercel (vercel.json in repo)"
+        },
+        "screens": [
+          {
+            "src": "media/projects/hitman/s01-landing.jpg",
+            "title": "ALTER EGO landing",
+            "caption": "Landing hero for the sports desk and game concept, with the five specialist analyst personas."
+          },
+          {
+            "src": "media/projects/hitman/s02-make-the-call.jpg",
+            "title": "Make the call",
+            "caption": "The interactive demo after locking in a call: how the toy model rated each option and the grade for the decision."
+          },
+          {
+            "src": "media/projects/hitman/s03-schedule.jpg",
+            "title": "Schedule",
+            "caption": "The IPL 2026 league schedule with match numbers, dates, fixtures and venues."
+          },
+          {
+            "src": "media/projects/hitman/s04-teams.jpg",
+            "title": "Teams",
+            "caption": "Squads for each franchise with captain, head coach, home ground and player roles and credits."
+          },
+          {
+            "src": "media/projects/hitman/s05-standings.jpg",
+            "title": "Standings",
+            "caption": "The IPL 2026 points table, labelled as a manual snapshot."
+          },
+          {
+            "src": "media/projects/hitman/s06-dashboard.jpg",
+            "title": "Your leagues",
+            "caption": "The signed-in dashboard listing joined leagues, with forms to create a league or join one by code."
+          },
+          {
+            "src": "media/projects/hitman/s07-league-lobby.jpg",
+            "title": "League lobby",
+            "caption": "A private league with its invite code, live and upcoming matches, and the member list."
+          },
+          {
+            "src": "media/projects/hitman/s08-team-builder.jpg",
+            "title": "Team builder",
+            "caption": "The roster for LSG vs PBKS with role filters, credits left and team progress, before any picks."
+          },
+          {
+            "src": "media/projects/hitman/s09-xi-selected.jpg",
+            "title": "XI selected",
+            "caption": "Eleven players picked within the credit cap, with every role requirement met."
+          },
+          {
+            "src": "media/projects/hitman/s10-captains.jpg",
+            "title": "Captain and vice-captain",
+            "caption": "Assigning the captain for 2x points and the vice-captain for 1.5x points before confirming."
+          },
+          {
+            "src": "media/projects/hitman/s11-locked-in.jpg",
+            "title": "Locked in",
+            "caption": "The submitted playing XI for the match with the captain and vice-captain marked."
+          },
+          {
+            "src": "media/projects/hitman/s12-league-leaderboard.jpg",
+            "title": "League leaderboard",
+            "caption": "Overall standings for the league members."
+          }
+        ],
+        "demo": "media/projects/hitman/demo.mp4",
+        "poster": "media/projects/hitman/demo.jpg",
+        "live": "https://hitman-drab.vercel.app/",
+        "run": "cp .env.example .env (set DATABASE_URL and NEXTAUTH_SECRET), npm install, npx prisma generate && npx prisma db push, npm run dev",
+        "notes": "Ran locally as a production build against a local PostgreSQL 16 on port 5333, seeded with the repo's scripts/seed-2026.ts (real IPL 2026 squads and schedule; the seed generates random historical player stats and credits). The seed sets match status from the current date, and since the 2026 season is over every match would be COMPLETED with an empty lobby, so the seed was run with its clock set to 20 April 2026, which left 31 matches completed, 2 live and 37 upcoming. The account, league and team were created through the real UI. No CRICKET_API_KEY was set, so the live score panels show the app's own not configured message. No points were scored, so the leaderboard shows 0. A local .env was added; no code was changed. The video was sped up by 10 percent to fit the time limit."
+      }
+    },
+    {
+      "name": "Career OS",
+      "slug": "career-os",
+      "category": "Careers and simulation",
+      "calm": "An idea I cannot let go of, that you can learn a career faster by simulating it. It builds a plan around the roles and skills you are aiming for, then drops you into real-world scenarios so you build the reps without burning the years.",
+      "punchline": "Compress years of showing up into a shorter stretch of actually doing.",
+      "github": "https://github.com/Raunaq-nous/TheWhiteKnight",
+      "live": "https://raunaq-nous.github.io/TheWhiteKnight",
+      "shots": [
+        {
+          "src": "media/projects/career-os/02-onboarding-role.jpg",
+          "alt": "Career OS: onboarding role screen"
+        },
+        {
+          "src": "media/projects/career-os/01-login.jpg",
+          "alt": "Career OS: login screen"
+        },
+        {
+          "src": "media/projects/career-os/03-onboarding-profile.jpg",
+          "alt": "Career OS: onboarding profile screen"
+        },
+        {
+          "src": "media/projects/career-os/04-invite.jpg",
+          "alt": "Career OS: invite screen"
+        }
+      ],
+      "videos": {},
+      "tour": null
+    },
+    {
+      "name": "Bhoomi Setu",
+      "slug": "bhoomi-setu",
+      "category": "Land records and evidence",
+      "calm": "Land records rarely agree with each other. Old documents say one thing, the survey says another, the map says a third. Bhoomi Setu lays them side by side for one family, shows where they match and where they do not, and suggests the one sensible thing to prepare next. It never pretends to be a government portal or hands out a legal verdict.",
+      "punchline": "Land record intelligence & three-way area reconciliation cross-referencing maps, mutations, and registry data.",
+      "github": "https://github.com/Haus-Nous/Bhoomi-Setu",
+      "live": "https://bhoomi-setu-xi.vercel.app",
+      "shots": [
+        {
+          "src": "media/projects/bhoomi-setu/01-home.jpg",
+          "alt": "Bhoomi Setu: home screen"
+        },
+        {
+          "src": "media/projects/bhoomi-setu/02-case.jpg",
+          "alt": "Bhoomi Setu: case screen"
+        },
+        {
+          "src": "media/projects/bhoomi-setu/03-verification.jpg",
+          "alt": "Bhoomi Setu: verification screen"
+        },
+        {
+          "src": "media/projects/bhoomi-setu/04-documents.jpg",
+          "alt": "Bhoomi Setu: documents screen"
+        },
+        {
+          "src": "media/projects/bhoomi-setu/05-survey-record.jpg",
+          "alt": "Bhoomi Setu: survey record screen"
+        },
+        {
+          "src": "media/projects/bhoomi-setu/06-next-action.jpg",
+          "alt": "Bhoomi Setu: next action screen"
+        }
+      ],
+      "videos": {},
+      "tour": {
+        "slug": "bhoomi-setu",
+        "name": "BhoomiSetu",
+        "repo": "Raunaq-nous/Bhoomi-Setu",
+        "tagline": "A land-survey readiness assistant that lines up what each land record says, flags where they disagree, and shows the source for every number.",
+        "problem": "Preparing for a land survey in Bihar can mean reconstructing one case from historical Khatiyan records, current Jamabandi entries, survey Parcha data, parcel maps and family context. The hard part for a citizen is knowing what evidence exists, what agrees and what needs review. BhoomiSetu demonstrates that evidence workflow on synthetic data without making legal or ownership decisions.",
+        "how": [
+          "A case is created from district, circle, mauza, Khata and Khesra details, or the preloaded synthetic Demo Case 001 is opened.",
+          "Each synthetic document can be inspected as source text, and optional Gemini or OpenAI extraction suggests structured fields that must pass schema, evidence-span and grounding checks.",
+          "Deterministic verification code, not an LLM, compares identifiers and areas and returns PASS, POTENTIAL_ISSUE or INSUFFICIENT_EVIDENCE with source references.",
+          "Parcel Intelligence computes the mapped area from synthetic GeoJSON with Turf and compares historical, survey and mapped areas.",
+          "A verification result can be anchored with a SHA-256 hash and checked on a public integrity page without logging in.",
+          "Official-style record lookup and two-date Earth Observation add context, and the Next Action page gives one practical preparation step."
+        ],
+        "features": [
+          "Case dashboard with area gap, holder name and field match summaries",
+          "Document evidence view with source text and extraction traceability",
+          "Deterministic area and family-context verification with explicit insufficient-evidence outcomes",
+          "Three-way area comparison: historical 1.20 acre, survey 1.02 acre and mapped 1.0243 acre for the hero case",
+          "Signed verification anchors with a public integrity verifier page",
+          "Synthetic official-record lookup and Earth Observation context behind provider boundaries",
+          "Guided next action, timeline and local review packet preparation",
+          "English and Hindi interface",
+          "1-click sample fill on the create case form"
+        ],
+        "ai": [
+          "Optional Gemini or OpenAI extraction suggests structured facts from synthetic document text, validated with Zod schemas, evidence spans and semantic grounding checks.",
+          "Without a configured provider, extraction returns a safe unavailable state and the rest of the flow still works.",
+          "No LLM decides discrepancies or legal outcomes; verification is rule-based."
+        ],
+        "stack": {
+          "frontend": "Next.js 16, React 19, TypeScript, MapLibre GL, cobe",
+          "backend": "Next.js route handlers with case, verification, parcel, anchor and review packet services",
+          "data": "Node SQLite locally; Postgres or Supabase adapter when DATABASE_URL is set; synthetic fixtures and GeoJSON; Turf for area",
+          "ai": "Optional Gemini (@google/genai) or OpenAI extraction with Zod validation",
+          "deploy": "Vercel"
+        },
+        "screens": [
+          {
+            "src": "media/projects/bhoomi-setu/s01-home.jpg",
+            "title": "Home",
+            "caption": "Landing page over an illustrated village map, with links to open the demo case or create a synthetic case."
+          },
+          {
+            "src": "media/projects/bhoomi-setu/s02-create-case.jpg",
+            "title": "Create a case",
+            "caption": "Case creation form filled with the 1-click sample values: district, circle, mauza, Khata and Khesra."
+          },
+          {
+            "src": "media/projects/bhoomi-setu/s03-case-dashboard.jpg",
+            "title": "Case dashboard",
+            "caption": "Demo Case 001 with a 15 percent area gap, holder name differences, area gauges and case progress."
+          },
+          {
+            "src": "media/projects/bhoomi-setu/s04-documents.jpg",
+            "title": "Documents",
+            "caption": "Core synthetic records such as the historical Khatiyan-style and current Jamabandi-like records, each marked as extracted."
+          },
+          {
+            "src": "media/projects/bhoomi-setu/s05-document-source.jpg",
+            "title": "Document source",
+            "caption": "The source text of a record, with the AI-assisted extraction panel and its traceability details."
+          },
+          {
+            "src": "media/projects/bhoomi-setu/s06-verification.jpg",
+            "title": "Verification",
+            "caption": "A possible area mismatch between 1.20 acre and 1.02 acre, with the rule that flagged it and both sources."
+          },
+          {
+            "src": "media/projects/bhoomi-setu/s07-public-verify.jpg",
+            "title": "Public integrity check",
+            "caption": "Public page for an anchored result showing the stored and recomputed SHA-256 hashes match."
+          },
+          {
+            "src": "media/projects/bhoomi-setu/s08-parcel-map.jpg",
+            "title": "Parcel map",
+            "caption": "The synthetic parcel boundary for DEMO-128 / DEMO-456 drawn with MapLibre, with a note that it is not cadastral evidence."
+          },
+          {
+            "src": "media/projects/bhoomi-setu/s09-area-comparison.jpg",
+            "title": "Area comparison",
+            "caption": "Historical, survey and mapped geometry areas side by side, each with its source and traceability details."
+          },
+          {
+            "src": "media/projects/bhoomi-setu/s10-official-records.jpg",
+            "title": "Record lookup",
+            "caption": "Search result from the synthetic official-style record provider, marked as not retrieved from a live government system."
+          },
+          {
+            "src": "media/projects/bhoomi-setu/s11-earth-observation.jpg",
+            "title": "Earth observation",
+            "caption": "Two-date synthetic contextual imagery with a notice that it is not cadastral or legal evidence."
+          },
+          {
+            "src": "media/projects/bhoomi-setu/s12-next-action.jpg",
+            "title": "Next action",
+            "caption": "Guidance on the items to review first, starting with the differing area values."
+          }
+        ],
+        "demo": "media/projects/bhoomi-setu/demo.mp4",
+        "poster": "media/projects/bhoomi-setu/demo.jpg",
+        "live": "https://bhoomi-setu-xi.vercel.app/",
+        "run": "npm install && npm run dev",
+        "notes": "Ran locally as a production build with the default local SQLite database and the repo's synthetic demo data; no code changes. No AI key was set, so the AI extraction step was not run and its output is not shown. The OpenStreetMap basemap tiles were blocked by the network sandbox, so the parcel map shows the synthetic boundary with the app's own Map background unavailable notice. The sample case fill, anchor creation and record search were done in the real UI; the local SQLite file was restored afterwards."
+      }
+    },
+    {
+      "name": "Momentum OS",
+      "slug": "momentum-os",
+      "category": "Personal productivity",
+      "calm": "A personal operating system for getting things done. Tasks, habits, goals, focus sessions and reviews live in one place, and it keeps score so you can see whether the system is actually working. The tagline says it: build systems, not motivation.",
+      "punchline": "Personal productivity OS with real-time Life Score SVG gauge, multi-view task matrix, and 365-day habit heatmaps.",
+      "github": "https://github.com/Haus-Nous/momentum_os",
+      "shots": [
+        {
+          "src": "media/projects/momentum-os/01-home-base.jpg",
+          "alt": "Momentum OS: home base screen"
+        },
+        {
+          "src": "media/projects/momentum-os/02-dashboard.jpg",
+          "alt": "Momentum OS: dashboard screen"
+        },
+        {
+          "src": "media/projects/momentum-os/03-analytics.jpg",
+          "alt": "Momentum OS: analytics screen"
+        },
+        {
+          "src": "media/projects/momentum-os/04-focus.jpg",
+          "alt": "Momentum OS: focus screen"
+        },
+        {
+          "src": "media/projects/momentum-os/05-systems.jpg",
+          "alt": "Momentum OS: systems screen"
+        },
+        {
+          "src": "media/projects/momentum-os/06-achievements.jpg",
+          "alt": "Momentum OS: achievements screen"
+        }
+      ],
+      "videos": {},
+      "tour": {
+        "slug": "momentum-os",
+        "name": "MOMENTUM OS",
+        "repo": "Raunaq-nous/Momentum_OS",
+        "tagline": "A local-first personal productivity OS for students that puts tasks, habits, focus sprints, notes and goals on an illustrated desk.",
+        "problem": "Students juggling assignments, internships, hackathons and habits usually spread them across several apps and lose track of what matters today. Momentum OS keeps all of it in one workspace stored in the browser, with a light game layer of XP, levels and badges to keep going.",
+        "how": [
+          "On first launch a sleeping cat named Sparky lies on the keyboard; moving it unlocks a TODAY I WILL notepad where you write the day's tasks.",
+          "GO TO MY DESK opens the Home Base: pinned tasks on a corkboard, a to-do pad, momentum and urgency gauges, a focus timer, a wall calendar and life-area plants.",
+          "A bottom tray opens rooms for Overview, Tasks, Habits, Calendar, Focus, Notes, Charts, Goals, Awards and Settings.",
+          "Data is kept in IndexedDB through Dexie and Zustand, with optional Supabase sign-in.",
+          "The AI Assistant drawer turns natural-language commands into structured tasks or assignments and answers questions about deadlines.",
+          "A Classic V2.5 sidebar mode offers fuller dashboards such as the Momentum Overview and Analytics charts."
+        ],
+        "features": [
+          "Interactive Sleeping Cat onboarding with a first-tasks notepad",
+          "Cozy Marker Desk home base with pinned tasks, gauges, calendar and focus timer",
+          "Task list with quick add, due dates and completion",
+          "Habit engine with quick add and a knitted scarf view of check-ins",
+          "50, 15 and 30 minute focus sprint timer",
+          "Second Brain notes",
+          "Achievements such as First Task Completed and Habit Weaver",
+          "AI Assistant drawer for natural-language task capture and deadline questions",
+          "Classic V2.5 sidebar OS with Momentum Overview, Analytics and Recharts charts",
+          "Local-first storage in IndexedDB"
+        ],
+        "ai": [
+          "The AI Assistant parses commands such as Remind me to submit my OS assignment next Tuesday at 5 pm into a structured draft with date, time, priority and energy level, and answers questions about pending deadlines.",
+          "It calls Groq through the /api/ai route when GROQ_API_KEY is set and otherwise falls back to a built-in local heuristic parser."
+        ],
+        "stack": {
+          "frontend": "Next.js 16 App Router, React 19, TypeScript, Tailwind CSS v4, Framer Motion, Recharts",
+          "backend": "Next.js route handlers for AI and transcription",
+          "data": "Zustand store persisted to IndexedDB with Dexie; optional Supabase",
+          "ai": "Groq SDK with a local heuristic fallback provider",
+          "deploy": "Vercel (per README)"
+        },
+        "screens": [
+          {
+            "src": "media/projects/momentum-os/s01-cat-intro.jpg",
+            "title": "Sleeping Cat intro",
+            "caption": "First launch: Sparky the cat naps on the keyboard and you move it to start."
+          },
+          {
+            "src": "media/projects/momentum-os/s02-today-paper.jpg",
+            "title": "Today I will",
+            "caption": "With the cat in its bed, you write the day's tasks on the notepad and go to the desk."
+          },
+          {
+            "src": "media/projects/momentum-os/s03-home-base.jpg",
+            "title": "Home Base",
+            "caption": "The desk view with pinned tasks, the to-do pad, momentum and urgency gauges, the calendar and the focus timer."
+          },
+          {
+            "src": "media/projects/momentum-os/s04-tasks.jpg",
+            "title": "Tasks",
+            "caption": "Tasks and missions with quick add, due dates and a completed task struck through."
+          },
+          {
+            "src": "media/projects/momentum-os/s05-habits.jpg",
+            "title": "Habits",
+            "caption": "The habits engine with quick-added daily habits and the knitted scarf of check-ins."
+          },
+          {
+            "src": "media/projects/momentum-os/s06-focus-sprint.jpg",
+            "title": "Focus sprint",
+            "caption": "A 50 minute deep work sprint running, with break presets and logged focus totals."
+          },
+          {
+            "src": "media/projects/momentum-os/s07-notes.jpg",
+            "title": "Second Brain notes",
+            "caption": "Quick capture of a thought or insight into the notes list."
+          },
+          {
+            "src": "media/projects/momentum-os/s08-overview.jpg",
+            "title": "Desk overview",
+            "caption": "Summary tiles for tasks done, momentum, XP, streak, habits tracked and focus minutes."
+          },
+          {
+            "src": "media/projects/momentum-os/s09-awards.jpg",
+            "title": "Awards",
+            "caption": "Achievement badges, with First Task Completed and Habit Weaver unlocked."
+          },
+          {
+            "src": "media/projects/momentum-os/s10-ai-assistant.jpg",
+            "title": "AI Assistant",
+            "caption": "A natural-language reminder parsed into an assignment draft, and a reply about this week's deadlines."
+          },
+          {
+            "src": "media/projects/momentum-os/s11-classic-dashboard.jpg",
+            "title": "Classic Momentum Overview",
+            "caption": "The Classic V2.5 sidebar mode with the momentum score, Sparky companion and life area map."
+          },
+          {
+            "src": "media/projects/momentum-os/s12-classic-analytics.jpg",
+            "title": "Analytics",
+            "caption": "Analytics and velocity charts: productivity score trajectory, focus hours, execution velocity and a balance radar."
+          }
+        ],
+        "demo": "media/projects/momentum-os/demo.mp4",
+        "poster": "media/projects/momentum-os/demo.jpg",
+        "live": "https://momentum-os-olive.vercel.app/",
+        "run": "npm install && npm run dev",
+        "notes": "Ran locally as a production build with no env vars, so it used guest mode with local IndexedDB storage and no Supabase. The app ships no sample data, so the tasks, habits and note were typed into the real UI. No Groq key was set, so the AI Assistant replies come from the app's built-in local heuristic fallback. In this build, habit check-ins and XP awards throw an error in the browser (toggleHabitCheckIn and addXP are not defined in the store), so habit boxes stay unchecked and XP stays at 0; the task completion itself still saves. No code was changed."
+      }
+    },
+    {
+      "name": "Project Intelligence Toolkit",
+      "slug": "pit",
+      "category": "Capital projects research",
+      "calm": "A research workspace for large capital projects. A project database, the Yard, sits alongside analysis tools such as Reality Scan, Lessons Learnt and the Opportunity Map, with benchmark charts and a cited source behind every datapoint.",
+      "punchline": "Every capital project datapoint, with the source that backs it.",
+      "github": "https://github.com/Raunaq-nous/Project-Intelligence-Toolkit",
+      "shots": [],
+      "videos": {},
+      "tour": {
+        "slug": "pit",
+        "name": "Project Intelligence Toolkit",
+        "repo": "Raunaq-nous/project-intelligence-toolkit",
+        "tagline": "A research workspace for large capital projects: a sourced project database plus tools that test cost and schedule claims, draw lessons and track opportunity signals.",
+        "problem": "Teams preparing a capital investment decision rely on cost and schedule figures for comparable projects that are scattered across news, filings and reports, and rarely traceable to a source. The toolkit keeps a project record (the Yard) where every datapoint carries a cited source, then runs analysis tools over it. It is built for consultants and analysts who need to defend each number in front of a client.",
+        "how": [
+          "Sign in, then open the Yard: industries, a portfolio summary, a filterable dataset and per-project records with sourced fields.",
+          "Explore and Analysis views chart cost overrun against schedule overrun for the selected cohort, with filters by technology, EPC, lifecycle and country.",
+          "Reality Scan takes a scope (industry, project or company) and runs staged work: resolve scope, fetch sources, re-verify, calculate, finalize, synthesise and build a slide deck.",
+          "Lessons Learnt uses the same scope picker to derive evidence-backed lessons from sourced facts and builds a lessons deck.",
+          "Opportunity Map watches tracked clients and the general market for project signals, researches their locations and classifies them with a codebook.",
+          "Each run is stored with its stage log, so it can be replayed later as recorded work."
+        ],
+        "features": [
+          "Yard project database with 19 industries, portfolio KPIs, CAPEX by phase and completion horizon",
+          "Dataset explorer with status, maturity, likelihood, confidence, plan and actual budget and delay",
+          "Cost overrun versus schedule overrun bubble chart and Gantt view",
+          "Project detail pages with tabs for ecosystem, milestones, delivery parties, technology, issues, scorecard, sources and lessons",
+          "Glossary, taxonomy, companies, sources and data quality admin views",
+          "Reality Scan pipeline with a research ledger and Excel workbook export",
+          "Lessons Learnt and Reality Scan slide deck builders (pptxgenjs)",
+          "Opportunity Map with signal filters, account tiles and a geography view",
+          "Guided demo mode that replays recorded runs",
+          "JWT login with rate limiting and an environment preflight report at /api/health/env"
+        ],
+        "ai": [
+          "An LLM extraction role pulls cost and schedule values from fetched source pages into evidence rows (llmExtractor).",
+          "A reasoning role writes the Reality Scan synthesis and names Lessons Learnt drivers.",
+          "Models are reached through OpenAI or a Portkey gateway; the default model string is @openai/gpt-4o-mini, set in one place (modelConfig.ts).",
+          "Web search for research runs and the Opportunity Map uses Tavily, SearchAPI or SerpAPI, with an RSS provider always on.",
+          "Without keys every model-gated write is a no-op and the UI states that AI or search is not configured."
+        ],
+        "stack": {
+          "frontend": "React, Vite, TypeScript, Tailwind CSS, Radix UI, TanStack Query, Recharts, wouter",
+          "backend": "Node.js, Express 5, TypeScript (esbuild), Zod, Orval-generated API client",
+          "data": "PostgreSQL with Drizzle ORM; exceljs and pptxgenjs for exports",
+          "ai": "OpenAI or Portkey gateway (gpt-4o-mini default); Tavily, SearchAPI, SerpAPI for search",
+          "deploy": "pnpm monorepo; Replit workflow"
+        },
+        "screens": [
+          {
+            "src": "media/projects/pit/s01-sign-in.jpg",
+            "title": "Sign in",
+            "caption": "The login screen. Accounts come from the local env setup script and logins are rate limited."
+          },
+          {
+            "src": "media/projects/pit/s02-home.jpg",
+            "title": "Home",
+            "caption": "The toolkit landing page with entry points to the Yard, Reality Scan, Lessons Learnt and the Opportunity Map."
+          },
+          {
+            "src": "media/projects/pit/s03-yard.jpg",
+            "title": "Yard",
+            "caption": "The project record: start from industries, compare projects and open the sources behind each figure."
+          },
+          {
+            "src": "media/projects/pit/s04-portfolio-summary.jpg",
+            "title": "Portfolio summary",
+            "caption": "KPIs for the seeded portfolio (20 projects, $166.2B total CAPEX, 10 countries, 16 companies), CAPEX by phase and the completion horizon."
+          },
+          {
+            "src": "media/projects/pit/s05-explore-dataset.jpg",
+            "title": "Explore dataset",
+            "caption": "The nuclear dataset as a table with technology, capacity, stage, status, maturity, confidence, budgets and delay."
+          },
+          {
+            "src": "media/projects/pit/s06-analysis-chart.jpg",
+            "title": "Cost and schedule analysis",
+            "caption": "Cost overrun against schedule overrun for projects with both values, split into quadrants, with cohort means."
+          },
+          {
+            "src": "media/projects/pit/s07-project-detail.jpg",
+            "title": "Project record",
+            "caption": "Darlington Unit 1 Refurb with budget, capacity, likelihood, confidence, delivery and risk model, and tabs for the full record."
+          },
+          {
+            "src": "media/projects/pit/s08-glossary.jpg",
+            "title": "Glossary",
+            "caption": "65 standardized terms grouped by category, such as reactor types, delivery, finance and regulation."
+          },
+          {
+            "src": "media/projects/pit/s09-reality-scan-scope.jpg",
+            "title": "Reality Scan scope",
+            "caption": "Pick an industry, project or company. Here Nuclear resolves to 20 projects with Yard data only and cost and schedule as the focus."
+          },
+          {
+            "src": "media/projects/pit/s10-reality-scan-run.jpg",
+            "title": "Reality Scan run",
+            "caption": "A real run log: scope, fetch, re-verify, calculate and finalize complete, then synthesis stops because no model key is configured."
+          },
+          {
+            "src": "media/projects/pit/s11-lessons-learnt-scope.jpg",
+            "title": "Lessons Learnt",
+            "caption": "The same scope picker for evidence-backed lessons, ready to build a lessons deck once a model is available."
+          },
+          {
+            "src": "media/projects/pit/s12-opportunity-map.jpg",
+            "title": "Opportunity Map",
+            "caption": "Signals for 68 tracked clients and the general market, with filters and a geography panel. It is empty here because no search provider is configured."
+          }
+        ],
+        "demo": "media/projects/pit/demo.mp4",
+        "poster": "media/projects/pit/demo.jpg",
+        "live": null,
+        "run": "pnpm install\ncreatedb project_toolkit\npnpm run local:env -- --database-url postgres://USER:PASSWORD@localhost:5432/project_toolkit --username admin --password 'choose-a-password'\npnpm run db:schema\npnpm run db:seed\npnpm run dev   # open http://localhost:5173",
+        "notes": "Ran locally exactly as the README describes, on a local PostgreSQL 16 with the bundled sample seed (20 nuclear projects, glossary, sources), with real login. The schema snapshot does not insert the Opportunity Map's default settings row, so the Opportunity Map returned 503 until that one INSERT from the repo's own migration 0011 was applied. No LLM or search keys exist here, so Reality Scan was run in Yard-only mode: the deterministic stages ran and synthesis failed with the app's own 'AI synthesis is unavailable' message, which is what the run screen shows. The guided demo replays need recorded runs that are not in the seed, and the Opportunity Map shows no signals without a search provider. Project detail pages exist only for the three fixture projects (p-003, p-007, p-010)."
+      }
+    },
+    {
+      "name": "Cartograph",
+      "slug": "cartograph",
+      "category": "Process transformation",
+      "calm": "Maps how work actually gets done inside a business, then prices what it would cost to do it differently. Every figure traces back to the evidence behind it, so whoever presents a page can say where the number came from and how much of it is evidenced versus assumed.",
+      "punchline": "Where did this number come from? Cartograph always knows.",
+      "shots": [
+        {
+          "src": "media/projects/cartograph/01-portfolio.jpg",
+          "alt": "Cartograph: portfolio screen"
+        },
+        {
+          "src": "media/projects/cartograph/02-process.jpg",
+          "alt": "Cartograph: process screen"
+        },
+        {
+          "src": "media/projects/cartograph/03-provenance.jpg",
+          "alt": "Cartograph: provenance screen"
+        }
+      ],
+      "videos": {},
+      "tour": {
+        "slug": "cartograph",
+        "name": "Cartograph",
+        "repo": "Raunaq-nous/workflow-modernization",
+        "tagline": "An agent pipeline that maps how a business process runs today, designs an agent-assisted future state, and prices the change with deterministic, evidence-cited arithmetic.",
+        "problem": "Consulting teams preparing a transformation pitch usually have a client's process taxonomy and an annual report, but little data, and the numbers they present are often generated as prose with self-declared confidence. Cartograph turns that thin input into a per-process blueprint and portfolio value bridge where every claim cites its evidence or is marked as a hypothesis, and every figure can be re-derived from a pinned run manifest.",
+        "how": [
+          "Each case starts as a process from the client taxonomy plus an evidence pack (reports, deliverables, benchmarks) with tiers and publication dates.",
+          "Ten specialist agents with structured outputs map the current state, audit workflow debt, score the process, design a future state with agents and an exception model, assess feasibility, model the workforce and estimate value parameters.",
+          "A red-team critic challenges claims, and upheld challenges strike evidence before confidence is computed.",
+          "Confidence is computed per block from citation coverage and evidence recency, never self-reported by a model.",
+          "A reduce stage reconciles the portfolio, counting shared enablers once and ordering prerequisites into waves.",
+          "A deterministic Python value engine computes the bridge, run cost, sensitivities and reconciliation, and a read-only React viewer renders the artefacts."
+        ],
+        "features": [
+          "Portfolio bridge per currency with base, low and high cases, and an explicit refusal to sum across currencies without an FX rate",
+          "Duplication ratio showing gross versus deduplicated released effort when processes claim the same shared capability",
+          "Per-prerequisite build cost, run cost by component, reconciliation to a stated baseline, sensitivity table and full assumptions list",
+          "Process view with identity, current-state steps, pain points, workflow debt, nine-dimension scorecard, future state, feasibility, implications and value parameters",
+          "Evidence chips on every claim that expand in place to show the source item, tier, date and location, with dangling citations flagged",
+          "Confidence derivation shown term by term for each block",
+          "Provenance view listing every agent, its exact model id and prompt hash, the cache prefix hash and knowledge snapshot id",
+          "Replay mode that re-runs every deterministic layer over recorded agent outputs with no model calls, byte-identical each time",
+          "Golden eval set with human-written references, rubrics and mutation testing"
+        ],
+        "ai": [
+          "Ten Claude agents (current_state_cartographer, workflow_debt_auditor, process_assessor, future_state_architect, agent_designer, feasibility_assessor, workforce_modeller, value_estimator, red_team_critic, portfolio_reconciler) each return a structured payload validated against the schema.",
+          "Routing sends analysis agents to claude-sonnet-5 and the critic, value estimator and portfolio reconciler to claude-opus-5.",
+          "Models supply parameters and judgement only; all arithmetic happens in a Python value package that imports no LLM SDK.",
+          "The red-team critic raises objections against specific JSON paths, and upheld objections remove evidence and lower computed confidence."
+        ],
+        "stack": {
+          "frontend": "React 19, TypeScript, Vite (read-only run viewer, types generated from the JSON schema)",
+          "backend": "Python 3.12 pipeline with Pydantic schemas, durable activities and file checkpoints, managed by uv",
+          "data": "JSON process records, run manifest, value and portfolio artefacts, in-memory evidence store over golden evidence packs",
+          "ai": "Anthropic API and Claude Agent SDK (claude-sonnet-5, claude-opus-5), deepeval rubrics",
+          "deploy": "Local; no hosted deployment stated in the repo"
+        },
+        "screens": [
+          {
+            "src": "media/projects/cartograph/s01-portfolio.jpg",
+            "title": "Portfolio overview",
+            "caption": "The run header shows the depth tier, schema version, run id and the agents used, followed by the duplication ratio and the shared enablers that several processes claim."
+          },
+          {
+            "src": "media/projects/cartograph/s02-bridge.jpg",
+            "title": "Value bridge",
+            "caption": "One bridge per currency walks from gross benefit through prerequisite, implementation and run cost to net benefit in base, low and high cases. The viewer states why no portfolio total is shown."
+          },
+          {
+            "src": "media/projects/cartograph/s03-prerequisites.jpg",
+            "title": "Prerequisite build cost",
+            "caption": "Each declared prerequisite is listed with its kind, the wave it is built in, its cost split across claimants and the evidence behind it."
+          },
+          {
+            "src": "media/projects/cartograph/s04-sensitivity.jpg",
+            "title": "Sensitivity",
+            "caption": "Each value parameter is moved to the low and high end of its band with everything else held, showing net benefit at each end and the swing, so you can see which assumption to check first."
+          },
+          {
+            "src": "media/projects/cartograph/s05-process.jpg",
+            "title": "Process view",
+            "caption": "Pick one of the four golden cases to see its identity block: canonical id, taxonomy path, work unit, annual volume, purpose, trigger and output, each with an evidence chip."
+          },
+          {
+            "src": "media/projects/cartograph/s06-evidence.jpg",
+            "title": "Current state with evidence",
+            "caption": "The current-state steps list type, role, systems, elapsed time and effort share. Clicking an evidence chip opens the cited source item inline; uncited steps are marked as hypotheses."
+          },
+          {
+            "src": "media/projects/cartograph/s07-scorecard.jpg",
+            "title": "Scorecard",
+            "caption": "The nine-dimension scorecard scored 0 to 5 with a rationale and evidence for each, the two inverted dimensions flagged in the table, and the four nature-of-work axes below."
+          },
+          {
+            "src": "media/projects/cartograph/s08-future-state.jpg",
+            "title": "Future state",
+            "caption": "The redesigned process: designed agents with their tools and data contracts, future steps owned by agents or humans, the exception model and declared assumptions."
+          },
+          {
+            "src": "media/projects/cartograph/s09-value-parameters.jpg",
+            "title": "Value parameters",
+            "caption": "The parameters the value estimator supplied for this process, with ranges and evidence, plus the shared enablers and prerequisites it depends on."
+          },
+          {
+            "src": "media/projects/cartograph/s10-confidence.jpg",
+            "title": "Confidence per block",
+            "caption": "Confidence is shown as a derivation, not a bare score: citation count, coverage, recency and the product, with agreement marked as not measured."
+          },
+          {
+            "src": "media/projects/cartograph/s11-critic.jpg",
+            "title": "Challenges from the critic",
+            "caption": "Objections raised by the red-team critic against specific claims, which evidence each one struck, and whether it was upheld."
+          },
+          {
+            "src": "media/projects/cartograph/s12-provenance.jpg",
+            "title": "Provenance",
+            "caption": "Every agent that ran, its exact model id and prompt version hash, and the cache prefix and knowledge snapshot digests that make the run reproducible."
+          }
+        ],
+        "demo": "media/projects/cartograph/demo.mp4",
+        "poster": "media/projects/cartograph/demo.jpg",
+        "live": null,
+        "run": "uv sync && uv run python scripts/run_pipeline.py --replay && cd frontend && npm install && npm run dev",
+        "notes": "Ran fully offline. The pipeline was run in its built-in --replay mode, which re-executes the deterministic layers (assembly, validation, citation checks, confidence and value arithmetic, portfolio reconciliation) over agent outputs recorded in evals/recorded/, so no API key was needed. The viewer was started with npm run dev, which collects the replay artefacts, and every screen shows real output for the four golden cases (insurance, financial services, mining, telecommunications). No code was changed. The viewer header reads Workflow Modernization run viewer; the project itself is named cartograph."
+      }
+    },
+    {
+      "name": "The White Knight",
+      "slug": "white-knight",
+      "category": "Career command center",
+      "calm": "Autonomous Job Application Command Center with algorithmic ATS keyword scoring and pipeline tracking.",
+      "punchline": "Autonomous Job Application Command Center with algorithmic ATS scoring and candidate tracking.",
+      "github": "https://github.com/Haus-Nous/-The_White_knight",
+      "shots": [],
+      "videos": [],
+      "tour": {
+        "name": "The White Knight",
+        "tagline": "Autonomous Job Application Command Center with algorithmic ATS scoring",
+        "live": "https://the-white-knight-theta.vercel.app/",
+        "repo": "Haus-Nous/-The_White_knight",
+        "problem": "Manual job applications are repetitive and opaque to ATS scoring benchmarks.",
+        "features": [
+          "Resume vs JD semantic alignment",
+          "ATS scoring",
+          "Multi-stage interview pipeline"
+        ],
+        "how": [
+          "Parse JD",
+          "Extract keywords",
+          "Score alignment",
+          "Generate tailored applications"
+        ],
+        "ai": [
+          "Keyword extraction",
+          "Semantic resume match",
+          "Cover drafting"
+        ],
+        "stack": {
+          "Frontend": "Next.js, TypeScript",
+          "Styling": "Tailwind CSS",
+          "Hosting": "Vercel"
+        },
+        "run": "git clone https://github.com/Haus-Nous/-The_White_knight && npm install && npm run dev",
+        "screens": []
+      }
+    },
+    {
+      "name": "Enterprise RAG Architecture",
+      "slug": "enterprise-rag",
+      "category": "Hybrid retrieval",
+      "calm": "Production-ready hybrid retrieval system combining sparse BM25 and dense vector search with cross-encoders.",
+      "punchline": "Enterprise hybrid retrieval system with BM25, ChromaDB, cross-encoder re-ranking, and Ragas quality evaluation.",
+      "github": "https://github.com/Haus-Nous/Enterprise_RAG_Architecture",
+      "shots": [],
+      "videos": [],
+      "tour": {
+        "name": "Enterprise RAG Architecture",
+        "tagline": "Production-ready hybrid retrieval with cross-encoder re-ranking and Ragas CI/CD gating",
+        "live": "",
+        "repo": "Haus-Nous/Enterprise_RAG_Architecture",
+        "problem": "Dense vector search alone suffers from hallucination and misses exact keyword lexical matches.",
+        "features": [
+          "Hybrid BM25 + dense vector ranking",
+          "Cross-encoder noise elimination",
+          "Ragas evaluation"
+        ],
+        "how": [
+          "Dual-pass retrieval",
+          "Reciprocal Rank Fusion",
+          "Cross-encoder re-ranking",
+          "Faithfulness verification"
+        ],
+        "ai": [
+          "Cross-encoder ms-marco-MiniLM",
+          "ChromaDB embeddings",
+          "Ragas metric scoring"
+        ],
+        "stack": {
+          "Backend": "FastAPI, Python",
+          "Vector Store": "ChromaDB, FAISS",
+          "Evaluation": "Ragas, SQLite"
+        },
+        "run": "git clone https://github.com/Haus-Nous/Enterprise_RAG_Architecture && pip install -r requirements.txt && uvicorn main:app --reload",
+        "screens": []
+      }
+    },
+    {
+      "name": "LocalLLM Lab",
+      "slug": "localllm-lab",
+      "category": "Local inference",
+      "calm": "Offline SLM inference orchestration via Ollama with strict Pydantic v2 schema enforcement.",
+      "punchline": "Offline SLM orchestration and hardware benchmarking harness for 3B-7B models.",
+      "github": "https://github.com/Haus-Nous/LocalLLM-Lab",
+      "shots": [],
+      "videos": [],
+      "tour": {
+        "name": "LocalLLM Lab",
+        "tagline": "Offline SLM inference & hardware benchmarking harness (Ollama, Pydantic v2)",
+        "live": "",
+        "repo": "Haus-Nous/LocalLLM-Lab",
+        "problem": "Cloud LLMs introduce latency, external network dependencies, and data privacy leakage.",
+        "features": [
+          "Offline 3B-7B model execution",
+          "Pydantic v2 schema validation",
+          "TTFT & throughput benchmarking"
+        ],
+        "how": [
+          "Local Ollama runtime",
+          "Pydantic schema enforcement",
+          "Automated retry correction loops"
+        ],
+        "ai": [
+          "Llama 3.2, Phi-3, Qwen",
+          "Local Ollama API",
+          "JSON schema bounds"
+        ],
+        "stack": {
+          "Runtime": "Ollama",
+          "Backend": "FastAPI, Python",
+          "Profiling": "psutil, time-series"
+        },
+        "run": "git clone https://github.com/Haus-Nous/LocalLLM-Lab && pip install -r requirements.txt && python app.py",
+        "screens": []
+      }
+    },
+    {
+      "name": "RAGOps",
+      "slug": "ragops",
+      "category": "AI observability",
+      "calm": "LLMOps telemetry, decorator-based latency profiling, and CI/CD quality regression gating.",
+      "punchline": "LLMOps telemetry, latency distribution profiling (p50/p95), and CI/CD regression gating.",
+      "github": "https://github.com/Haus-Nous/RAGOps",
+      "shots": [],
+      "videos": [],
+      "tour": {
+        "name": "RAGOps",
+        "tagline": "LLMOps observability, profiling & regression gating",
+        "live": "",
+        "repo": "Haus-Nous/RAGOps",
+        "problem": "Probabilistic AI pipelines lack deterministic latency tracking and regression guardrails in CI/CD.",
+        "features": [
+          "Decorator-based latency profiling",
+          "SQLite trace persistence",
+          "Interactive Streamlit/Plotly dashboard"
+        ],
+        "how": [
+          "Trace decorators",
+          "p50/p95 latency computation",
+          "Threshold gating in CI pipeline"
+        ],
+        "ai": [
+          "LangFuse integration",
+          "Ragas evaluation metrics",
+          "Trace visualization"
+        ],
+        "stack": {
+          "Core": "Python, SQLite",
+          "Dashboard": "Streamlit, Plotly",
+          "Tracing": "LangFuse"
+        },
+        "run": "git clone https://github.com/Haus-Nous/RAGOps && streamlit run app.py",
+        "screens": []
+      }
+    },
+    {
+      "name": "RecoveryOS",
+      "slug": "recoveryos",
+      "category": "Agent control plane",
+      "calm": "Autonomous payment failure recovery control plane built for the Razorpay AI Buildathon.",
+      "punchline": "Payment reliability control plane enforcing: AI proposes, Policy authorizes, Infrastructure executes.",
+      "github": "https://github.com/Haus-Nous/RecoveryOS",
+      "shots": [],
+      "videos": [],
+      "tour": {
+        "name": "RecoveryOS",
+        "tagline": "Payment reliability & autonomous revenue recovery control plane (Razorpay AI Buildathon)",
+        "live": "",
+        "repo": "Haus-Nous/RecoveryOS",
+        "problem": "Autonomous agents in payment pipelines risk uncontrolled execution loops and unauthorized actions.",
+        "features": [
+          "Deterministic invariant engine",
+          "Anomaly classification",
+          "Idempotent dynamic recovery policy"
+        ],
+        "how": [
+          "Detect gateway timeouts",
+          "Classify root-cause",
+          "Evaluate policy authorization",
+          "Execute idempotently"
+        ],
+        "ai": [
+          "Anomaly classifier",
+          "LangChain agent orchestration",
+          "Dynamic policy evaluation"
+        ],
+        "stack": {
+          "Core": "Python, FastAPI",
+          "Agent": "LangChain",
+          "UI": "Streamlit"
+        },
+        "run": "git clone https://github.com/Haus-Nous/RecoveryOS && streamlit run app.py",
+        "screens": []
+      }
+    },
+    {
+      "name": "Misfire",
+      "slug": "misfire",
+      "category": "EdTech cognitive engine",
+      "calm": "Intelligent EdTech cognitive misconception diagnostic engine.",
+      "punchline": "Cognitive misconception diagnostic engine identifying root reasoning mistakes and generating step remediation.",
+      "github": "https://github.com/Haus-Nous/misfire",
+      "shots": [],
+      "videos": [],
+      "tour": {
+        "name": "Misfire",
+        "tagline": "Intelligent cognitive diagnostic engine for student misconception remediation",
+        "live": "https://misfire-eta.vercel.app/",
+        "repo": "Haus-Nous/misfire",
+        "problem": "Binary grading marks answers wrong without diagnosing the cognitive misconception behind the mistake.",
+        "features": [
+          "Cognitive error path taxonomy",
+          "Step-by-step remediation generation",
+          "Interactive student UI"
+        ],
+        "how": [
+          "Ingest student solution steps",
+          "Classify error archetype",
+          "Synthesize customized guided remediation"
+        ],
+        "ai": [
+          "Structured LLM reasoning prompts",
+          "Misconception taxonomy classifier"
+        ],
+        "stack": {
+          "Frontend": "Next.js, TypeScript",
+          "Styling": "Tailwind CSS",
+          "Hosting": "Vercel"
+        },
+        "run": "git clone https://github.com/Haus-Nous/misfire && npm install && npm run dev",
+        "screens": []
+      }
+    },
+    {
+      "name": "GuardVision Lab",
+      "slug": "guardvision-ai",
+      "category": "Computer vision studio",
+      "calm": "Interactive DIP & Computer Vision inspection studio.",
+      "punchline": "Real-time DIP workbench for 2D spatial filtering, Canny/Sobel edge detection, and color space analysis.",
+      "github": "https://github.com/Haus-Nous/guardvision-ai",
+      "shots": [],
+      "videos": [],
+      "tour": {
+        "name": "GuardVision Lab",
+        "tagline": "Interactive DIP & computer vision inspection workbench",
+        "live": "",
+        "repo": "Haus-Nous/guardvision-ai",
+        "problem": "Understanding complex mathematical image operations requires interactive visual parameter tuning.",
+        "features": [
+          "Spatial 2D convolution filters",
+          "Canny/Sobel/Laplacian edge detection",
+          "HSV and CIELAB color spaces"
+        ],
+        "how": [
+          "OpenCV spatial transformations",
+          "Kernel matrix computation",
+          "Interactive parameter sliders"
+        ],
+        "ai": [
+          "Digital Image Processing",
+          "OpenCV, NumPy algorithms"
+        ],
+        "stack": {
+          "Core": "Python, OpenCV",
+          "UI": "Streamlit",
+          "Math": "NumPy, SciPy"
+        },
+        "run": "git clone https://github.com/Haus-Nous/guardvision-ai && streamlit run app.py",
+        "screens": []
+      }
+    },
+    {
+      "name": "BhoomiCheck",
+      "slug": "bhoomi-check",
+      "category": "Land survey readiness",
+      "calm": "Synthetic-First Land-Survey Readiness Assistant.",
+      "punchline": "Pre-survey readiness exploration assistant reconciling land boundary discrepancies.",
+      "github": "https://github.com/Haus-Nous/bhoomi-check",
+      "shots": [],
+      "videos": [],
+      "tour": {
+        "name": "BhoomiCheck",
+        "tagline": "Synthetic-First Land-Survey Readiness Assistant",
+        "live": "https://bhoomi-check.vercel.app",
+        "repo": "Haus-Nous/bhoomi-check",
+        "problem": "Costly on-site land survey disputes occur due to missing mutation and registry documents.",
+        "features": [
+          "Pre-survey checklist generator",
+          "Discrepancy detection",
+          "Vector boundary inspection"
+        ],
+        "how": [
+          "Cross-reference parcel vectors with mutation records",
+          "Flag missing documentation"
+        ],
+        "ai": [
+          "Synthetic-first record validation"
+        ],
+        "stack": {
+          "Frontend": "Next.js, TypeScript",
+          "Styling": "Tailwind CSS",
+          "Hosting": "Vercel"
+        },
+        "run": "git clone https://github.com/Haus-Nous/bhoomi-check && npm install && npm run dev",
+        "screens": []
+      }
+    }
+  ]
+}
