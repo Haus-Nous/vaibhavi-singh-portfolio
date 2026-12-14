@@ -3,612 +3,629 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Vaibhavi Singh — AI Systems Builder</title>
-  <meta name="description" content="AI-native systems builder specializing in RAG, multi-agent orchestration, and production LLM pipelines. Portfolio of Vaibhavi Singh.">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⬡</text></svg>">
+  <title>Vaibhavi Singh — AI Systems Builder &amp; Full-Stack Architect</title>
+  <meta name="description" content="Portfolio of Vaibhavi Singh — AI Systems Builder & Researcher specializing in RAG pipelines, agent reliability, local SLM inference, and full-stack applications with live video demos.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23141413'/><text x='50' y='67' font-family='Georgia,serif' font-size='54' fill='%23F2EFE9' text-anchor='middle'>V</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- Scan-line overlay -->
-  <div class="scanlines" aria-hidden="true"></div>
+  <!-- Scroll progress hairline -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
 
-  <!-- Navigation -->
-  <nav id="main-nav">
-    <div class="nav-inner">
-      <a href="#" class="nav-logo">
-        <span class="logo-dot"></span>
-        <span class="logo-text">VAIBHAVI SINGH</span>
+  <!-- Two-Tier Architectural Navigation (Loeven Morcel + ByAugustus grid) -->
+  <header class="site-header" id="site-header">
+    <div class="header-wordmark-row">
+      <a href="#hero" class="brand-wordmark">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>vaibhavi singh</span>
       </a>
-      <div class="nav-links">
-        <a href="#projects" class="nav-link">PROJECTS</a>
-        <a href="#experience" class="nav-link">EXPERIENCE</a>
-        <a href="#research" class="nav-link">RESEARCH</a>
-        <a href="#skills" class="nav-link">SYSTEMS</a>
-        <a href="#contact" class="nav-link">CONTACT</a>
-      </div>
-      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
-        <span></span><span></span><span></span>
-      </button>
+      <span class="header-meta-right">JAIPUR · IN &nbsp;/&nbsp; DEVSORA</span>
     </div>
-    <!-- Mobile menu -->
-    <div class="mobile-menu" id="mobile-menu">
-      <a href="#projects" class="nav-link">PROJECTS</a>
-      <a href="#experience" class="nav-link">EXPERIENCE</a>
-      <a href="#research" class="nav-link">RESEARCH</a>
-      <a href="#skills" class="nav-link">SYSTEMS</a>
-      <a href="#contact" class="nav-link">CONTACT</a>
-    </div>
-  </nav>
 
-  <!-- Hero -->
-  <header id="hero">
-    <div class="hero-grid">
-      <div class="hero-label">AI SYSTEMS BUILDER &amp; RESEARCHER</div>
-      <h1 class="hero-title">
-        <span class="hero-line">Building</span>
-        <span class="hero-line accent">Production AI Systems &amp;</span>
-        <span class="hero-line">Full-Stack Platforms<span class="cursor">_</span></span>
-      </h1>
-      <p class="hero-desc">
-        Specializing in Retrieval-Augmented Generation (RAG), agent reliability, and full-stack software architecture—from model evaluation and benchmarking to the production systems that ship them.
-      </p>
-      <div class="hero-stats">
-        <div class="stat">
-          <span class="stat-num">10</span>
-          <span class="stat-label">PROJECTS</span>
-        </div>
-        <div class="stat">
-          <span class="stat-num">02</span>
-          <span class="stat-label">RESEARCH</span>
-        </div>
-        <div class="stat">
-          <span class="stat-num">∞</span>
-          <span class="stat-label">CURIOSITY</span>
-        </div>
+    <nav class="header-nav-bar" aria-label="Primary navigation">
+      <div class="nav-cell nav-cell-lead">
+        <a href="#demo-reel" class="nav-link">Demo Reel</a>
       </div>
-      <div class="hero-actions">
-        <a href="#projects" class="btn btn-primary">VIEW PROJECTS</a>
-        <a href="/Vaibhavi_Singh_Resume.html" class="btn btn-ghost" target="_blank">RESUME (HTML) ↗</a>
-        <a href="/Vaibhavi_Singh_Resume.docx" class="btn btn-ghost" download>RESUME (DOCX) ↓</a>
+      <div class="nav-links-group" id="desktop-nav">
+        <a href="#applications" class="nav-link">Applications</a>
+        <a href="#engineering-grid" class="nav-link">Systems</a>
+        <a href="#capabilities" class="nav-link">Stack</a>
+        <a href="#research" class="nav-link">Research</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#contact" class="nav-link">Contact</a>
       </div>
-    </div>
-    <div class="hero-decoration" aria-hidden="true">
-      <div class="tech-circle">
-        <svg viewBox="0 0 200 200" class="circle-svg">
-          <circle cx="100" cy="100" r="90" fill="none" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
-          <circle cx="100" cy="100" r="70" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="1" stroke-dasharray="4 4"/>
-          <circle cx="100" cy="100" r="50" fill="none" stroke="rgba(255,255,255,0.04)" stroke-width="1"/>
-          <circle cx="100" cy="100" r="4" fill="#FF0000"/>
-        </svg>
+      <div class="nav-cell nav-cell-cta">
+        <button type="button" class="nav-reel-btn" id="open-reel-btn">
+          <span>Watch Demos</span>
+          <sup class="reel-count" id="reel-count">11</sup>
+        </button>
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
       </div>
+    </nav>
+
+    <!-- Mobile drawer menu -->
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <a href="#demo-reel" class="mobile-link">01 — Demo Reel</a>
+      <a href="#applications" class="mobile-link">02 — Featured Applications</a>
+      <a href="#engineering-grid" class="mobile-link">03 — AI &amp; Engineering Systems</a>
+      <a href="#capabilities" class="mobile-link">04 — Stack &amp; Capabilities</a>
+      <a href="#research" class="mobile-link">05 — Ongoing Research</a>
+      <a href="#experience" class="mobile-link">06 — Experience</a>
+      <a href="#contact" class="mobile-link">07 — Contact &amp; Resume</a>
     </div>
   </header>
 
-  <!-- Focus Areas -->
-  <section id="focus" class="section">
-    <div class="section-header">
-      <span class="section-index">01</span>
-      <h2 class="section-title">CORE FOCUS AREAS</h2>
-    </div>
-    <div class="focus-grid">
-      <div class="focus-card">
-        <div class="focus-icon">⬡</div>
-        <h3>Enterprise RAG</h3>
-        <p>Hybrid retrieval pipelines with cross-encoder re-ranking and citation enforcement</p>
-      </div>
-      <div class="focus-card">
-        <div class="focus-icon">◈</div>
-        <h3>Local SLM Inference</h3>
-        <p>Privacy-first offline AI with Ollama, benchmarking, and structured output validation</p>
-      </div>
-      <div class="focus-card">
-        <div class="focus-icon">◇</div>
-        <h3>Multi-Agent Orchestration</h3>
-        <p>LangGraph-powered autonomous agent systems with failure-aware recovery</p>
-      </div>
-      <div class="focus-card">
-        <div class="focus-icon">○</div>
-        <h3>Agent Reliability</h3>
-        <p>LLMOps observability, regression gating, and production monitoring layers</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- Projects -->
-  <section id="projects" class="section">
-    <div class="section-header">
-      <span class="section-index">02</span>
-      <h2 class="section-title">THE ENGINEERING PORTFOLIO</h2>
-    </div>
-
-    <!-- Featured 1: Hitman -->
-    <div class="project-featured" id="project-hitman">
-      <div class="project-featured-badge">FEATURED · LIVE</div>
-      <div class="project-featured-content">
-        <div class="project-featured-info">
-          <h3 class="project-name">HITMAN</h3>
-          <p class="project-type">Fantasy Cricket Platform (PWA)</p>
-          <p class="project-desc">
-            Full-stack Progressive Web App for IPL fantasy cricket. Real-time live scores, 
-            private leagues with unique invite codes, relational persistence layer designed with 
-            PostgreSQL and Prisma ORM, and NextAuth session management. Deployed on Vercel.
-          </p>
-          <div class="project-tags">
-            <span class="tag">Next.js</span>
-            <span class="tag">TypeScript</span>
-            <span class="tag">PostgreSQL</span>
-            <span class="tag">Prisma</span>
-            <span class="tag">NextAuth</span>
-            <span class="tag">PWA</span>
-          </div>
-          <div class="project-links">
-            <a href="https://hitman-drab.vercel.app/" class="project-link" target="_blank">LIVE APP ↗</a>
-            <a href="https://github.com/Haus-Nous/Hitman" class="project-link" target="_blank">GITHUB REPO ↗</a>
-          </div>
-        </div>
-        <div class="project-featured-visual">
-          <div class="terminal-window">
-            <div class="terminal-bar">
-              <span class="terminal-dot red"></span>
-              <span class="terminal-dot yellow"></span>
-              <span class="terminal-dot green"></span>
-              <span class="terminal-title">hitman — live</span>
+  <main>
+    <!-- ================================================================
+         HERO: Ruled Drafting Paper + Counter-Tilted Nameplate + Arch Portrait
+         ================================================================ -->
+    <section id="hero" class="hero-section">
+      <div class="container">
+        <div class="hero-layout">
+          <!-- Left Editorial Column -->
+          <div class="hero-copy-col">
+            <div class="hero-annotation-row">
+              <span class="hand-note">hello, my name is</span>
+              <span class="mono-pill pill-tilted-l">AI SYSTEMS BUILDER</span>
+              <span class="mono-pill pill-tilted-r">FULL-STACK ARCHITECT</span>
             </div>
-            <div class="terminal-body">
-              <div class="terminal-line"><span class="t-prompt">$</span> <span class="t-cmd">status</span></div>
-              <div class="terminal-line"><span class="t-output">PRISMA · POSTGRESQL · CONNECTED</span></div>
-              <div class="terminal-line"><span class="t-prompt">$</span> <span class="t-cmd">sync --live</span></div>
-              <div class="terminal-line"><span class="t-output">Fixture sync active · NextAuth enabled</span></div>
-              <div class="terminal-line"><span class="t-prompt">$</span> <span class="t-cmd">leagues --mode</span></div>
-              <div class="terminal-line"><span class="t-output">Private leagues &amp; invite-code routing ready</span></div>
-              <div class="terminal-line"><span class="t-prompt">$</span> <span class="t-cmd">scores --feed</span></div>
-              <div class="terminal-line"><span class="t-output accent">Ball-by-ball commentary ingest active</span></div>
-              <div class="terminal-line blink"><span class="t-prompt">$</span> <span class="cursor">_</span></div>
+
+            <!-- Counter-tilted double-frame display nameplate -->
+            <div class="nameplate-wrap">
+              <div class="nameplate-frame nameplate-frame-back" aria-hidden="true"></div>
+              <div class="nameplate-frame nameplate-frame-front">
+                <h1 class="hero-display-name">VAIBHAVI</h1>
+              </div>
+              <span class="washi-tape tape-amber hero-tape" aria-hidden="true"></span>
+            </div>
+
+            <p class="hero-thesis">
+              I engineer <mark class="hl-lime">production AI systems</mark> &amp; full-stack platforms—bridging
+              hybrid retrieval, <span class="underline-amber">failure-aware agents</span>, and live software that ships.
+            </p>
+
+            <p class="hero-subcopy">
+              Founding AI/ML Engineer at DevSora · B.Tech CS (Dean’s List) at Manipal University Jaipur.
+              Explore architecture blueprints alongside interactive walkthrough demos of my applications.
+            </p>
+
+            <div class="hero-cta-row">
+              <a href="#demo-reel" class="btn-brutal btn-brutal-dark">
+                <span>EXPLORE DEMO REEL</span>
+                <span aria-hidden="true">↓</span>
+              </a>
+              <a href="/Vaibhavi_Singh_Resume.html" class="btn-brutal btn-brutal-paper" target="_blank" rel="noopener">
+                <span>RESUME (HTML)</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+              <a href="/Vaibhavi_Singh_Resume.docx" class="btn-brutal btn-brutal-ghost" download>
+                <span>DOCX</span>
+                <span aria-hidden="true">↓</span>
+              </a>
             </div>
           </div>
-        </div>
-      </div>
-    </div>
 
-    <!-- Featured 2: RecoveryOS -->
-    <div class="project-featured" id="project-recoveryos" style="margin-top: 24px;">
-      <div class="project-featured-badge">FEATURED · AI BUILDATHON</div>
-      <div class="project-featured-content">
-        <div class="project-featured-info">
-          <h3 class="project-name">RecoveryOS</h3>
-          <p class="project-type">Payment Reliability &amp; Revenue Recovery Control Plane</p>
-          <p class="project-desc">
-            Autonomous payment failure recovery control plane built for the Razorpay AI Buildathon. 
-            Enforces a non-negotiable architectural invariant: AI proposes, policy authorizes, infrastructure executes. 
-            Features anomaly classification, root-cause analysis, and dynamic policy evaluation.
-          </p>
-          <div class="project-tags">
-            <span class="tag">Python</span>
-            <span class="tag">LangChain</span>
-            <span class="tag">FastAPI</span>
-            <span class="tag">SQLite</span>
-            <span class="tag">Streamlit</span>
-            <span class="tag">AI Agents</span>
-          </div>
-          <div class="project-links">
-            <a href="https://github.com/Haus-Nous/RecoveryOS" class="project-link" target="_blank">GITHUB REPO ↗</a>
-          </div>
-        </div>
-        <div class="project-featured-visual">
-          <div class="terminal-window">
-            <div class="terminal-bar">
-              <span class="terminal-dot red"></span>
-              <span class="terminal-dot yellow"></span>
-              <span class="terminal-dot green"></span>
-              <span class="terminal-title">recoveryos — control-plane</span>
-            </div>
-            <div class="terminal-body">
-              <div class="terminal-line"><span class="t-prompt">$</span> <span class="t-cmd">invariant --check</span></div>
-              <div class="terminal-line"><span class="t-output accent">AI PROPOSES · POLICY AUTHORIZES · INFRASTRUCTURE EXECUTES</span></div>
-              <div class="terminal-line"><span class="t-prompt">$</span> <span class="t-cmd">anomaly --detect</span></div>
-              <div class="terminal-line"><span class="t-output">Root cause: Downstream gateway timeout spike</span></div>
-              <div class="terminal-line"><span class="t-prompt">$</span> <span class="t-cmd">policy --evaluate</span></div>
-              <div class="terminal-line"><span class="t-output">Authorized: Idempotent adaptive retry path</span></div>
-              <div class="terminal-line blink"><span class="t-prompt">$</span> <span class="cursor">_</span></div>
+          <!-- Right Portrait Column: Arch + Taped Polaroid Frame -->
+          <div class="hero-portrait-col">
+            <div class="portrait-stage">
+              <div class="portrait-backdrop-arch" aria-hidden="true"></div>
+              <figure class="portrait-card">
+                <span class="washi-tape tape-lavender tape-top-left" aria-hidden="true"></span>
+                <span class="washi-tape tape-amber tape-top-right" aria-hidden="true"></span>
+                <div class="portrait-arch-window">
+                  <img
+                    src="assets/vaibhavi-portrait.png"
+                    alt="Portrait of Vaibhavi Singh"
+                    class="portrait-img"
+                    width="509"
+                    height="509"
+                  >
+                </div>
+                <figcaption class="portrait-caption">
+                  <span class="hand-note caption-name">Vaibhavi · 2026</span>
+                  <span class="caption-meta">JAIPUR · INDIA</span>
+                </figcaption>
+              </figure>
+
+              <!-- Floating Scalloped Star-Seal CTA -->
+              <button type="button" class="star-seal-btn hero-seal" id="hero-watch-reel" aria-label="Open interactive demo video theater">
+                <svg class="star-seal-svg" viewBox="0 0 120 120" aria-hidden="true">
+                  <path d="M60 2 L69 17 L86 9 L87 27 L105 26 L98 43 L116 49 L103 62 L117 75 L100 81 L107 98 L89 97 L88 115 L71 107 L60 118 L49 107 L32 115 L31 97 L13 98 L20 81 L3 75 L17 62 L4 49 L22 43 L15 26 L33 27 L34 9 L51 17 Z" />
+                </svg>
+                <span class="star-seal-text">WATCH<br>DEMOS</span>
+              </button>
             </div>
           </div>
         </div>
-      </div>
-    </div>
 
-    <!-- Featured 3: Misfire -->
-    <div class="project-featured" id="project-misfire" style="margin-top: 24px;">
-      <div class="project-featured-badge">FEATURED · LIVE</div>
-      <div class="project-featured-content">
-        <div class="project-featured-info">
-          <h3 class="project-name">Misfire</h3>
-          <p class="project-type">Intelligent EdTech Diagnostic Engine</p>
-          <p class="project-desc">
-            Cognitive diagnostic engine that identifies the specific misconception behind wrong student answers 
-            instead of treating mistakes as binary failures. Generates targeted step-by-step remediation tailored 
-            to student reasoning patterns. Deployed on Vercel with Next.js.
-          </p>
-          <div class="project-tags">
-            <span class="tag">Next.js</span>
-            <span class="tag">TypeScript</span>
-            <span class="tag">React</span>
-            <span class="tag">LLM Diagnostics</span>
-            <span class="tag">Tailwind CSS</span>
-            <span class="tag">Vercel</span>
-          </div>
-          <div class="project-links">
-            <a href="https://misfire-eta.vercel.app/" class="project-link" target="_blank">LIVE APP ↗</a>
-            <a href="https://github.com/Haus-Nous/misfire" class="project-link" target="_blank">GITHUB REPO ↗</a>
-          </div>
+        <!-- Architectural T-Axis Divider (Loeven Morcel) -->
+        <div class="t-axis-divider" aria-hidden="true">
+          <span class="t-axis-stem"></span>
         </div>
-        <div class="project-featured-visual">
-          <div class="terminal-window">
-            <div class="terminal-bar">
-              <span class="terminal-dot red"></span>
-              <span class="terminal-dot yellow"></span>
-              <span class="terminal-dot green"></span>
-              <span class="terminal-title">misfire — diagnostic-engine</span>
-            </div>
-            <div class="terminal-body">
-              <div class="terminal-line"><span class="t-prompt">$</span> <span class="t-cmd">diagnose --attempt</span></div>
-              <div class="terminal-line"><span class="t-output">Evaluating student reasoning path...</span></div>
-              <div class="terminal-line"><span class="t-prompt">$</span> <span class="t-cmd">misconception --identify</span></div>
-              <div class="terminal-line"><span class="t-output">Classified: Sign inversion during term distribution</span></div>
-              <div class="terminal-line"><span class="t-prompt">$</span> <span class="t-cmd">remediation --dispatch</span></div>
-              <div class="terminal-line"><span class="t-output accent">Targeted concept remediation generated</span></div>
-              <div class="terminal-line blink"><span class="t-prompt">$</span> <span class="cursor">_</span></div>
-            </div>
+        <div class="hero-stats-strip">
+          <div class="hero-stat-item">
+            <span class="stat-index">01</span>
+            <span class="stat-val">11</span>
+            <span class="stat-desc">Production Systems &amp; Apps</span>
+          </div>
+          <div class="hero-stat-item">
+            <span class="stat-index">02</span>
+            <span class="stat-val">06</span>
+            <span class="stat-desc">Live Vercel Deployments</span>
+          </div>
+          <div class="hero-stat-item">
+            <span class="stat-index">03</span>
+            <span class="stat-val">02</span>
+            <span class="stat-desc">Active AI &amp; Systems Research</span>
           </div>
         </div>
       </div>
-    </div>
+    </section>
 
-    <!-- Project Grid -->
-    <div class="project-grid">
-
-      <!-- 01: Enterprise RAG Architecture -->
-      <article class="project-card" id="project-rag">
-        <div class="project-card-header">
-          <span class="project-number">01</span>
-          <span class="project-status">COMPLETE</span>
-        </div>
-        <h3 class="project-name">Enterprise RAG Architecture</h3>
-        <p class="project-type">Production-Ready Hybrid Retrieval &amp; Evaluation System</p>
-        <ul class="project-details">
-          <li>Hybrid retrieval combining sparse lexical ranking (BM25) with dense vector embeddings</li>
-          <li>Cross-encoder re-ranking (ms-marco-MiniLM-L-6-v2) for noise elimination</li>
-          <li>Strict citation enforcement and source verification to prevent hallucinations</li>
-          <li>Automated quality evaluation and regression checks with Ragas and HF datasets</li>
-        </ul>
-        <div class="project-tags">
-          <span class="tag">Python</span>
-          <span class="tag">FastAPI</span>
-          <span class="tag">BM25</span>
-          <span class="tag">ChromaDB</span>
-          <span class="tag">Cross-Encoder</span>
-          <span class="tag">Ragas</span>
-        </div>
-        <div class="project-links">
-          <a href="https://github.com/Haus-Nous/Enterprise_RAG_Architecture" class="project-link" target="_blank">GITHUB REPO ↗</a>
-        </div>
-      </article>
-
-      <!-- 02: RAGOps -->
-      <article class="project-card" id="project-ragops">
-        <div class="project-card-header">
-          <span class="project-number">02</span>
-          <span class="project-status">COMPLETE</span>
-        </div>
-        <h3 class="project-name">RAGOps</h3>
-        <p class="project-type">LLMOps Observability, Profiling &amp; Regression Gating</p>
-        <ul class="project-details">
-          <li>Decorator-based latency profiling across retrieval, re-ranking, and generation</li>
-          <li>Latency distribution analysis (p50/p95) and token utilization tracking via SQLite</li>
-          <li>Interactive Streamlit and Plotly dashboard visualizing execution traces</li>
-          <li>CI/CD regression gating asserting quality thresholds on evaluation datasets</li>
-        </ul>
-        <div class="project-tags">
-          <span class="tag">Python</span>
-          <span class="tag">LangFuse</span>
-          <span class="tag">SQLite</span>
-          <span class="tag">Streamlit</span>
-          <span class="tag">Plotly</span>
-          <span class="tag">LLMOps</span>
-        </div>
-        <div class="project-links">
-          <a href="https://github.com/Haus-Nous/RAGOps" class="project-link" target="_blank">GITHUB REPO ↗</a>
-        </div>
-      </article>
-
-      <!-- 03: LocalLLM Lab -->
-      <article class="project-card" id="project-localllm">
-        <div class="project-card-header">
-          <span class="project-number">03</span>
-          <span class="project-status">COMPLETE</span>
-        </div>
-        <h3 class="project-name">LocalLLM Lab</h3>
-        <p class="project-type">Offline SLM Inference &amp; Hardware Benchmarking Harness</p>
-        <ul class="project-details">
-          <li>Offline 3–7B parameter model orchestration via Ollama (Llama 3.2, Phi-3, Qwen)</li>
-          <li>Strict Pydantic v2 schema validation with automated query retry and correction loops</li>
-          <li>Benchmarking harness evaluating memory utilization (psutil), TTFT, and tok/s throughput</li>
-          <li>Privacy-first local execution with zero external network dependencies</li>
-        </ul>
-        <div class="project-tags">
-          <span class="tag">Python</span>
-          <span class="tag">FastAPI</span>
-          <span class="tag">Ollama</span>
-          <span class="tag">Pydantic</span>
-          <span class="tag">Llama 3.2</span>
-          <span class="tag">Benchmarking</span>
-        </div>
-        <div class="project-links">
-          <a href="https://github.com/Haus-Nous/LocalLLM-Lab" class="project-link" target="_blank">GITHUB REPO ↗</a>
-        </div>
-      </article>
-
-      <!-- 04: Bhoomi-Setu -->
-      <article class="project-card" id="project-bhoomi">
-        <div class="project-card-header">
-          <span class="project-number">04</span>
-          <span class="project-status">LIVE DEMO</span>
-        </div>
-        <h3 class="project-name">Bhoomi-Setu</h3>
-        <p class="project-type">Land Record Intelligence &amp; Verification Assistant</p>
-        <ul class="project-details">
-          <li>Transforms fragmented survey records into traceable evidence and deterministic verification</li>
-          <li>Three-way area reconciliation cross-referencing maps, mutations, and registry data</li>
-          <li>Synthetic-first parcel intelligence designed for pre-survey readiness exploration</li>
-          <li>Responsive Next.js web application deployed on Vercel</li>
-        </ul>
-        <div class="project-tags">
-          <span class="tag">Next.js</span>
-          <span class="tag">TypeScript</span>
-          <span class="tag">Tailwind CSS</span>
-          <span class="tag">React</span>
-          <span class="tag">Parcel Intelligence</span>
-          <span class="tag">Vercel</span>
-        </div>
-        <div class="project-links">
-          <a href="https://bhoomi-setu-xi.vercel.app/" class="project-link" target="_blank">LIVE APP ↗</a>
-          <a href="https://github.com/Haus-Nous/Bhoomi-Setu" class="project-link" target="_blank">GITHUB REPO ↗</a>
-        </div>
-      </article>
-
-      <!-- 05: Momentum OS -->
-      <article class="project-card" id="project-momentum">
-        <div class="project-card-header">
-          <span class="project-number">05</span>
-          <span class="project-status">LIVE DEMO</span>
-        </div>
-        <h3 class="project-name">Momentum OS</h3>
-        <p class="project-type">Personal Productivity Operating System</p>
-        <ul class="project-details">
-          <li>Real-time 0–100 Life Score SVG gauge evaluating habit streaks, completion, and velocity</li>
-          <li>6-view task manager (Kanban, Gantt, Timeline, Calendar, Matrix, Data Table)</li>
-          <li>Habit lifecycle engine with 365-day contribution heatmaps and milestones</li>
-          <li>Built with Next.js 15 App Router, Zustand state management, and Web Audio API</li>
-        </ul>
-        <div class="project-tags">
-          <span class="tag">Next.js</span>
-          <span class="tag">TypeScript</span>
-          <span class="tag">Tailwind CSS</span>
-          <span class="tag">Zustand</span>
-          <span class="tag">Framer Motion</span>
-          <span class="tag">Recharts</span>
-        </div>
-        <div class="project-links">
-          <a href="https://momentum-os-olive.vercel.app/" class="project-link" target="_blank">LIVE APP ↗</a>
-          <a href="https://github.com/Haus-Nous/momentum_os" class="project-link" target="_blank">GITHUB REPO ↗</a>
-        </div>
-      </article>
-
-      <!-- 06: The White Knight -->
-      <article class="project-card" id="project-whiteknight">
-        <div class="project-card-header">
-          <span class="project-number">06</span>
-          <span class="project-status">LIVE DEMO</span>
-        </div>
-        <h3 class="project-name">The White Knight</h3>
-        <p class="project-type">Autonomous Job Application Command Center</p>
-        <ul class="project-details">
-          <li>Analyzes job descriptions to score candidate resume alignment against ATS keywords</li>
-          <li>Automated profile ingestion and document drafting to reduce manual application overhead</li>
-          <li>Application pipeline tracking across multiple candidate stages and statuses</li>
-          <li>Full-stack web application built with TypeScript and Next.js</li>
-        </ul>
-        <div class="project-tags">
-          <span class="tag">Next.js</span>
-          <span class="tag">TypeScript</span>
-          <span class="tag">React</span>
-          <span class="tag">Tailwind CSS</span>
-          <span class="tag">ATS Scoring</span>
-          <span class="tag">Vercel</span>
-        </div>
-        <div class="project-links">
-          <a href="https://the-white-knight-theta.vercel.app/" class="project-link" target="_blank">LIVE APP (LOGIN REQUIRED) ↗</a>
-          <a href="https://github.com/Haus-Nous/-The_White_knight" class="project-link" target="_blank">GITHUB REPO ↗</a>
-        </div>
-      </article>
-
-      <!-- 07: NeuroProx -->
-      <article class="project-card" id="project-neuroprox">
-        <div class="project-card-header">
-          <span class="project-number">07</span>
-          <span class="project-status">HACKATHON TEAM PROJECT</span>
-        </div>
-        <h3 class="project-name">NeuroProx</h3>
-        <p class="project-type">EMG Gesture Classification &amp; Offline Voice Control</p>
-        <ul class="project-details">
-          <li>Collaborative hackathon project for bionic prosthetic arm control</li>
-          <li>Extracted time-domain signal features (RMS, MAV, zero-crossings, variance) using NumPy and SciPy</li>
-          <li>Trained leakage-safe gesture classifiers using scikit-learn (RandomForest, SVM) with Stratified K-Fold validation</li>
-          <li>Built offline voice control integration using Vosk via an immutable command bus</li>
-        </ul>
-        <div class="project-tags">
-          <span class="tag">Python</span>
-          <span class="tag">scikit-learn</span>
-          <span class="tag">NumPy</span>
-          <span class="tag">SciPy</span>
-          <span class="tag">Vosk</span>
-          <span class="tag">EMG Sensors</span>
-        </div>
-        <div class="project-links">
-          <a href="https://github.com/Haus-Nous/Neuroprox" class="project-link" target="_blank">GITHUB REPO ↗</a>
-        </div>
-      </article>
-
-    </div>
-  </section>
-
-  <!-- Experience -->
-  <section id="experience" class="section">
-    <div class="section-header">
-      <span class="section-index">03</span>
-      <h2 class="section-title">EXPERIENCE</h2>
-    </div>
-    <div class="experience-grid">
-      <article class="experience-card">
-        <div class="experience-header">
+    <!-- ================================================================
+         SECTION 01: INTERACTIVE APPLICATION DEMO REEL THEATER
+         ================================================================ -->
+    <section id="demo-reel" class="section-band section-stone">
+      <div class="container">
+        <div class="section-heading-row">
           <div>
-            <h3 class="experience-role">Founding AI/ML Engineer</h3>
-            <p class="experience-company">DevSora · Jaipur, India</p>
+            <span class="hand-note section-hand">walkthroughs &amp; live builds ↘</span>
+            <h2 class="editorial-h2">DEMO REEL</h2>
           </div>
-          <span class="experience-period">SEP 2026 – PRESENT</span>
+          <div class="heading-aside">
+            <p class="aside-copy">
+              Select any application to play its demo walkthrough, switch to a live interactive preview, or inspect the underlying system architecture.
+            </p>
+            <span class="status-pill" id="reel-video-summary">READY FOR MP4 / LOOM / LIVE PREVIEW</span>
+          </div>
         </div>
-      </article>
 
-      <article class="experience-card">
-        <div class="experience-header">
+        <div class="reel-theater-box">
+          <!-- Left: Active Video / Interactive Walkthrough Stage -->
+          <div class="reel-stage-col">
+            <div class="reel-topbar">
+              <div class="reel-topbar-left">
+                <span class="rec-dot" id="reel-rec-dot" aria-hidden="true"></span>
+                <span class="mono-label" id="reel-active-index">DEMO 01 / 11</span>
+                <span class="mono-tag" id="reel-active-status">LIVE DEPLOYED</span>
+              </div>
+              <div class="reel-mode-tabs" role="tablist" aria-label="Demo display mode">
+                <button type="button" class="mode-tab active" data-reel-mode="video" role="tab" aria-selected="true">Demo Video</button>
+                <button type="button" class="mode-tab" data-reel-mode="live" role="tab" aria-selected="false">Live App</button>
+                <button type="button" class="mode-tab" data-reel-mode="arch" role="tab" aria-selected="false">Architecture</button>
+              </div>
+            </div>
+
+            <div class="reel-viewport" id="reel-viewport">
+              <!-- Populated dynamically by script.js -->
+            </div>
+
+            <div class="reel-footer-bar">
+              <div class="reel-meta-text">
+                <h3 class="reel-project-title" id="reel-title">HITMAN</h3>
+                <p class="reel-project-sub" id="reel-subtitle">Real-Time IPL Fantasy Cricket Platform</p>
+              </div>
+              <div class="reel-actions">
+                <label class="btn-mini btn-mini-outline upload-inline-label" title="Preview a local .mp4 or .webm recording immediately">
+                  <input type="file" accept="video/*" id="reel-local-upload" hidden>
+                  <span>+ Preview Local Video</span>
+                </label>
+                <button type="button" class="btn-mini btn-mini-dark" id="reel-open-blueprint">
+                  Open Blueprint ↗
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Playlist Queue -->
+          <aside class="reel-playlist-col" aria-label="Application demo playlist">
+            <div class="playlist-header">
+              <span class="mono-label">APPLICATION QUEUE</span>
+              <span class="mono-muted" id="playlist-count-label">11 APPS</span>
+            </div>
+            <div class="playlist-items" id="reel-playlist">
+              <!-- Populated by script.js -->
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SECTION 02: FEATURED APPLICATIONS (Loeven Morcel Staggered Editorial + Vertical Titles)
+         ================================================================ -->
+    <section id="applications" class="section-band section-paper">
+      <div class="container">
+        <div class="section-heading-row">
           <div>
-            <h3 class="experience-role">Project Director</h3>
-            <p class="experience-company">Enactus MUJ · Jaipur, India</p>
-            <p class="experience-subrole">Previously: Project Joint Head (Jul 2025 – Jun 2026)</p>
+            <span class="hand-note section-hand">selected releases ↘</span>
+            <h2 class="editorial-h2">APPLICATIONS</h2>
           </div>
-          <span class="experience-period">JUN 2026 – PRESENT</span>
+          <div class="filter-bar" role="group" aria-label="Filter applications">
+            <button type="button" class="filter-pill active" data-filter="all">All (11)</button>
+            <button type="button" class="filter-pill" data-filter="ai-systems">AI &amp; Agents</button>
+            <button type="button" class="filter-pill" data-filter="full-stack">Full-Stack</button>
+          </div>
         </div>
-      </article>
 
-      <article class="experience-card">
-        <div class="experience-header">
+        <!-- Staggered Editorial Showcase (Featured 01–06) -->
+        <div class="staggered-showcase" id="featured-showcase">
+          <!-- Populated dynamically from PORTFOLIO_PROJECTS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SECTION 03: ENGINEERING & AI SYSTEMS GRID (ByAugustus Tactile Cards)
+         ================================================================ -->
+    <section id="engineering-grid" class="section-band section-grid-bg">
+      <div class="container">
+        <div class="section-heading-row">
           <div>
-            <h3 class="experience-role">Technical Joint Head</h3>
-            <p class="experience-company">180 Degrees Consulting · Jaipur, India</p>
+            <span class="hand-note section-hand">pipelines, evals &amp; hardware ↘</span>
+            <h2 class="editorial-h2 editorial-h2-sm">AI &amp; SYSTEMS LAB</h2>
           </div>
-          <span class="experience-period">SEP 2025 – JUL 2026</span>
+          <a href="https://github.com/Haus-Nous" target="_blank" rel="noopener" class="pill-link-dashed">
+            GITHUB / HAUS-NOUS ↗
+          </a>
         </div>
-      </article>
-    </div>
-  </section>
 
-  <!-- Research -->
-  <section id="research" class="section">
-    <div class="section-header">
-      <span class="section-index">04</span>
-      <h2 class="section-title">ONGOING RESEARCH</h2>
-    </div>
-    <div class="research-grid">
-      <article class="research-card">
-        <div class="research-indicator"></div>
-        <div class="research-content">
-          <h3>Failure-Aware Agent Framework (FAAF)</h3>
-          <p class="research-subtitle">Autonomous Agent Reliability &amp; Failure Recovery</p>
-          <p>Researching runtime failure detection in long-horizon autonomous systems. Developing a novel taxonomy of LLM agent failures — infinite loops, tool misuse, hallucinated execution success — and implementing recovery strategies including state rollbacks and self-reflection loops.</p>
+        <div class="systems-card-grid" id="systems-card-grid">
+          <!-- Populated dynamically from PORTFOLIO_PROJECTS -->
         </div>
-      </article>
-      <article class="research-card">
-        <div class="research-indicator"></div>
-        <div class="research-content">
-          <h3>Wireless Channel Prediction with AI</h3>
-          <p class="research-subtitle">Deep Learning for Communication Networks</p>
-          <p>Sequence-to-sequence deep learning architectures (LSTM/GRU encoder-decoders) for time-series wireless channel forecasting mapped directly to hardware SDR metrics (SNR/RSSI). Optimizing transmission parameters asynchronously to lower network latency.</p>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SECTION 04: CAPABILITIES & STACK (Loeven Morcel No. 1–No. 6 + Tactile Badges)
+         ================================================================ -->
+    <section id="capabilities" class="section-band section-paper">
+      <div class="container">
+        <div class="section-heading-row">
+          <div>
+            <span class="hand-note section-hand">tools on my desk ↘</span>
+            <h2 class="editorial-h2">STACK &amp; CAPABILITIES</h2>
+          </div>
+          <p class="aside-copy">
+            From hybrid vector-lexical retrieval and local quantized SLMs to real-time Next.js web platforms.
+          </p>
         </div>
-      </article>
-    </div>
-  </section>
 
-  <!-- Skills / Systems -->
-  <section id="skills" class="section">
-    <div class="section-header">
-      <span class="section-index">05</span>
-      <h2 class="section-title">SYSTEMS &amp; TOOLS</h2>
-    </div>
-    <div class="skills-matrix">
-      <div class="skill-row">
-        <span class="skill-category">LANGUAGES</span>
-        <span class="skill-items">Python · TypeScript · JavaScript · SQL</span>
-      </div>
-      <div class="skill-row">
-        <span class="skill-category">AI SYSTEMS</span>
-        <span class="skill-items">RAG (Hybrid BM25 + Vector) · Multi-Agent Orchestration · Local SLM Inference · LLMOps · Prompt Engineering</span>
-      </div>
-      <div class="skill-row">
-        <span class="skill-category">DATA &amp; ML</span>
-        <span class="skill-items">pandas · NumPy · scikit-learn · SciPy · Plotly · Jupyter Notebooks · Hugging Face Datasets</span>
-      </div>
-      <div class="skill-row">
-        <span class="skill-category">FRAMEWORKS</span>
-        <span class="skill-items">Next.js · FastAPI · React · LangChain · LangGraph · Tailwind CSS · WebSockets</span>
-      </div>
-      <div class="skill-row">
-        <span class="skill-category">DATABASES</span>
-        <span class="skill-items">PostgreSQL · Prisma · ChromaDB · FAISS · SQLite · Redis</span>
-      </div>
-      <div class="skill-row">
-        <span class="skill-category">TOOLING</span>
-        <span class="skill-items">Docker · Vercel · Ollama · LangFuse · Ragas · Git · Linux</span>
-      </div>
-      <div class="skill-row">
-        <span class="skill-category">CERTIFICATIONS</span>
-        <span class="skill-items">Vector Databases for RAG · Build RAG Applications (IBM)</span>
-      </div>
-    </div>
-  </section>
+        <div class="editorial-frame-box">
+          <div class="capability-list">
+            <div class="capability-row">
+              <div class="cap-left">
+                <span class="cap-no">No. 1</span>
+                <h3 class="cap-title">AI &amp; RAG Systems</h3>
+              </div>
+              <div class="cap-right">
+                <p>Hybrid BM25 + dense vector retrieval, Cross-Encoder re-ranking, strict citation enforcement, Multi-Agent orchestration, and local SLM inference.</p>
+                <div class="cap-chips">
+                  <span>LangGraph</span><span>LangChain</span><span>Ragas</span><span>Ollama</span><span>Llama 3.2</span><span>QLoRA / DPO</span>
+                </div>
+              </div>
+            </div>
 
-  <!-- Contact -->
-  <section id="contact" class="section">
-    <div class="section-header">
-      <span class="section-index">06</span>
-      <h2 class="section-title">CONNECT</h2>
-    </div>
-    <div class="contact-grid">
-      <a href="mailto:vaibhavisingh6655@gmail.com" class="contact-card" id="contact-email">
-        <span class="contact-label">EMAIL</span>
-        <span class="contact-value">vaibhavisingh6655@gmail.com</span>
-      </a>
-      <a href="https://www.linkedin.com/in/vaibhavi-singh-213518378/" class="contact-card" target="_blank" id="contact-linkedin">
-        <span class="contact-label">LINKEDIN</span>
-        <span class="contact-value">vaibhavi-singh ↗</span>
-      </a>
-      <a href="https://github.com/Haus-Nous" class="contact-card" target="_blank" id="contact-github">
-        <span class="contact-label">GITHUB</span>
-        <span class="contact-value">Haus-Nous ↗</span>
-      </a>
-      <a href="https://hitman-drab.vercel.app/" class="contact-card" target="_blank" id="contact-hitman">
-        <span class="contact-label">HITMAN APP</span>
-        <span class="contact-value">hitman-drab.vercel.app ↗</span>
-      </a>
-      <a href="https://misfire-eta.vercel.app/" class="contact-card" target="_blank" id="contact-misfire">
-        <span class="contact-label">MISFIRE APP</span>
-        <span class="contact-value">misfire-eta.vercel.app ↗</span>
-      </a>
-    </div>
-    <div class="contact-footer">
-      <p>Jaipur, India · B.Tech CS, Manipal University Jaipur · 2024–2028 (expected) · Dean's List</p>
-    </div>
-  </section>
+            <div class="capability-row">
+              <div class="cap-left">
+                <span class="cap-no">No. 2</span>
+                <h3 class="cap-title">Full-Stack Platforms</h3>
+              </div>
+              <div class="cap-right">
+                <p>Production web applications, PWAs, WebSocket real-time streaming, authentication, and responsive editorial UI engineering.</p>
+                <div class="cap-chips">
+                  <span>Next.js 15</span><span>TypeScript</span><span>React</span><span>FastAPI</span><span>Zustand</span><span>Tailwind CSS</span>
+                </div>
+              </div>
+            </div>
 
-  <!-- Footer -->
-  <footer id="footer">
-    <div class="footer-inner">
-      <span class="footer-left">© 2026 VAIBHAVI SINGH</span>
-      <span class="footer-right">DESIGNED WITH PRECISION</span>
-    </div>
-  </footer>
+            <div class="capability-row">
+              <div class="cap-left">
+                <span class="cap-no">No. 3</span>
+                <h3 class="cap-title">Data, ML &amp; DSP</h3>
+              </div>
+              <div class="cap-right">
+                <p>Time-series sequence modeling, biomedical signal feature extraction, benchmarking harnesses, and interactive telemetry dashboards.</p>
+                <div class="cap-chips">
+                  <span>Python</span><span>scikit-learn</span><span>NumPy / SciPy</span><span>pandas</span><span>Plotly</span><span>Recharts</span>
+                </div>
+              </div>
+            </div>
 
+            <div class="capability-row">
+              <div class="cap-left">
+                <span class="cap-no">No. 4</span>
+                <h3 class="cap-title">Databases &amp; Vectors</h3>
+              </div>
+              <div class="cap-right">
+                <p>Relational schemas, vector indexes, and local audit stores engineered for low-latency retrieval and transactional safety.</p>
+                <div class="cap-chips">
+                  <span>PostgreSQL / Neon</span><span>Prisma</span><span>pgvector</span><span>ChromaDB</span><span>FAISS</span><span>Redis</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="capability-row">
+              <div class="cap-left">
+                <span class="cap-no">No. 5</span>
+                <h3 class="cap-title">LLMOps &amp; Tooling</h3>
+              </div>
+              <div class="cap-right">
+                <p>Span-level tracing, p50/p95 latency profiling, CI/CD regression gates, containerized deployments, and certified RAG engineering.</p>
+                <div class="cap-chips">
+                  <span>LangFuse</span><span>Docker</span><span>Vercel</span><span>Pydantic v2</span><span>Git / Linux</span><span>IBM RAG Certified</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SECTION 05: RESEARCH & EXPERIENCE
+         ================================================================ -->
+    <section id="research" class="section-band section-stone">
+      <div class="container">
+        <div class="research-exp-split">
+          <!-- Ongoing Research -->
+          <div>
+            <span class="hand-note section-hand">open questions ↘</span>
+            <h2 class="editorial-h2 editorial-h2-sm">RESEARCH</h2>
+
+            <div class="research-stack">
+              <article class="research-box">
+                <div class="research-box-top">
+                  <span class="mono-label">RESEARCH 01</span>
+                  <span class="mono-tag">ACTIVE</span>
+                </div>
+                <h3>Failure-Aware Agent Framework (FAAF)</h3>
+                <p class="research-sub">Autonomous Agent Reliability &amp; Runtime Recovery</p>
+                <p>
+                  Investigating runtime failure detection in long-horizon autonomous LLM systems. Building a failure taxonomy covering infinite loops, tool misuse, and hallucinated execution success—paired with deterministic state rollbacks and self-reflection loops.
+                </p>
+              </article>
+
+              <article class="research-box">
+                <div class="research-box-top">
+                  <span class="mono-label">RESEARCH 02</span>
+                  <span class="mono-tag">ACTIVE</span>
+                </div>
+                <h3>Wireless Channel Prediction with AI</h3>
+                <p class="research-sub">Deep Learning for Communication Networks</p>
+                <p>
+                  Sequence-to-sequence LSTM/GRU encoder-decoder architectures for time-series wireless channel forecasting mapped directly to hardware SDR metrics (SNR/RSSI), optimizing transmission parameters asynchronously to reduce latency.
+                </p>
+              </article>
+            </div>
+          </div>
+
+          <!-- Experience & Education -->
+          <div id="experience">
+            <span class="hand-note section-hand">roles &amp; leadership ↘</span>
+            <h2 class="editorial-h2 editorial-h2-sm">EXPERIENCE</h2>
+
+            <div class="exp-table">
+              <div class="exp-row">
+                <div class="exp-period">SEP 2026 – PRESENT</div>
+                <div class="exp-body">
+                  <h3>Founding AI/ML Engineer</h3>
+                  <p class="exp-org">DevSora · Jaipur, India</p>
+                </div>
+              </div>
+
+              <div class="exp-row">
+                <div class="exp-period">JUN 2026 – PRESENT</div>
+                <div class="exp-body">
+                  <h3>Project Director</h3>
+                  <p class="exp-org">Enactus MUJ · Jaipur, India</p>
+                  <p class="exp-note">Previously Project Joint Head (Jul 2025 – Jun 2026)</p>
+                </div>
+              </div>
+
+              <div class="exp-row">
+                <div class="exp-period">SEP 2025 – JUL 2026</div>
+                <div class="exp-body">
+                  <h3>Technical Joint Head</h3>
+                  <p class="exp-org">180 Degrees Consulting · Jaipur, India</p>
+                </div>
+              </div>
+
+              <div class="exp-row">
+                <div class="exp-period">2024 – 2028 (EXP.)</div>
+                <div class="exp-body">
+                  <h3>B.Tech Computer Science</h3>
+                  <p class="exp-org">Manipal University Jaipur · Dean’s List</p>
+                  <p class="exp-note">Certifications: Vector Databases for RAG · Build RAG Applications (IBM) · CCNA</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         MARQUEE BAND (Loeven Morcel Signature Horizontal Text Strip)
+         ================================================================ -->
+    <div class="marquee-band" aria-hidden="true">
+      <div class="marquee-track">
+        <span>VAIBHAVI SINGH · PRODUCTION AI SYSTEMS · HYBRID RAG · AGENTIC CONTROL PLANES · FULL-STACK PLATFORMS ·</span>
+        <span>VAIBHAVI SINGH · PRODUCTION AI SYSTEMS · HYBRID RAG · AGENTIC CONTROL PLANES · FULL-STACK PLATFORMS ·</span>
+      </div>
+    </div>
+
+    <!-- ================================================================
+         SECTION 06: CONTACT & FRAMED EDITORIAL FOOTER
+         ================================================================ -->
+    <section id="contact" class="section-band section-paper">
+      <div class="container">
+        <div class="section-heading-row">
+          <div>
+            <span class="hand-note section-hand">let’s build something real ↘</span>
+            <h2 class="editorial-h2">CONNECT</h2>
+          </div>
+          <p class="aside-copy">
+            Open to AI/ML engineering collaborations, systems research, and full-stack product builds.
+          </p>
+        </div>
+
+        <div class="contact-cards-grid">
+          <a href="mailto:vaibhavisingh6655@gmail.com" class="contact-tile tile-amber">
+            <div class="tile-top-bar"></div>
+            <div class="tile-body">
+              <span class="mono-label">EMAIL</span>
+              <span class="tile-value">vaibhavisingh6655@gmail.com</span>
+              <span class="tile-arrow">↗</span>
+            </div>
+          </a>
+
+          <a href="https://github.com/Haus-Nous" target="_blank" rel="noopener" class="contact-tile tile-sage">
+            <div class="tile-top-bar"></div>
+            <div class="tile-body">
+              <span class="mono-label">GITHUB</span>
+              <span class="tile-value">github.com/Haus-Nous</span>
+              <span class="tile-arrow">↗</span>
+            </div>
+          </a>
+
+          <a href="https://www.linkedin.com/in/vaibhavi-singh-213518378/" target="_blank" rel="noopener" class="contact-tile tile-slate">
+            <div class="tile-top-bar"></div>
+            <div class="tile-body">
+              <span class="mono-label">LINKEDIN</span>
+              <span class="tile-value">vaibhavi-singh</span>
+              <span class="tile-arrow">↗</span>
+            </div>
+          </a>
+
+          <a href="/Vaibhavi_Singh_Resume.html" target="_blank" rel="noopener" class="contact-tile tile-crimson">
+            <div class="tile-top-bar"></div>
+            <div class="tile-body">
+              <span class="mono-label">CURRICULUM VITAE</span>
+              <span class="tile-value">View Interactive Resume</span>
+              <span class="tile-arrow">↗</span>
+            </div>
+          </a>
+        </div>
+
+        <!-- Loeven Morcel Framed Box Footer -->
+        <footer class="editorial-footer-frame">
+          <div class="footer-grid">
+            <div class="footer-brand-block">
+              <div class="monogram-box" aria-hidden="true">VS</div>
+              <p class="footer-bio">
+                AI Systems Builder &amp; Full-Stack Engineer.<br>
+                Jaipur, India · Manipal University Jaipur · DevSora.
+              </p>
+            </div>
+
+            <div class="footer-col">
+              <span class="mono-label">LIVE APPLICATIONS</span>
+              <ul>
+                <li><a href="https://hitman-drab.vercel.app/" target="_blank" rel="noopener">HITMAN PWA ↗</a></li>
+                <li><a href="https://misfire-eta.vercel.app/" target="_blank" rel="noopener">Misfire Engine ↗</a></li>
+                <li><a href="https://bhoomi-setu-xi.vercel.app/" target="_blank" rel="noopener">Bhoomi-Setu ↗</a></li>
+                <li><a href="https://momentum-os-olive.vercel.app/" target="_blank" rel="noopener">Momentum OS ↗</a></li>
+                <li><a href="https://haus-nous.vercel.app/" target="_blank" rel="noopener">goku.ai ↗</a></li>
+              </ul>
+            </div>
+
+            <div class="footer-col">
+              <span class="mono-label">PORTFOLIO SECTIONS</span>
+              <ul>
+                <li><a href="#demo-reel">Demo Video Reel</a></li>
+                <li><a href="#applications">Applications</a></li>
+                <li><a href="#capabilities">Stack &amp; Capabilities</a></li>
+                <li><a href="#research">Ongoing Research</a></li>
+                <li><a href="/Vaibhavi_Singh_Resume.docx" download>Download Resume (DOCX)</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- ByAugustus Giant Watermark Band -->
+          <div class="footer-wordmark-band" aria-hidden="true">
+            <span class="footer-giant-word">VAIBHAVI</span>
+          </div>
+
+          <div class="footer-bottom-bar">
+            <span>© 2026 VAIBHAVI SINGH · ARCHITECTURAL EDITORIAL PORTFOLIO</span>
+            <a href="#hero" class="top-btn">TOP ↑</a>
+          </div>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================================================================
+       SLIDE-OVER BLUEPRINT & VIDEO DEMO DRAWER (ByAugustus Project Sheet)
+       ================================================================ -->
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+  <aside class="blueprint-drawer" id="blueprint-drawer" aria-hidden="true" aria-labelledby="drawer-title">
+    <div class="drawer-accent-strip" id="drawer-accent-strip"></div>
+
+    <div class="drawer-header">
+      <div class="drawer-header-meta">
+        <span class="mono-label" id="drawer-index">PROJECT 01</span>
+        <span class="mono-tag" id="drawer-category">FULL-STACK PWA</span>
+      </div>
+      <button type="button" class="drawer-close-btn" id="drawer-close-btn" aria-label="Close project blueprint">✕</button>
+    </div>
+
+    <div class="drawer-scroll-body">
+      <h2 class="drawer-title" id="drawer-title">HITMAN</h2>
+      <p class="drawer-subtitle" id="drawer-subtitle">Real-Time IPL Fantasy Cricket Platform</p>
+
+      <!-- 3-Mode Media Stage inside Blueprint Drawer -->
+      <div class="drawer-media-panel">
+        <div class="drawer-media-tabs">
+          <button type="button" class="mode-tab active" data-drawer-mode="video">Demo Video</button>
+          <button type="button" class="mode-tab" data-drawer-mode="live">Live App</button>
+          <button type="button" class="mode-tab" data-drawer-mode="arch">System Blueprint</button>
+          <label class="drawer-upload-btn" title="Test or attach a local .mp4/.webm demo video">
+            <input type="file" accept="video/*" id="drawer-local-upload" hidden>
+            <span>+ Load Video</span>
+          </label>
+        </div>
+
+        <div class="drawer-media-stage" id="drawer-media-stage">
+          <!-- Rendered dynamically -->
+        </div>
+      </div>
+
+      <p class="drawer-summary" id="drawer-summary"></p>
+
+      <div class="drawer-section">
+        <span class="mono-label">ENGINEERING SPECIFICATIONS</span>
+        <div class="drawer-specs-grid" id="drawer-specs-grid"></div>
+      </div>
+
+      <div class="drawer-section">
+        <span class="mono-label">ARCHITECTURE NOTES &amp; HIGHLIGHTS</span>
+        <ul class="drawer-highlights" id="drawer-highlights"></ul>
+      </div>
+
+      <div class="drawer-section">
+        <span class="mono-label">STACK</span>
+        <div class="drawer-tags" id="drawer-tags"></div>
+      </div>
+    </div>
+
+    <div class="drawer-sticky-footer">
+      <div class="drawer-nav-arrows">
+        <button type="button" class="btn-mini btn-mini-outline" id="drawer-prev-btn">← Prev</button>
+        <button type="button" class="btn-mini btn-mini-outline" id="drawer-next-btn">Next →</button>
+      </div>
+      <div class="drawer-ext-links" id="drawer-ext-links"></div>
+    </div>
+  </aside>
+
+  <script src="projects-data.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
