@@ -220,7 +220,7 @@ window.PORTFOLIO_PROJECTS = [
     tags: ['Next.js 15', 'TypeScript', 'Zustand', 'Framer Motion', 'Recharts', 'Web Audio'],
     liveUrl: 'https://momentum-os-olive.vercel.app/',
     githubUrl: 'https://github.com/Haus-Nous/momentum_os',
-    videoUrl: '',
+    videoUrl: 'assets/demos/momentum-os.mp4',
     videoDuration: '02:05',
     videoChapters: [
       { time: '00:00', label: 'Cozy Desk Mode & 0–100 Life Score Gauge' },

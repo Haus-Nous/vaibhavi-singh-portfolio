@@ -1322,8 +1322,8 @@ a {
 
 .featured-seal-trigger {
   position: absolute;
-  left: 16px;
-  bottom: -28px;
+  top: -28px;
+  right: 16px;
   z-index: 6;
   width: 82px;
   height: 82px;
@@ -2145,8 +2145,8 @@ a {
   .featured-seal-trigger {
     width: 64px;
     height: 64px;
-    left: 10px;
-    bottom: -22px;
+    top: -22px;
+    right: 10px;
   }
 
   .featured-video-box,

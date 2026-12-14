@@ -13,6 +13,7 @@
 
   // --- State ---
   let activeReelIndex = 0;
+  let userSelectedReel = false;
   let activeReelMode = 'video'; // 'video' | 'live' | 'arch'
   let activeDrawerIndex = 0;
   let activeDrawerMode = 'video';
@@ -566,6 +567,7 @@
   document.addEventListener('click', (e) => {
     const playlistBtn = e.target.closest('[data-playlist-idx]');
     if (playlistBtn) {
+      userSelectedReel = true;
       activeReelIndex = Number(playlistBtn.dataset.playlistIdx) || 0;
       renderReel();
       return;
@@ -598,10 +600,15 @@
 
     const playInReelBtn = e.target.closest('[data-play-in-reel]');
     if (playInReelBtn) {
+      userSelectedReel = true;
       activeReelIndex = Number(playInReelBtn.dataset.playInReel) || 0;
       activeReelMode = 'video';
       renderReel();
       document.getElementById('demo-reel')?.scrollIntoView({ behavior: 'smooth' });
+      return;
+    }
+
+    if (e.target.closest('video, iframe')) {
       return;
     }
 
@@ -713,6 +720,10 @@
   window.addEventListener('scroll', handleScroll, { passive: true });
 
   // --- Initial Render ---
+  const firstVideoIdx = projects.findIndex((p) => Boolean(resolveVideoEmbed(p.videoUrl)));
+  if (firstVideoIdx !== -1 && !userSelectedReel) {
+    activeReelIndex = firstVideoIdx;
+  }
   updateVideoCounters();
   renderReel();
   renderFeaturedShowcase();
