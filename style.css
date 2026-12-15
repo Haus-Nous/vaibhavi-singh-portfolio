@@ -1306,11 +1306,11 @@ a {
 /* Giant overlapping thin serif index (Loeven Morcel 2026 overlap motif) */
 .overlapping-index {
   position: absolute;
-  right: -10px;
-  bottom: -24px;
+  top: -26px;
+  left: 14px;
   font-family: var(--font-serif);
   font-weight: 300;
-  font-size: clamp(3.6rem, 6vw, 5.2rem);
+  font-size: clamp(3.1rem, 5.2vw, 4.4rem);
   line-height: 0.85;
   color: var(--ink);
   background: var(--bg-paper);
@@ -2137,9 +2137,9 @@ a {
   }
 
   .overlapping-index {
-    right: 6px;
-    bottom: -16px;
-    font-size: 2.5rem;
+    top: -18px;
+    left: 8px;
+    font-size: 2.3rem;
   }
 
   .featured-seal-trigger {

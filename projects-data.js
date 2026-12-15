@@ -170,12 +170,13 @@ window.PORTFOLIO_PROJECTS = [
     tags: ['Next.js', 'TypeScript', 'React', 'Tailwind CSS', 'Parcel Intelligence', 'Vercel'],
     liveUrl: 'https://bhoomi-setu-xi.vercel.app/',
     githubUrl: 'https://github.com/Haus-Nous/Bhoomi-Setu',
-    videoUrl: '',
-    videoDuration: '01:55',
+    videoUrl: 'assets/demos/bhoomi-setu.mp4',
+    videoDuration: '01:26',
     videoChapters: [
-      { time: '00:00', label: 'Parcel Search & Survey Record View' },
-      { time: '00:40', label: 'Three-Way Area Reconciliation Matrix' },
-      { time: '01:20', label: 'Pre-Survey Readiness Evidence Export' }
+      { time: '00:00', label: 'Demo Case 001 & Area Gap Discrepancies' },
+      { time: '00:24', label: 'Khatiyan, Jamabandi & Survey Ingestion' },
+      { time: '00:45', label: 'Parcel Map, Pairwise Comparison & Earth Context' },
+      { time: '01:07', label: 'Audit Engine & SHA-256 Record Anchor' }
     ],
     specs: [
       { label: 'VERIFICATION', value: '3-Way Map / Mutation / Registry Sync' },
