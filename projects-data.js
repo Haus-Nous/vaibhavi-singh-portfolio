@@ -164,10 +164,10 @@ window.PORTFOLIO_PROJECTS = [
     categoryLabel: 'CIVIC INTELLIGENCE · LIVE',
     accent: 'slate',
     title: 'Bhoomi-Setu',
-    subtitle: 'Land Record Intelligence & Three-Way Verification',
+    subtitle: 'Grounded AI Document Extraction & Verification Platform',
     summary:
-      'Transforms fragmented land survey records into traceable evidence and deterministic verification. Cross-references cadastral maps, mutation logs, and registry entries through three-way area reconciliation.',
-    tags: ['Next.js', 'TypeScript', 'React', 'Tailwind CSS', 'Parcel Intelligence', 'Vercel'],
+      'Isolates Gemini 2.5 Flash and OpenAI GPT-4.1-mini structured extraction behind a 3-stage grounding gate (Zod v4 schema, exact character-span verification, semantic grounding) for 3-way geospatial reconciliation, backed by an append-only SHA-256 hash-chained audit ledger and bilingual EN/HI UI.',
+    tags: ['Next.js 16', 'TypeScript', 'Gemini API', 'OpenAI API', 'Zod v4', 'PostgreSQL', 'MapLibre', 'Vitest'],
     liveUrl: 'https://bhoomi-setu-xi.vercel.app/',
     githubUrl: 'https://github.com/Haus-Nous/Bhoomi-Setu',
     videoUrl: 'assets/demos/bhoomi-setu.mp4',
@@ -179,16 +179,16 @@ window.PORTFOLIO_PROJECTS = [
       { time: '01:07', label: 'Audit Engine & SHA-256 Record Anchor' }
     ],
     specs: [
-      { label: 'VERIFICATION', value: '3-Way Map / Mutation / Registry Sync' },
-      { label: 'MODEL', value: 'Synthetic-First Parcel Intelligence' },
-      { label: 'STACK', value: 'Next.js + TypeScript + Tailwind' },
-      { label: 'STATUS', value: 'Live Interactive Demo on Vercel' }
+      { label: 'GROUNDING GATE', value: 'Zod v4 · Span Verification · Semantic Check' },
+      { label: 'AUDIT LEDGER', value: 'Append-Only SHA-256 Hash Chain' },
+      { label: 'EVAL ACCURACY', value: '24/24 (100%) · 152 Vitest Tests' },
+      { label: 'STACK', value: 'Next.js 16 · MapLibre · Turf · EN/HI UI' }
     ],
     highlights: [
-      'Cross-references spatial cadastral maps, historical mutations, and registry records deterministically.',
-      'Flags area discrepancies and missing chain-of-title links before physical field surveys.',
-      'Built for transparent, auditable pre-survey readiness exploration.',
-      'Fast, accessible TypeScript + Next.js web application.'
+      'Isolates Gemini 2.5 Flash and GPT-4.1-mini extraction behind a deterministic 3-stage grounding gate.',
+      'Reconciles cadastral geometry, historical mutations, and registry records using MapLibre and Turf.',
+      'Persists an append-only SHA-256 hash-chained audit ledger in SQLite/PostgreSQL.',
+      'Achieved 24/24 (100%) deterministic evaluation accuracy (0 FP/FN) across 152 Vitest tests.'
     ],
     architecture: {
       nodes: [
@@ -215,30 +215,30 @@ window.PORTFOLIO_PROJECTS = [
     categoryLabel: 'PRODUCTIVITY OS · LIVE',
     accent: 'amber',
     title: 'Momentum OS',
-    subtitle: 'Six-View Personal Operating System & Life Score Engine',
+    subtitle: 'Offline-First Productivity OS & Groq AI Co-Pilot',
     summary:
-      'High-craft personal productivity OS featuring a real-time 0–100 Life Score SVG gauge, 6 synchronized task views (Kanban, Gantt, Timeline, Calendar, Matrix, Data Table), 365-day habit heatmaps, and Web Audio feedback.',
-    tags: ['Next.js 15', 'TypeScript', 'Zustand', 'Framer Motion', 'Recharts', 'Web Audio'],
+      'Offline-first productivity OS (Next.js 16, TypeScript, Zustand) with a Groq SDK (openai/gpt-oss-120b) AI Co-Pilot for goal breakdown and risk prediction, whisper-large-v3 voice-to-note transcription, Dexie.js + Supabase RLS sync, a 0–100 Life Score SVG gauge, and 6 task views.',
+    tags: ['Next.js 16', 'TypeScript', 'Groq SDK', 'Whisper', 'Zustand', 'Dexie.js', 'Supabase', 'Recharts'],
     liveUrl: 'https://momentum-os-olive.vercel.app/',
     githubUrl: 'https://github.com/Haus-Nous/momentum_os',
     videoUrl: 'assets/demos/momentum-os.mp4',
-    videoDuration: '02:05',
+    videoDuration: '00:52',
     videoChapters: [
       { time: '00:00', label: 'Cozy Desk Mode & 0–100 Life Score Gauge' },
-      { time: '00:45', label: 'Switching Across 6 Task Views' },
-      { time: '01:30', label: '365-Day Habit Heatmap & Focus Audio' }
+      { time: '00:18', label: 'Groq AI Co-Pilot & Whisper Voice Notes' },
+      { time: '00:36', label: '6 Task Views & Dexie/Supabase Sync' }
     ],
     specs: [
+      { label: 'AI CO-PILOT', value: 'Groq (gpt-oss-120b) + whisper-large-v3' },
+      { label: 'OFFLINE SYNC', value: 'Dexie.js (IndexedDB) + Supabase RLS' },
       { label: 'VIEWS', value: 'Kanban · Gantt · Timeline · Calendar · Matrix · Table' },
-      { label: 'STATE', value: 'Zustand Reactive Store' },
-      { label: 'VISUALIZATION', value: 'Custom SVG Gauge + Recharts' },
-      { label: 'INTERACTION', value: 'Framer Motion + Web Audio API' }
+      { label: 'ANALYTICS', value: '0–100 Life Score SVG + 365-Day Heatmaps' }
     ],
     highlights: [
-      'Real-time 0–100 Life Score computed dynamically from habit streaks, velocity, and task completion.',
-      'Six instant-switching workspace projections backed by one unified Zustand state graph.',
-      '365-day contribution heatmap and milestone progression for daily habits.',
-      'Includes Guest ("Cozy Desk") onboarding and tactile Web Audio micro-feedback.'
+      'Built an offline-first Next.js 16 + Zustand productivity OS with Dexie.js and Supabase PostgreSQL RLS sync.',
+      'Integrated a Groq SDK (openai/gpt-oss-120b) AI Co-Pilot for goal breakdown and risk prediction.',
+      'Added whisper-large-v3 voice-to-note transcription alongside a real-time 0–100 Life Score SVG gauge.',
+      'Ships 6 task views, 365-day habit contribution heatmaps, and Recharts analytics.'
     ],
     architecture: {
       nodes: [
@@ -307,38 +307,88 @@ window.PORTFOLIO_PROJECTS = [
     ]
   },
   {
-    id: 'enterprise-rag',
+    id: 'guardvision-ai',
     index: '07',
     year: '2026',
     featured: false,
     category: 'ai-systems',
-    categoryLabel: 'HYBRID RAG · COMPLETE',
+    categoryLabel: 'COMPUTER VISION · BENCHMARKED',
+    accent: 'crimson',
+    title: 'GuardVision AI',
+    subtitle: 'Real-Time Computer Vision & Deep Learning Inspection Workbench',
+    summary:
+      'Live webcam inspection workbench combining classical OpenCV digital image processing (Canny edges, Otsu thresholding, Bilateral filtering, Haar cascades) with YOLOv8 Nano (80 COCO classes) in Streamlit—sustained at 12.9–16.5 ms/frame (~60–75 FPS tensor throughput) on Apple Silicon MPS and CUDA.',
+    tags: ['Python', 'PyTorch', 'YOLOv8', 'OpenCV', 'Streamlit', 'Apple MPS / CUDA'],
+    liveUrl: '',
+    githubUrl: 'https://github.com/Haus-Nous/guardvision-ai',
+    videoUrl: '',
+    videoDuration: '01:45',
+    videoChapters: [
+      { time: '00:00', label: 'Live 30 FPS Webcam Inspection Pipeline' },
+      { time: '00:35', label: 'Classical OpenCV DIP Filters & Cascades' },
+      { time: '01:10', label: 'YOLOv8 Nano MPS/CUDA Throughput Benchmarks' }
+    ],
+    specs: [
+      { label: 'INFERENCE', value: '12.9–16.5 ms/frame (~60–75 FPS Tensor)' },
+      { label: 'DETECTOR', value: 'Ultralytics YOLOv8 Nano (80 COCO)' },
+      { label: 'CLASSICAL DIP', value: 'Canny · Otsu · Bilateral · Haar' },
+      { label: 'ACCELERATION', value: 'Apple Silicon MPS & CUDA' }
+    ],
+    highlights: [
+      'Combines classical OpenCV DIP operators with deep YOLOv8 Nano object detection in Streamlit.',
+      'Benchmarked steady-state YOLOv8 Nano inference at 12.9–16.5 ms/frame on Apple Silicon MPS and CUDA.',
+      'Sustains smooth 30 FPS live webcam capture with zero UI frame starvation.',
+      'Side-by-side filter inspection for real-time edge, threshold, and cascade diagnostics.'
+    ],
+    architecture: {
+      nodes: [
+        { title: 'Webcam Stream', detail: '30 FPS live OpenCV frame capture' },
+        { title: 'Classical DIP', detail: 'Canny, Otsu, Bilateral & Haar passes' },
+        { title: 'YOLOv8 Nano', detail: '80-class MPS/CUDA tensor inference' },
+        { title: 'Streamlit UI', detail: 'Real-time inspection & FPS telemetry' }
+      ],
+      invariant: 'Steady-state tensor pass stays under 16.5 ms/frame to preserve 30 FPS live capture.'
+    },
+    previewLines: [
+      { prompt: '$', text: 'guardvision bench --device mps --model yolov8n', tone: 'cmd' },
+      { prompt: '→', text: 'OpenCV DIP active: Canny + Otsu + Bilateral + Haar', tone: 'info' },
+      { prompt: '→', text: 'YOLOv8 Nano steady-state: 14.2 ms/frame (~70 FPS tensor)', tone: 'ok' },
+      { prompt: '✓', text: 'Live webcam inspection stream locked at 30.0 FPS', tone: 'accent' }
+    ]
+  },
+  {
+    id: 'enterprise-rag',
+    index: '08',
+    year: '2026',
+    featured: false,
+    category: 'ai-systems',
+    categoryLabel: 'HYBRID RAG · >0.90 FAITHFULNESS',
     accent: 'sage',
     title: 'Enterprise RAG Architecture',
-    subtitle: 'Hybrid BM25 + Vector Retrieval & Ragas Evaluation',
+    subtitle: 'Hybrid Retrieval & Automated RAGAS Evaluation System',
     summary:
-      'Production retrieval pipeline combining sparse BM25 lexical matching with dense vector embeddings, MiniLM cross-encoder re-ranking, strict citation enforcement, and automated Ragas regression checks.',
-    tags: ['Python', 'FastAPI', 'BM25', 'ChromaDB', 'Cross-Encoder', 'Ragas'],
+      'Local-first RAG pipeline fusing Rank-BM25 (0.3) and ChromaDB dense vectors (all-MiniLM-L6-v2, 0.7) with ms-marco-MiniLM-L-6-v2 Cross-Encoder re-ranking (top-30 to top-5), structural PPTX/PDF chunking, YAML citation governance, and automated RAGAS evaluation (>0.90 faithfulness, >0.85 answer relevancy).',
+    tags: ['Python', 'FastAPI', 'LangChain', 'ChromaDB', 'Rank-BM25', 'RAGAS', 'Ollama', 'React 18'],
     liveUrl: '',
     githubUrl: 'https://github.com/Haus-Nous/Enterprise_RAG_Architecture',
     videoUrl: '',
     videoDuration: '02:15',
     videoChapters: [
-      { time: '00:00', label: 'Hybrid BM25 + ChromaDB Retrieval' },
-      { time: '00:48', label: 'Cross-Encoder Re-Ranking Precision' },
-      { time: '01:32', label: 'Citation Enforcement & Ragas Eval Suite' }
+      { time: '00:00', label: 'Hybrid BM25 (0.3) + ChromaDB (0.7) Fusion' },
+      { time: '00:48', label: 'Cross-Encoder Re-Ranking (Top-30 to Top-5)' },
+      { time: '01:32', label: 'YAML Citation Governance & RAGAS Eval' }
     ],
     specs: [
-      { label: 'RETRIEVAL', value: 'Hybrid BM25 + Dense Vector Search' },
-      { label: 'RE-RANKER', value: 'ms-marco-MiniLM-L-6-v2' },
-      { label: 'GUARDRAIL', value: 'Strict Citation Refusal Policy' },
-      { label: 'EVALUATION', value: 'Ragas + Hugging Face Datasets' }
+      { label: 'HYBRID FUSION', value: 'Rank-BM25 (0.3) + MiniLM Dense (0.7)' },
+      { label: 'RE-RANKER', value: 'ms-marco-MiniLM-L-6-v2 (30 → 5)' },
+      { label: 'RAGAS SCORES', value: '>0.90 Faithfulness · >0.85 Relevancy' },
+      { label: 'STACK', value: 'FastAPI · Ollama (Llama 3.2) · React 18' }
     ],
     highlights: [
-      'Fuses sparse keyword recall (BM25) with dense semantic embeddings in ChromaDB.',
-      'Re-ranks candidate chunks with ms-marco-MiniLM-L-6-v2 to eliminate retrieval noise.',
-      'Enforces source citations and declines gracefully when evidence is insufficient.',
-      'Automated faithfulness and answer-relevance regression checks via Ragas.'
+      'Fuses Rank-BM25 (0.3) and ChromaDB dense vectors (0.7) over structural PPTX/PDF chunks via pdfplumber.',
+      'Re-ranks top-30 candidates down to top-5 with ms-marco-MiniLM-L-6-v2 Cross-Encoder.',
+      'Enforces YAML citation governance ([Source: filename]) with explicit abstention guardrails.',
+      'Verified >0.90 faithfulness and >0.85 answer relevancy across FastAPI, Ollama, and React 18.'
     ],
     architecture: {
       nodes: [
@@ -358,37 +408,37 @@ window.PORTFOLIO_PROJECTS = [
   },
   {
     id: 'ragops',
-    index: '08',
+    index: '09',
     year: '2026',
     featured: false,
     category: 'ai-systems',
-    categoryLabel: 'LLMOPS OBSERVABILITY · COMPLETE',
+    categoryLabel: 'LLMOPS · >=0.85 CI GATE',
     accent: 'amber',
     title: 'RAGOps',
-    subtitle: 'Pipeline Tracing, Latency Profiling & Regression Gating',
+    subtitle: 'LLMOps Observability, Latency Profiling & CI Regression Gating',
     summary:
-      'Decorator-based LLMOps observability suite tracking stage-by-stage RAG latency (p50/p95), token consumption, execution traces in Streamlit/Plotly, and CI/CD quality regression gates.',
-    tags: ['Python', 'LangFuse', 'SQLite', 'Streamlit', 'Plotly', 'LLMOps'],
+      'Decorator-based (@track_latency) stage profiling and LangFuse tracing monitoring retrieval, re-rank, and generation latencies (p50/p95), token USD cost budgets, and structured SQLite JSON logs—paired with a Streamlit/Plotly dashboard and >=0.85 faithfulness CI/CD gate.',
+    tags: ['Python', 'LangFuse', 'SQLite', 'Streamlit', 'Plotly', 'CI/CD'],
     liveUrl: '',
     githubUrl: 'https://github.com/Haus-Nous/RAGOps',
     videoUrl: '',
     videoDuration: '01:50',
     videoChapters: [
-      { time: '00:00', label: 'Decorator Latency Instrumentation' },
-      { time: '00:42', label: 'p50/p95 Trace Dashboard in Plotly' },
-      { time: '01:18', label: 'CI/CD Quality Threshold Gating' }
+      { time: '00:00', label: '@track_latency Decorator & LangFuse Spans' },
+      { time: '00:42', label: 'p50/p95 Latency & Token USD Cost Dashboard' },
+      { time: '01:18', label: 'CI/CD Regression Gate (>=0.85 Faithfulness)' }
     ],
     specs: [
-      { label: 'TELEMETRY', value: 'Retrieval · Re-Rank · Generation Spans' },
-      { label: 'METRICS', value: 'p50 / p95 Latency + Token Cost' },
-      { label: 'DASHBOARD', value: 'Streamlit + Interactive Plotly' },
-      { label: 'CI/CD', value: 'Automated Eval Threshold Gates' }
+      { label: 'PROFILING', value: '@track_latency + LangFuse Tracing' },
+      { label: 'BUDGETS', value: 'p50/p95 Latency + Token USD Costs' },
+      { label: 'DASHBOARD', value: 'Streamlit + Plotly + SQLite JSON Logs' },
+      { label: 'CI/CD GATE', value: '>=0.85 Faithfulness & Latency SLA' }
     ],
     highlights: [
-      'Lightweight Python decorators instrument retrieval, re-ranking, and LLM generation spans.',
-      'Persists execution traces, token counts, and citation coverage into SQLite + LangFuse.',
-      'Visualizes p50/p95 tail latency bottlenecks inside an interactive Streamlit + Plotly console.',
-      'Blocks degraded prompt or retriever changes via automated CI/CD regression assertions.'
+      'Engineered @track_latency stage profiling and LangFuse tracing for retrieval, re-rank, and generation.',
+      'Tracks p50/p95 tail latencies, token USD cost budgets, and structured JSON logs in SQLite.',
+      'Visualizes execution traces in an interactive Streamlit and Plotly observability console.',
+      'Enforces >=0.85 faithfulness and latency thresholds via automated CI/CD regression gating.'
     ],
     architecture: {
       nodes: [
@@ -408,37 +458,37 @@ window.PORTFOLIO_PROJECTS = [
   },
   {
     id: 'localllm-lab',
-    index: '09',
+    index: '10',
     year: '2026',
     featured: false,
     category: 'ai-systems',
-    categoryLabel: 'LOCAL SLM INFERENCE · COMPLETE',
+    categoryLabel: 'LOCAL SLM · 62.4 TPS @ 0.15s TTFT',
     accent: 'crimson',
-    title: 'LocalLLM Lab',
-    subtitle: 'Offline 3–7B Model Orchestration & Hardware Benchmarking',
+    title: 'LocalLLM-Lab',
+    subtitle: 'Offline SLM Inference, Schema Validation & Hardware Benchmarking',
     summary:
-      'Privacy-first local inference harness running Llama 3.2, Phi-3, and Qwen offline via Ollama with strict Pydantic v2 JSON validation, retry correction loops, and psutil/TTFT hardware benchmarking.',
-    tags: ['Python', 'FastAPI', 'Ollama', 'Pydantic v2', 'Llama 3.2', 'Benchmarking'],
+      'Offline FastAPI + asyncio inference harness via Ollama enforcing strict Pydantic v2 JSON schemas with a ValidationError traceback retry loop across 3B–8B SLMs (Llama 3.2, Phi-3, DeepSeek-R1, Mistral 7B)—achieving 100% schema pass rate at 0.15s TTFT and 62.4 TPS on llama3.2:3b (M2 Pro).',
+    tags: ['Python', 'FastAPI', 'Ollama', 'Pydantic v2', 'asyncio', 'Llama 3.2', 'DeepSeek-R1'],
     liveUrl: '',
     githubUrl: 'https://github.com/Haus-Nous/LocalLLM-Lab',
     videoUrl: '',
     videoDuration: '01:40',
     videoChapters: [
-      { time: '00:00', label: 'Offline Ollama Model Selection' },
-      { time: '00:35', label: 'Pydantic v2 Schema Retry Loop' },
-      { time: '01:05', label: 'TTFT, tok/s & Memory Benchmarks' }
+      { time: '00:00', label: 'FastAPI + asyncio Ollama Orchestration' },
+      { time: '00:35', label: 'Pydantic v2 ValidationError Traceback Retry' },
+      { time: '01:05', label: '40-Prompt Suite: 0.15s TTFT & 62.4 TPS' }
     ],
     specs: [
-      { label: 'MODELS', value: 'Llama 3.2 · Phi-3 · Qwen (3–7B)' },
-      { label: 'VALIDATION', value: 'Pydantic v2 + Auto-Correction Loop' },
-      { label: 'BENCHMARKS', value: 'TTFT · tok/s · psutil RAM Telemetry' },
-      { label: 'PRIVACY', value: '100% Air-Gapped Local Execution' }
+      { label: 'THROUGHPUT', value: '62.4 TPS · 0.15s TTFT (llama3.2:3b M2 Pro)' },
+      { label: 'MODELS', value: 'Llama 3.2 · Phi-3 · DeepSeek-R1 · Mistral 7B' },
+      { label: 'VALIDATION', value: '100% Schema Pass · Pydantic v2 Retry Loop' },
+      { label: 'EVAL SUITE', value: '40-Prompt Harness + psutil RSS Telemetry' }
     ],
     highlights: [
-      'Orchestrates 3–7B parameter SLMs completely offline via Ollama with zero external API calls.',
-      'Enforces strict Pydantic v2 structured JSON output with automatic error-feedback retries.',
-      'Benchmarks TTFT, tokens/sec throughput, and memory footprint across model temperatures.',
-      'Exposed through a clean FastAPI inference service.'
+      'Built an offline FastAPI + asyncio inference harness via Ollama enforcing strict Pydantic v2 JSON schemas.',
+      'Recovers malformed outputs with an automated ValidationError traceback retry loop across 3B–8B SLMs.',
+      'Developed a streaming profiler (psutil RSS memory, TTFT, TPS) and 40-prompt eval suite (temp=0.0 vs 0.7).',
+      'Achieved 100% schema pass rate at 0.15s TTFT and 62.4 TPS on llama3.2:3b (M2 Pro).'
     ],
     architecture: {
       nodes: [
@@ -458,7 +508,7 @@ window.PORTFOLIO_PROJECTS = [
   },
   {
     id: 'white-knight',
-    index: '10',
+    index: '11',
     year: '2026',
     featured: false,
     category: 'full-stack',
@@ -508,7 +558,7 @@ window.PORTFOLIO_PROJECTS = [
   },
   {
     id: 'neuroprox',
-    index: '11',
+    index: '12',
     year: '2025',
     featured: false,
     category: 'ai-systems',
