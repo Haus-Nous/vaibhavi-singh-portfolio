@@ -1,0 +1,16 @@
+{
+  "note": "Map project IDs to local files in assets/demos/ or external YouTube/Loom/Vimeo/MP4 URLs.",
+  "videos": {
+    "hitman": "",
+    "recoveryos": "",
+    "misfire": "",
+    "bhoomi-setu": "assets/demos/bhoomi-setu.mp4",
+    "momentum-os": "assets/demos/momentum-os.mp4",
+    "goku-ai": "",
+    "enterprise-rag": "",
+    "ragops": "",
+    "localllm-lab": "",
+    "white-knight": "",
+    "neuroprox": ""
+  }
+}
